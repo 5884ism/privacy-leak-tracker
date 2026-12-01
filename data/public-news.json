@@ -1,332 +1,683 @@
 {
   "version": "1.1",
-  "generated_at": "2026-11-30T20:51+09:00",
+  "generated_at": "2026-12-01T11:29+09:00",
   "update_interval_minutes": 60,
-  "news_count": 3770,
+  "news_count": 3808,
   "latest_detected_ids": [
-    "2026-11-30-auto-e4d3a982a2",
-    "2026-11-30-auto-6d909b2efa",
-    "2026-11-30-auto-e4bc8f43f1",
-    "2026-11-30-auto-b0e3823f48",
-    "2026-11-30-auto-c82ee6808c",
-    "2026-11-30-auto-e22c934176",
-    "2026-11-30-auto-4ff80db8be",
-    "2026-11-30-auto-9e861615e0",
-    "2026-11-30-auto-60ce75053f",
-    "2026-11-30-auto-e041c31d8a",
-    "2026-11-30-auto-de900c9aed",
-    "2026-11-30-auto-16d4ef343d",
-    "2026-11-30-auto-adc3b85262",
-    "2026-11-30-auto-a1251914fc",
-    "2026-11-30-auto-37ed8d3279",
-    "2026-11-30-auto-33e9e58c80",
-    "2026-11-30-auto-5ead7d0c99",
-    "2026-11-30-auto-8639430f7b",
-    "2026-11-30-auto-f7fa2f1400"
+    "2026-12-01-auto-92c6674a93",
+    "2026-12-01-auto-59938dda29",
+    "2026-12-01-auto-546cd4c850",
+    "2026-12-01-auto-bb52e40d17",
+    "2026-12-01-auto-86d6713090",
+    "2026-12-01-auto-84b79f3696",
+    "2026-12-01-auto-e01b7cc745",
+    "2026-12-01-auto-0cd7c16185",
+    "2026-12-01-auto-dda86db358",
+    "2026-12-01-auto-7366e09388",
+    "2026-12-01-auto-de50fcc74c",
+    "2026-12-01-auto-1bad3abf21",
+    "2026-12-01-auto-16c4d8b29e",
+    "2026-12-01-auto-4f44662dfc",
+    "2026-12-01-auto-b06c51279d",
+    "2026-12-01-auto-e37efb58ab",
+    "2026-12-01-auto-8ab756553a",
+    "2026-12-01-auto-0f046284c4",
+    "2026-12-01-auto-ef3e5ee56d",
+    "2026-12-01-auto-267b2e17e3"
   ],
   "news": [
     {
-      "id": "2026-11-30-auto-e4d3a982a2",
-      "published": "2026-11-30",
-      "company": "個人情報漏えいに便乗した詐欺にご注意ください",
+      "id": "2026-12-01-auto-92c6674a93",
+      "published": "2026-12-01",
+      "company": "日経新聞",
+      "service": "",
+      "affected_count": 6353,
+      "cause": "報道自動検知",
+      "summary": "日経新聞、個人情報6353件流出か 不正アクセスの調査結果を公表",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQjNVcFFRc1paT2J4bkI3a0ZzbmlLdkk5LWJ3OHNLNXo4MU5rUVlrc1ZUT1dlUmVlZGxqOVlGS0FNOWswZkptM25XRWQ3ZFFOcXpCeQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-59938dda29",
+      "published": "2026-12-01",
+      "company": "ボートレースまるがめ メルマガ配信運営事業者",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "個人情報漏えいに便乗した詐欺にご注意ください",
+      "summary": "ボートレースまるがめ メルマガ配信運営事業者に不正アクセス 個人情報の漏えいなし 香川(KSB瀬戸内海放送)",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "取手市",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdk1PM3BfeHVpd3JDN01UdXY2YnlaY0lzUVJBWWhad3hQNEN3bFAyYy1SaGRnQ3F5WEpYNVR4Y0phdWI3TWtsVTVJa0c3MkJBckJtRDJBZmFIS2lLVUJmR211QURBem5CdW9jcTlTQlZpSVh0Ykp5QzJ4ZHlCbGFqWnZkNEpEWExHbzNIMw?oc=5",
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04TEtqZnlmSVZsdjkzX1YzRlBieTg1dVU4bEJRRXBkS19mNE9hclpnZkU5RHdwb0VTdEhkemViMVphakstb1pNOHVlVFhtUmZ2aHVLSTJnV040S3JiSHFXVkhZckR6WENJZjZQVHI2TmtfbnFYbVlpdVN4SkJjWmc?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cDZxMTVKanh2dGFaNnJQS3UyUVNmcFpXdkpGbV90V1ZibS1LMUllU0UwdG1nQldha2EwOWxXWm5lNXcyNDRja0VaUVpFclM2Q3BSczZ3SzhXRHZZNFHSAWNBVV95cUxQT2VXV0hFRFFlRDczek5LWER5N0lKSS1qdmdLNU40S3BSU1h6Qi1GaGswbkZDcHZnTUlqT0xadVMyVXdlVW9JbUxxX1ZGT0t6WDFJdkhvSFc1dXd1V2RIeGpIaVk?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-6d909b2efa",
-      "published": "2026-11-30",
-      "company": "武蔵野大学",
+      "id": "2026-12-01-auto-546cd4c850",
+      "published": "2026-12-01",
+      "company": "ランナーサイト「RUNNET」、最大1.4万人分",
       "service": "",
-      "affected_count": 8200,
+      "affected_count": 14000,
       "cause": "報道自動検知",
-      "summary": "武蔵野大学 不正アクセスで8200人余の個人情報漏えい",
+      "summary": "ランナーサイト「RUNNET」、最大1.4万人分の情報漏洩 不正アクセス",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YVk5IRGZDbGhONjdabnBWaXVvVHp6Y19ZU004UnJLaVRtc25YZC10eUFtZlozVF9fa05ZTU5uYzYyc1VKNzRnclBFY1dnZlhyZTh3M0RZRE9iNUJ0TmFN?oc=5",
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DRXF6ekJYOU81NHhBV2xFdTRLcG9BUUN3Mzl2TDdLR3dpRVJ4T0lvX2xuZ2pza21UU0FTQzI4cUFNcDN4UEtoU3VmbmFSTENXSnd0ekJFcm9vSkZIclhrQ3FLYmVEUTR3UnRCTg?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-e4bc8f43f1",
-      "published": "2026-11-30",
-      "company": "厚木市立病院、最大2800件",
+      "id": "2026-12-01-auto-bb52e40d17",
+      "published": "2026-12-01",
+      "company": "厚木市立病院の予約システム",
       "service": "",
       "affected_count": 2800,
       "cause": "報道自動検知",
-      "summary": "厚木市立病院、最大2800件の個人情報漏えいか システムに不正アクセス",
+      "summary": "厚木市立病院の予約システムに不正アクセス、最大2,800件の個人情報漏えいの可能性",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ra2R2cURrczF2bl9scXBvZHIxWHA3Wll6Ni1CYmwxSzR1dnZ1SlZIMTZaSXRDVW5pa3ZJSFJNdXJtbmZjWGN3ZWQ5VlBUampGUVVzYkx2YVJ6a090cjBBSzloekdhNFJiOFZ1MQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqOWFfdDZVV1BPZnBZYUVkMWd2Smw5VkRva1FER1FVVlVGTWMyT1dNenB1UWtIMGk4YnNWWDlpRjQ5eDRRN3FYRURjVkkyRFhkX1E?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-b0e3823f48",
-      "published": "2026-11-30",
-      "company": "ミズノの施設管理システム「BIZ MANAGER」にサイバー攻撃",
+      "id": "2026-12-01-auto-86d6713090",
+      "published": "2026-12-01",
+      "company": "産直通販「食べチョク",
       "service": "",
-      "affected_count": 21217,
+      "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "ミズノの施設管理システム「BIZ MANAGER」にサイバー攻撃、2万1,217人の個人情報が漏洩",
+      "summary": "産直通販「食べチョク」で個人情報漏えい 生産者の銀行口座情報なども",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2UXU3bHR4eW5QN0NnOGh1UkxyTGZRcGxNZXFCVlpRSXI0OTFyMm9DaXlrRm9mQzJHVzkwaUh1U2M1dU1lUktjd0JHZ2xqYno5MERNNg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-84b79f3696",
+      "published": "2026-12-01",
+      "company": "リロクラブの「Reloエンゲージメンタルサーベイ」で33社・4,741人",
+      "service": "",
+      "affected_count": 4741,
+      "cause": "報道自動検知",
+      "summary": "リロクラブの「Reloエンゲージメンタルサーベイ」で33社・4,741人の個人情報漏洩、ストレスチェック結果や病歴も対象―OEM提供元ラフールへの不正アクセスで|セキュリティニュースのセキュリティ対策Lab",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjVOOGRic1owTHBmZFVha1pUN1dnSEdubTBMRVVPRUc5N3BLWlJxNHZqNEUxT3cteUJHWWY4aDIyWU42U3N1bUpXNWI4cnBPbjZtV3l1RFJsb0ZzcWRXM1VieU42SWJVLXdQOEotTUJtcmpHcDhoOXZmX3dmQXpmZDZJcWMydThsUlBQemFTbGVNU0xHMHYw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGkwVlBHRkVOOTZaWmJFR0VkVnFvSjFyZzhud0dGUldFbVNHd1NjT1pkbDdqRWVTVHF3dUl2eWRldGZWaXpfejNKVE1BbEhLOVd2aDNGdFdzc1NiWXExcUVwX1pib1ljY0dVMnc1bXZPdGhVTUROeGc4NDBSOGxFYlF1cWNGekFWOFZ1U0ZwUnNzTUpsdGVxQXQ5N2dma2xhbWc?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-c82ee6808c",
-      "published": "2026-11-30",
-      "company": "IIJのISP向けメールシステム",
-      "service": "",
-      "affected_count": 310000,
-      "cause": "報道自動検知",
-      "summary": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wcjVHajVESnZvemlDcW9oQlpXbWVYbko0RmRBVjJIelN5SlhpdUEwZFl2TVFTa2I1aXZDcmpjMU91cTc3R1lVQ1pVVi1FeEFzUTVlSUxBajFSUm5yNkY3RU90SDNPWGM4REg0?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-auto-e22c934176",
-      "published": "2026-11-30",
-      "company": "白石町の歌垣の郷ロードレース大会申し込みシステム",
+      "id": "2026-12-01-auto-e01b7cc745",
+      "published": "2026-12-01",
+      "company": "複数のパスワードリセット通知を検知したことを契機に調査 ~",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "白石町の歌垣の郷ロードレース大会申し込みシステムに不正アクセス 個人情報漏えいの恐れ | 行政・社会 | 佐賀県のニュース",
+      "summary": "複数のパスワードリセット通知を検知したことを契機に調査 ~ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBybXhuak90akpmVXRzSHNjYkJ6Njd4eDRDRllmeTVZWF9TQ3FCWHExZG01SkhUTy1UY3BBM24wN05VSUo1VUhyMFJSV3R4eG1WalhCRE5B?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kU1d0ejFuZUQ5eEdsUF9WeWhMSVpzR2dPQVkwaWF6Q0dBTWhOZXllMGVlZGt4SkJzQjh2Y1E2MHl6RnJ5WndNZU4yd2tzNU5XeWxoQjdONDhHOEtxX3hfMktSX2pLSFNOc19BUA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-4ff80db8be",
-      "published": "2026-11-30",
-      "company": "ランナー向けサイト「RUNNET」個人情報最大1万4千人余漏えい",
-      "service": "",
-      "affected_count": 10004,
-      "cause": "報道自動検知",
-      "summary": "ランナー向けサイト「RUNNET」個人情報最大1万4千人余漏えい",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6VWlaRm5zVHZfZkQ3al9MQXRxTkJWT1dxR2tlS2RpaFlUWnB0OGVNUVNKdmlwU0Rkb2J5Umg2WkkzMXRQTTJQWkI5bFpscGYzd1hBMmxqbXdEWjFXc3U0?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-auto-9e861615e0",
-      "published": "2026-11-30",
-      "company": "ジャガー・ランドローバー・ジャパン",
+      "id": "2026-12-01-auto-0cd7c16185",
+      "published": "2026-12-01",
+      "company": "NEC製「応援経済圏構築プラットフォーム」にサイバー攻撃",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "ジャガー・ランドローバー・ジャパンで個人情報漏洩の恐れ-委託先プレステージ・コアソリューションへの不正アクセスで",
+      "summary": "NEC製「応援経済圏構築プラットフォーム」にサイバー攻撃、石川県「いしかわのWa!」を閉鎖―利用者の個人情報漏洩の恐れ",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVl3UDhLbXBHaWppS0hCS3R3SnZ3Y3RaX1ZnZjJTVHpWOW5EZlZiR0M0S1N0WTl3T2xHanhTM0VHSllvOFMzY09IcGduZVBwbWtnQWhiTFBHWkpXMnhHOGU2SEo5NnJRQ0dSNTRJaFB1XzZNeHg2aVFfYjFyZkc3VFBFNGowd2pENFFySTNJUTFPLUI4TFoyRXo3VXBjQ0R4Yy0yLWFKeEZ6SzFMTm8ybmEyaTA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0dKdVNsZ0gtUW5Na2pZSUQ1TmRMR3l2Q0hBMDI0UjliVm9mQ2d6VWhTbEV1bzhzUllRWmRlYkxxMENlZ1R1YnZmUkR0STdrRXdYWmh5enAxbXdiS0JFeXZGcVlreDBZVWtGeGhCWXhQdnZyNTV0dHBBamhoNjZNWkxTbS1YRE9mM2FtYkhleWQ4d0ViS0NacHNWbzY1Q3RPZ0xj?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-60ce75053f",
-      "published": "2026-11-30",
-      "company": "教育ソフトウェアのサーバー",
+      "id": "2026-12-01-auto-dda86db358",
+      "published": "2026-12-01",
+      "company": "食べチョク、生産者の口座番号や購入者の住所",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "教育ソフトウェアのサーバーに不正アクセス、一部サービスを停止-8月にも休眠サーバーでランサムウェア被害",
+      "summary": "食べチョク、生産者の口座番号や購入者の住所が漏えい ふるさと納税の利用者も対象",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ESzB1RG9CSHJMRUJ0am5xblJqaUtoWGhVT2Uyb2w4Tm15NzhXU1NJRWNReDBDel9ONzlGUnc0aWNJNVlUUTM5cHFHNzVvSGlMektN?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-7366e09388",
+      "published": "2026-12-01",
+      "company": "家庭用機器がサイバー攻撃? 知らぬ間に「踏み台」で悪用される恐れ",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "家庭用機器がサイバー攻撃? 知らぬ間に「踏み台」で悪用される恐れ [情報漏洩・個人情報流出の最新ニュース]",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wLUpQRHRRTE1oSU1URlI2dEdJdXdkR3ZUZUNTVkNVR2pTS1hReUZvMjdzVUV6SlFtY2NBQjlUS05mUmRSdjluRS1tN2FUSWxZcU9ZNGo2ZEJoNWNIbjdMOVg4VEZjY00?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-de50fcc74c",
+      "published": "2026-12-01",
+      "company": "日本経済新聞社のMicrosoft 365に不正ログイン",
+      "service": "",
+      "affected_count": 6353,
+      "cause": "報道自動検知",
+      "summary": "日本経済新聞社のMicrosoft 365に不正ログイン 個人情報6,353件漏えいか",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5eHVmbGk2Tlh4aDFEb2VVUHYta1hCZ2JnbUZ0d1B6OWxYdDdWYWtlU1RFbzRFQTRCVC1oR21QSzJ0cGhJT01iMnRYZWd1UEI1S0E?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-1bad3abf21",
+      "published": "2026-12-01",
+      "company": "産直通販サイト「食べチョク」にサイバー攻撃",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "産直通販サイト「食べチョク」にサイバー攻撃、個人情報漏洩を確認 生産者の口座情報やふるさと納税の寄附者情報も対象",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDBOWEowcUNQTFBJX1EyY01XZTZHX0IwWmxQQ2MyVlJhRzF1UTJkTlotczRPY2Ftay1JQ3B4VkJfOG13TG1Xd0poUDl6dVRBX3pDOTZrOGNqWTA2Q2Nkc2xKY2lYSzFTODZSVUNQWGlVQnBEMTVSVnA2YnFTNWtVVUgtdV91eEJpajdCdnBIUzFkMVVmcW91WEFJQThjOUg5UmZ3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUNNVHpxMUs0WkpJLXZLX1pLNktFYkVpeG9DYkNlYXFqSkFVdGs3Qjk0Zlh1Wkk0b3N0VDYyQzJFRzJucDlydmRtbUlRRjJFOGUwcmRyRmxOVkxDY1FLaU00ZmFwc095SGNnUnZwYXdGSjZHdWFFYUc3ek9MdWJfSHVUUW1IZkw5dTRfaGxwTklPNlVBdDlr?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-e041c31d8a",
-      "published": "2026-11-30",
-      "company": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年",
+      "id": "2026-12-01-auto-16c4d8b29e",
+      "published": "2026-12-01",
+      "company": "旧ワークスアプリのWHI",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年の歴史に幕(ITmedia NEWS)",
+      "summary": "旧ワークスアプリのWHI、子会社で顧客10社の給与・評価など情報流出",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93a01HRFBjS3B1aWRNckhzYWlMd3RPQ0tWbmxIMmVNWm5rVVdRRDBWWWotbm9LOVV6cktVdW9hUHJGcnlUMXN1WGxtbW9wWnhOemZ1cG5qWFNubkFJSk1ZMHFBTUtHUUlZRUxzZ3RNR256ZDJGMFpSUG9aR3ZaVms?oc=5",
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVWo3NDQzZXdBR2dXNTFGLXNOc01YWnloUjRDZy1hYjYzOTJPM2pXZWNyeFZLNFduaDlfb2x5SENUanBleF85YjdfZXRTb2diS0s2T0UxeUlWX3VYS0FyMUZ6dXkwMDBINWpPNA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-de900c9aed",
-      "published": "2026-11-30",
-      "company": "日本アムウェイ「amwaylive",
+      "id": "2026-12-01-auto-4f44662dfc",
+      "published": "2026-12-01",
+      "company": "JERA、不正アクセスで情報428件",
+      "service": "",
+      "affected_count": 428,
+      "cause": "報道自動検知",
+      "summary": "JERA、不正アクセスで情報428件が流出 第一報時点で電力供給に影響なし",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Nb0NndldlSlMwN1FtYnhDWUJISzdIWHhxSkpsR0VZR2xOc2ZvU3FaUzR5ZnFiVHJ2SDR0UEptNnVmcVBnWk14dzVkMkwwc1Y1UXlXZUQzajhTMmxYWnZpVEh0UER4UHBxVlBrYTlsQ0x6WVk?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-b06c51279d",
+      "published": "2026-12-01",
+      "company": "テリロジーサービスウェアのCloudTriage",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "日本アムウェイ「amwaylive」に不正アクセス、会員情報の変更や不正注文への対応を実施 サービス再開後も一部機能制限",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2pRVnVGNWlrck92MjZNNXRjZGUyNTBxdERYUnY0RGpiaXQtVXhEeE5XSFJyejV0ZTlxVTlSekhGcVpRSzRtWVJsSG4yNjEzR25MRTBTSXhuQkJrbkpuMXVqZ2hNdF9PTVZROEExNXVENFJ6bERZZWdlZnhLRlhMYXZZWEtNNUNfYUh0WkcweHBuQ2ZsalE?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-auto-16d4ef343d",
-      "published": "2026-11-30",
-      "company": "韓国KTスカイライフ、外部ハッキングで顧客の携帯電話番号7万件",
-      "service": "",
-      "affected_count": 70000,
-      "cause": "報道自動検知",
-      "summary": "韓国KTスカイライフ、外部ハッキングで顧客の携帯電話番号7万件が流出",
+      "summary": "テリロジーサービスウェアのCloudTriageに不正アクセス 顧客6社で不審な記録",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xV3BaRjNfRUktLUY0MzRFblpxdGJoRmhobWF2YzNLd0s1WEtuRlBLMVd1cFkyampacXBnOHhKQ1NnaWZkUi16NnlxYmNOTzdaWEZRMFdqX2g5V1hibFhBV2NtMjVnMXpNNjNaZ3E2UTR1cm1l?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJT2ctNHhoZU1EZFVLbzRyaVBpZTZXTmlPSV9MaHNFY0FtUWlYaWdqS1puUzEySzl4UFcteVZqUEJEVUVCUWxpeEh6TmM1N2o0dXc?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-adc3b85262",
-      "published": "2026-11-30",
-      "company": "ラテンアメリカの取引所Buda、外部会計システムに侵入され19万人",
-      "service": "",
-      "affected_count": 190000,
-      "cause": "報道自動検知",
-      "summary": "ラテンアメリカの取引所Buda、外部会計システムに侵入され19万人の個人情報流出",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aFlPblN2bkJ2aHpTbE9wNW1fRnZyZm5XNHFHOUhPZTl0VWNUbDZfWHRiVEZTTHNBRG9ORjV0RGNpYjNmWDNaWDBXeGZ0bW5CTkZuMW5jUV9TT09DVzZTNGlxR0wzN2hkem8yNEJSb2lORm9L?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-auto-a1251914fc",
-      "published": "2026-11-30",
-      "company": "三菱UFJ、顧客管理番号5万件",
-      "service": "",
-      "affected_count": 50000,
-      "cause": "報道自動検知",
-      "summary": "三菱UFJ、顧客管理番号5万件が漏えい恐れ(時事通信)",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "時事通信",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkLTloVC05Mzg3WGxHUUJZRDZtTkZ3aDVSQ2dwUGtUVXRDM2dCRGs5MXFzQzl2WFgtZ1NrNjY3bk1RWjZlMGp0WUFaSjlIN1BjejVKakR5ck5oQjFVMlRFNDdaXzduazFzV2pZNzh6ZGY4UlQ4ZU9QTVJOWlNPMGM?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-auto-37ed8d3279",
-      "published": "2026-11-30",
-      "company": "チョコットランド」など5タイトル",
+      "id": "2026-12-01-auto-e37efb58ab",
+      "published": "2026-12-01",
+      "company": "次に届く「漏えいのお知らせ」は本物? メールのリンクを全て無視すべき理由",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "「チョコットランド」など5タイトル、不正アクセスによる停止から再開せず終了 ハンゲは年内の再構築を目標",
+      "summary": "次に届く「漏えいのお知らせ」は本物? メールのリンクを全て無視すべき理由",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBabnEwS1J2MjFxWS1nODIxcFlMY1o0c1dZcXNqeVRlTVByU0FXMmM0bmh0NTl2NE9ocGpGTWlsVHZfMUNQZFh6NjZxVUFQLUtESUplcHhKdTgza0YwQktpRHh1eGlXYkthRXhQWGlB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xeU1nMDJjRkZyVXV0dF84OFg1WWV1RlFWXzdfQzlsMnhLUFRuSU1ONnN2bUp4bHQ3SWpRVkV2MHlsV0tubngxUklCU1VqM0w0YmVPZkk1Vmh4SU9JT0ZXMzI2TUlCUDkzdkZkcVBXS2UtUjZhYkHSAXtBVV95cUxPRjFuRHk2ZFhZVzU1VzU4VDJFeXQ5eVRvMTNyR19OVDBUQnNpVFM0WWdOdFFPQmhzUHFlaXdlV0xWNzU0RW9zMXRvVVJrVWNOSGl0cW1Jck53VWw1SFRiNk5zMVlQTU9oRGkwaUdOd0wzdU1uMzY2MG1YRUU?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-33e9e58c80",
-      "published": "2026-11-30",
-      "company": "大規模漏えいで見えたIDパスワードの限界。次世代認証システム「RC-Auth」は",
+      "id": "2026-12-01-auto-8ab756553a",
+      "published": "2026-12-01",
+      "company": "NH投資証券",
+      "service": "",
+      "affected_count": 5102,
+      "cause": "報道自動検知",
+      "summary": "NH投資証券に不正アクセス、顧客・従業員5102人の情報流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmhqTHhHa2N5LXg5QjZNVTlIcjhoSVJ6bFpJLU0xTm9EZU5YZUhHTjFhTVJvWEF1S3llS1dwU2k0NVQyaHdpb09GUkpQcVd1Qm8wc1VtRkw2aDhMd2NIRElITzR2NmlYVWNnWUdlUExyVUZHZGxiSmF4RFJ3UHA3V9IBlAFBVV95cUxNY2pwQXZqVGJpaTU2cjZSRTVNaEw1SkFrNVU4cUpTR3RjZHF2cml1ekwzcE5sajRtb2haaGRxejZrR0VFQ1U4X1hERG1nVEkyMVVWa1d1S2FIOGtFd2QxN2laQmx6TWlyY0l0SjdfUHNjdWZwTmZvUnhmTVRQVVZDSHFYUWdkLXcxdmtoai1HNFJPSlVE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-0f046284c4",
+      "published": "2026-12-01",
+      "company": "山形銀行の外為WEBサービス",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "大規模漏えいで見えたIDパスワードの限界。次世代認証システム「RC-Auth」はどう挑むのか",
+      "summary": "山形銀行の外為WEBサービスで顧客情報漏えい 委託先に不正アクセス",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WWZYejZyU090UlZ3c2t3LW04dHhSeDFvRFZtbW9qWW9jUGZkT1VhQWZsbmJNR1Nrc1VONDdfV2VzVjNMWWFSN0xkOVNqRWN0SzRmWVZKbXVFUWs?oc=5",
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTeXVROGRhajhhR1F2NTNNSW9nMWd1SDBKSkpaNnZxZkp4NUVfdnVLNVVIclY0NDRrN00tN0Z5WFJTblRJWko5dA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-5ead7d0c99",
-      "published": "2026-11-30",
-      "company": "厚労省、行政文書ファイル4件を紛失 職員ら約1,400人分",
+      "id": "2026-12-01-auto-ef3e5ee56d",
+      "published": "2026-12-01",
+      "company": "厚生労働省、行政文書4ファイルを紛失し約1,400人分",
       "service": "",
       "affected_count": 1400,
       "cause": "報道自動検知",
-      "summary": "厚労省、行政文書ファイル4件を紛失 職員ら約1,400人分の個人情報が漏えいのおそれ",
+      "summary": "厚生労働省、行政文書4ファイルを紛失し約1,400人分の個人情報漏洩の恐れ―職員の健康診断結果も含む",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80OUdKbnEzVGFwQ09LVDdjT19ZaS0tR0owcDJaYzFVcVJXNWVZODhRRXVobFdqU29uNzJKbTVVSGlkN2pudXNZYWVCa0g2V0h0eGF6WTY1ZEZndTdnUGFKakxRRkd3UQ?oc=5",
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzJxbFZJNkdJbVRpdF80V096OW5LUERHSEhUbV9RQUJFRURhSjdNb1JPeGthSERmVlJxZ3lGek5zY3FWUXlMU3l1U3hBanMycW04eTlLRVhxaUszS2FSNC1uRmZCdDhnN1BSN01POUdHRGNvRUJsdElqRFN5Y0F2Y21zVEV1WDAyX0FUdFV6OG5zVDFTMnZWTEdB?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-11-30-auto-8639430f7b",
-      "published": "2026-11-30",
-      "company": "KT Skylife",
+      "id": "2026-12-01-auto-267b2e17e3",
+      "published": "2026-12-01",
+      "company": "漢検」を運営する日本漢字能力検定協会にサイバー攻撃",
       "service": "",
-      "affected_count": 70000,
+      "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "KT Skylifeで個人情報約7万件漏えい 業務システムに不正アクセス",
+      "summary": "「漢検」を運営する日本漢字能力検定協会にサイバー攻撃、一部Webサービスを停止 個人情報漏洩の有無を調査",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGVicjVPWjBxcG9vYkpYMDltckxFZ1B0YnZ3VUxROE5IUWd0WmhvQTlPTmxTNGhTTlNaaDhxN04zaGlVWmdjczB1VFFPUWNjUVRPTWJWM2xNZWxtc1o2OWYxNGJOT2dQQ2NqcXg1VFJuN3hiM3p2S3BBRzJYTlc1emw4dEM3cURLemFQYnFUdGJIUDFBeVdkNjdBamZPcmpD?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-d8a20f5fe4",
+      "published": "2026-12-01",
+      "company": "フジドリームエアラインズ(FDA)、委託先 アクルへのサイバー攻撃",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "フジドリームエアラインズ(FDA)、委託先 アクルへのサイバー攻撃で情報漏洩の恐れ",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LLVhxbmN4Y1RDZjJrVTNJd2M4dW0zVzJHVDV3ZUROLW0yZTh1Y0dsM2Fpekx3cHl6TERWV3ZBS2lGeGYyRHR5ZGVXQ3pfQkJvaXBEdWZVTm0wbEJZc1ZmdGowZFZhOGlfVVBSWUJ0Uko4QUVCc1E?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-d04b0c8e50",
+      "published": "2026-12-01",
+      "company": "日鉄ソリューションズのCrossMeetz",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "日鉄ソリューションズのCrossMeetzに不正アクセス 送金依頼22件漏えい",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUE0xQzFlY0ZZRHRqSndSSVg1Ung2ZjRDOFlQd3ZEUG1GTElwS3duaG9jWEVHdDZxbHFuaTBrczNXcVIxd25iMjNNSUFJc3BVWDNkV2RQV0tvWm04TjFIa3ZiUkE5SFlFTGk1OGF6WjlsWEZmQVFhUW5SNDZJZlIwZVdGNEpReWNCYU5F?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NRExMNTl6QWNLbVhmVE4taFlvYzUzQkxsX01xZWY2RVR6Ykx3WVByR25wRnhBdkhyeE1PcWdwY2pNUEZwcFdiQg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-b0f5d77524",
+      "published": "2026-12-01",
+      "company": "あいおいニッセイ同和損保、サイバー攻撃で保険募集人",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "あいおいニッセイ同和損保、サイバー攻撃で保険募集人の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUNyUklUVDRVU3hEdHRRLXlzWnRjbDdyVlRTZVFkOXNpcFlUbHBCSm9sSjJIczczNkg4ZmhNS2Q1X3cweUZHaEVFV0k0ZFF5QW91ZElFVlZ1MWVlcW01WkRHS3lKSjdSM2t3b2x4YWkwMThGemVuVjU0Ulo1dDZ5bGE5dWFjVEpMTlFLZWRxUFBGVkJzQzlRNw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-8e99d185af",
+      "published": "2026-12-01",
+      "company": "SBCメディカルグループ",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtRTNOOW9xUWxFYnl0d0xoQjRJYk9NaUNaTnRKUTVRbVdHU2FybTdhd1BrTlBOMjRhTHVwaml5WkVCYWdCZWF3Z0VmblVUMmt4QVp0aGtKcktWb2k1UU42QzNJR0VZWEhmbGRfVg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-81e2d6f3a6",
+      "published": "2026-12-01",
+      "company": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xR1ktOGhQRXFBbFplWUpWZ0Q3RDQyWDZEejA1ZWh6dHVzVWJWTEt4cXhsMjZodzhNRnNRZE5Qd3ROS1JXNFJiZ0JHMG1YcHVSNnNZcnZBMy0tQ1lmM1VoTXdOWjNZOTRqcnc?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tbmpTTldMOU5OZ0wwamJqc3VFS1ZrUC02Rmkzb3hkYmRhOGFFX2hHVlRqT2Q3elVxdnpqYWViRUVpZU9xZkVqT2FYVEo3REwwazR2c0VPY3FPd2hMVHlwaElvWFhMaWh1NjE4M1JwMWdLRHVETmN0cG82cjPSAXxBVV95cUxNLW5qU05XTDlOTmdMMGpianN1RUtWa1AtNkZpM294ZGJkYThhRV9oR1ZUak9kN3pVcXZ6amFlYkVFaWVPcWZFak9hWFRKN0RMMGs0dnNFT2NxT3doTFR5cGhJb1hYTGlodTYxODNScDFnS0R1RE5jdHBvNnIz?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-7cddc7b5ed",
+      "published": "2026-12-01",
+      "company": "情報漏洩の楽天証券",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "情報漏洩の楽天証券、説明不足が招く不安 大株主みずほも会見促す",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qMUxXZTlBc090V3IwdmdxdjlfMEVFN3B4S1RpQXlxU1R6UzNFRl94V1VXTzhsbEJITTd0SHdoNTdxVVBxZ0FPRm5tcFB1ZmpIWjJrbVdTMW5udjBwc3NUVlFnb1pnQ3d2Z2NCQQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-5ff41b40f6",
+      "published": "2026-12-01",
+      "company": "スマートニュース",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "スマートニュースが不正アクセスの第2報を公表し漏えいの可能性がある情報が拡大",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMNmdkSGl1MVZFdmZUYjgxcW1MRjFscVFDUHNiWWZZSUlDbUxEMjRZNnpmSE5GUGxxdmRQZTc3UVlxNTdyeXYxNXVQU2EtdUdQaUE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-5958400413",
+      "published": "2026-12-01",
+      "company": "ENEOSホールディングス",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "ENEOSホールディングスに不正アクセスによるサイバー攻撃、ファイルサーバから情報漏洩を確認 個人情報漏洩の可能性も",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeUo2M2tIbmhYQUJTRjhJMGFzWThaQ2kxdHh4dkZVYjFVQXYxdGlhc3Nzd053YUhPTEpjODhsWHdnM2F4amtpT0ZUYWFRNUV0ZE1zNXFOeUVnQkRqYXV3N0lKa0lJWVRjQkFMcG40TzctUXdHbDltS0YteER4aDUzVzZ1WU9uTkFIZGZGWFFvUEVsR1docHA5NUl0UGM?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-4017be1624",
+      "published": "2026-12-01",
+      "company": "三菱UFJ、顧客の管理番号5万件漏洩の可能性 委託先「プレイド」へ",
+      "service": "",
+      "affected_count": 50000,
+      "cause": "報道自動検知",
+      "summary": "三菱UFJ、顧客の管理番号5万件漏洩の可能性 委託先「プレイド」への不正アクセスで",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHpqTDg5VFJjd2RKTzhydGlXTklmRTdYZnMyTHBMaV96MjE5Q3I4QUtuckZLVHdQYk9ONGFOdE00a3VtNkNXb05yZlBIYTQwbVo5ZUtaR1pVVUpVeEtySE9vMDRfNHhKYjNxbFQwSGJIaW9xTEJMSDcwRER3WTNsWnZhenh0OFN3bmFZNEc0ONIBlAFBVV95cUxNOHVtY3pvZU1VZFJoMWlJZWRnc19BcmdFZmhRTzE4c0k2Y25EbW83SXhiSHdKRkE0X3paMERCa2xvRXh4M0pXS0VFYS1WTHRrbm9nOFRYbmNwRkhENHVka3ZwZ1Z2X01RWFVqYWhIOTRfOGs4RTNLaGU0SGF5ZlYzYkpwZ1lQR2FERXdrTldiRVJRTGJj?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-384facb7a5",
+      "published": "2026-12-01",
+      "company": "楽天証券",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "楽天証券の情報流出 「人災」のそしり免れない",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TWtsUGpWbzJUYkZPcVFYSTdJd1VtQjVfUkdiN0xaZ0VfdklRYm4zLVhFMXh6MGROTl8zS1oteFN3VnA0c2poSkdib05Wa3YyZUNjREp5LVhUUQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-2d9f00c0fb",
+      "published": "2026-12-01",
+      "company": "食べチョク",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "食べチョクに不正アクセス、生産者の口座番号流出 ふるさと納税利用者も対象",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPSHRjUDlkSjZVMlZPZHNpOG9tOEV1NGwxbVVyXy1FczBFTjIwcGs3bWUzRk4xVGlJR05aclRMZFd3bHlneUNlQTNSallzUjFPekF1eEltRjR5NThhYS1Xdkc5T0RTRmJrYkJ2N293MzdIMXBY?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-29f81ef1a0",
+      "published": "2026-12-01",
+      "company": "みずほ銀行の一部顧客情報",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "みずほ銀行の一部顧客情報が漏えい ~ プレイド提供の「KARTE」に不正アクセス",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yMktyYTRqNy1wQ3JjZTQ1ZFpqQTYtVVA3SmZSZi1rLTR5eEliMFA3UXViaVdmbEpsZHJKOWJ1Mk8zVmI3WGRwVEdkQkxXYXVPWHB3dDhKMEJRdjc0anNWQUVxZXJaTmpnd1VwSA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-27a1877761",
+      "published": "2026-12-01",
+      "company": "note、外部委託先2社へのサイバー攻撃",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "note、外部委託先2社へのサイバー攻撃で個人情報漏洩・漏洩の恐れ|情報漏洩のニュース-セキュリティ対策Lab",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdTBvUXB1SUdXMV80bF92cUtzWE9ORnRiQ0w0QnVjMW1hRU5BQXNDZkRPRXpDaWt1U1hGRExqdlgtZVVmU0gwYU41T09zdjZnM3hMTi1mdU03SnM5ckJIZmZEOWdldXR6VU90UlVjbGlqVWVKdFFLNlZPc0g4SVNuRGtZLXI2bTljYkhLOWFYaFBQa05UVjI0NE1TNXF3TzU5?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-19f2fc0cf8",
+      "published": "2026-12-01",
+      "company": "パスキーでも防げない情報漏えいとは? 楽天証券に学ぶ「テスト環境」と顧客保護(ビ",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "パスキーでも防げない情報漏えいとは? 楽天証券に学ぶ「テスト環境」と顧客保護(ビジネス+IT)",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm0xTXE5ODVscXJHeWhKVkx2ZjZEZ2dITG10Q1Q5RFZOTTROYy1hZGZTd3NGbjREMzJ4Rm90NUhyWWJQZG1FUEE5eUR5SXhhdGVSZWhSVlB6b002REhiNmhETjBUcE8xU0VQM1pqNmIxQ3oteDE2Ul82d2p1VGZzRVhRNUNNNGl3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-19273db97d",
+      "published": "2026-12-01",
+      "company": "「サイバー被害110番」運用開始=不正アクセスで企業専用窓口―警察庁",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "「サイバー被害110番」運用開始=不正アクセスで企業専用窓口―警察庁",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wb1VWRVJoNV9vTV8zU053cTBXaGdnRTd2ZWdzQzhXOGxTTFNaQWtYbFN0c1Ixd2M4UHNkVGdtZUFCVjVweWFWaV9PaHl5LUxPOW1OVA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-13072da973",
+      "published": "2026-12-01",
+      "company": "IIJのISP向けメールシステム",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "IIJのISP向けメールシステムに不正アクセス、最大13事業者のユーザー情報が流出か IIJmioには影響なし",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91blFtbGVjX3dhdWVCbzZwMjNLV3ZvaGRtZ1RpeVhwb0s1WGhneUsyVVQwanFlYmVZSWdfb2djbFI0OFNhYTdJTlJkR1lYQjFYNDJUZ0Rhel9PZ3EyZjlEX0prWFhfbVVfUlZoQTEwQXHSAXZBVV95cUxOdXZYWkx1SGNrNjAzWXFDeHJMb0Rtd0ZnalZaWmJ0VzlrbklENjlHc1NPeWxpUnZ5Ty1LRXNnb0N2X3l6RHlvYnF5NmRxS2dYcU9UN2NHYzZSNkc0d3ZxeldFUEl1eTFvaWFnMmFKeS11MG4zcHFn?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-1169a4f4b6",
+      "published": "2026-12-01",
+      "company": "みずほ銀行が委託先KARTEへ",
+      "service": "",
+      "affected_count": 33224,
+      "cause": "報道自動検知",
+      "summary": "みずほ銀行が委託先KARTEへの不正アクセスで顧客管理番号最大33,224件の漏えいを発表",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2YmE2Y0NjMkJGR2Rrc1J0MzJyak4xTVZSVjNSeGc2MXpsWFdER3VoMWVDX1RsSDZaSEpEbVlOYWxnM2FCY01MYjlyMzU2RUZ6Z1E?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-auto-0282203610",
+      "published": "2026-12-01",
+      "company": "不正アクセス",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "不正アクセスで個人情報流出続く サントリーHDやノジマ",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrN3hQRjdhcEZIUzNlNDF6RThLc0pHUkxzeU85TWpoZjBNQ3NWbnRGazhqMENBVi1yNnBkcXpSaDNmUHIzM1c3bDRmNExJMFJJNUoxLXdoZnByWklpWGpSYk5pVEVrTlFMQTdYTVBQeGpQZ29VdlFPdV9nQ0w?oc=5",
           "official": false
         }
       ]
@@ -359,7 +710,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "株探",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBVktRRXhoSkY2ZEkzZFdlLU1JV0dJWHIwS3hpdGlaaDUxTTV1QjhPUkhrRnljMVVETnN0c2VaS3VZX0ZXbURTbkV3dENaNmxRUWc?oc=5",
           "official": false
         }
@@ -400,6 +751,40 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-e4d3a982a2",
+      "published": "2026-11-30",
+      "company": "個人情報漏えいに便乗した詐欺にご注意ください",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "個人情報漏えいに便乗した詐欺にご注意ください",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "取手市",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdk1PM3BfeHVpd3JDN01UdXY2YnlaY0lzUVJBWWhad3hQNEN3bFAyYy1SaGRnQ3F5WEpYNVR4Y0phdWI3TWtsVTVJa0c3MkJBckJtRDJBZmFIS2lLVUJmR211QURBem5CdW9jcTlTQlZpSVh0Ykp5QzJ4ZHlCbGFqWnZkNEpEWExHbzNIMw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-e4bc8f43f1",
+      "published": "2026-11-30",
+      "company": "厚木市立病院、最大2800件",
+      "service": "",
+      "affected_count": 2800,
+      "cause": "報道自動検知",
+      "summary": "厚木市立病院、最大2800件の個人情報漏えいか システムに不正アクセス",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "カナロコ",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ra2R2cURrczF2bl9scXBvZHIxWHA3Wll6Ni1CYmwxSzR1dnZ1SlZIMTZaSXRDVW5pa3ZJSFJNdXJtbmZjWGN3ZWQ5VlBUampGUVVzYkx2YVJ6a090cjBBSzloekdhNFJiOFZ1MQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-e46e93dcb2",
       "published": "2026-11-30",
       "company": "ボストン・サイエンティフィック",
@@ -417,6 +802,23 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-e22c934176",
+      "published": "2026-11-30",
+      "company": "白石町の歌垣の郷ロードレース大会申し込みシステム",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "白石町の歌垣の郷ロードレース大会申し込みシステムに不正アクセス 個人情報漏えいの恐れ | 行政・社会 | 佐賀県のニュース",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBybXhuak90akpmVXRzSHNjYkJ6Njd4eDRDRllmeTVZWF9TQ3FCWHExZG01SkhUTy1UY3BBM24wN05VSUo1VUhyMFJSV3R4eG1WalhCRE5B?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-e04fcf091f",
       "published": "2026-11-30",
       "company": "サーティワン、最大817",
@@ -429,6 +831,40 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUno0QlZpUndERUkwUTdXbG1sNFgtdTRiaUVEbXFkX2I1TW1hbk9GUFByRVc1aEozR1FuaU1NOFdEY25CcUxNV291LWlsMUlDVlRlb3NvaFVrOHhCWXRjblNEbjRkd3F0R3F1NG5n?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-e041c31d8a",
+      "published": "2026-11-30",
+      "company": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年の歴史に幕(ITmedia NEWS)",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93a01HRFBjS3B1aWRNckhzYWlMd3RPQ0tWbmxIMmVNWm5rVVdRRDBWWWotbm9LOVV6cktVdW9hUHJGcnlUMXN1WGxtbW9wWnhOemZ1cG5qWFNubkFJSk1ZMHFBTUtHUUlZRUxzZ3RNR256ZDJGMFpSUG9aR3ZaVms?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-de900c9aed",
+      "published": "2026-11-30",
+      "company": "日本アムウェイ「amwaylive",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "日本アムウェイ「amwaylive」に不正アクセス、会員情報の変更や不正注文への対応を実施 サービス再開後も一部機能制限",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2pRVnVGNWlrck92MjZNNXRjZGUyNTBxdERYUnY0RGpiaXQtVXhEeE5XSFJyejV0ZTlxVTlSekhGcVpRSzRtWVJsSG4yNjEzR25MRTBTSXhuQkJrbkpuMXVqZ2hNdF9PTVZROEExNXVENFJ6bERZZWdlZnhLRlhMYXZZWEtNNUNfYUh0WkcweHBuQ2ZsalE?oc=5",
           "official": false
         }
       ]
@@ -519,18 +955,50 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-c82ee6808c",
+      "published": "2026-11-30",
+      "company": "IIJ",
+      "service": "",
+      "affected_count": 310000,
+      "cause": "報道自動検知",
+      "summary": "IIJのISP向けメールシステムに不正アクセス、最大13事業者のユーザー情報が流出か IIJmioには影響なし(ITmedia Mobile)",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "INTERNET Watch",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wcjVHajVESnZvemlDcW9oQlpXbWVYbko0RmRBVjJIelN5SlhpdUEwZFl2TVFTa2I1aXZDcmpjMU91cTc3R1lVQ1pVVi1FeEFzUTVlSUxBajFSUm5yNkY3RU90SDNPWGM4REg0?oc=5",
+          "official": false
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ManJhWnZXajhkSlZDOFlBSm1McGlTQTdWcTh0RGgycmdVaThpMjBjTENqZWFZUktLRjJBcjZWZkMzalVCY2kzeGZwN2Q2bXNteFpGUXB3NXdhNGRmdHU1Y0ZOMW9WMGM1N2Yyak9VZXVzbzhBRUFFaDdTak1uZGM?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40V1pjMDJoZFFuSmpqTGZvN1g2RHlFZU9mb2hIcHpfSVJNYl9zS1B4bUx6cFAtRWRJLXVtTEVkOEZlRzcwTzVEaDdxYmxZaEp2bzdzaGt5Y09DMThVUmFzU2hwSHB3YU0?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-c4c159432f",
       "published": "2026-11-30",
       "company": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ~",
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ~ GoQSystem に不正アクセス",
+      "summary": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ~ GoQSystem に不正アクセス 5枚目の写真・画像",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "ScanNetSecurity",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSFp4MjFaT2pDSmdFTmh1NVdQbHRycG1oMEtsNXZRR1NGOTJicGlmRndiOVFTTmJJZWhjTzg0d2JhOHNKeXZXSDhPa0lzUkFCdktNNkIyM0dkcERXZ3ZfOWg3cHZxUWVtUk9kdA?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hLVM0XzNlekZDdGcxY1hyVmwxcVZKWFA2V1JwcGZMUGlDZGxVMHJ5a1VXc2lJS3gxMTNLSXBSZFNmZnpxdldSZHd2bFZTMzIyUFJDd2NPQVhlcVBSYWhob1FnOTRoeGV6b3FaRFFMZnVJUnh0Z1E?oc=5",
           "official": false
         }
       ]
@@ -582,6 +1050,40 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Pck5hN1dKa0xsa3VQWVdWMzJSMXVYZGtDRmw4ZFVGUzFMNDlWN29Ya3pSc2JhaENUXzJ3TjFiYkR4cFl3eU9zOWhRaU9Bcm9UUC11MDRudHFibkEwZ3JRLW5zTzJCTGpLZzRhMEsxTHRTeXhMRF9pdkVR?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-b0e3823f48",
+      "published": "2026-11-30",
+      "company": "ミズノの施設管理システム「BIZ MANAGER」にサイバー攻撃",
+      "service": "",
+      "affected_count": 21217,
+      "cause": "報道自動検知",
+      "summary": "ミズノの施設管理システム「BIZ MANAGER」にサイバー攻撃、2万1,217人の個人情報が漏洩",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjVOOGRic1owTHBmZFVha1pUN1dnSEdubTBMRVVPRUc5N3BLWlJxNHZqNEUxT3cteUJHWWY4aDIyWU42U3N1bUpXNWI4cnBPbjZtV3l1RFJsb0ZzcWRXM1VieU42SWJVLXdQOEotTUJtcmpHcDhoOXZmX3dmQXpmZDZJcWMydThsUlBQemFTbGVNU0xHMHYw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-adc3b85262",
+      "published": "2026-11-30",
+      "company": "ラテンアメリカの取引所Buda、外部会計システムに侵入され19万人",
+      "service": "",
+      "affected_count": 190000,
+      "cause": "報道自動検知",
+      "summary": "ラテンアメリカの取引所Buda、外部会計システムに侵入され19万人の個人情報流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aFlPblN2bkJ2aHpTbE9wNW1fRnZyZm5XNHFHOUhPZTl0VWNUbDZfWHRiVEZTTHNBRG9ORjV0RGNpYjNmWDNaWDBXeGZ0bW5CTkZuMW5jUV9TT09DVzZTNGlxR0wzN2hkem8yNEJSb2lORm9L?oc=5",
           "official": false
         }
       ]
@@ -689,6 +1191,40 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-a1251914fc",
+      "published": "2026-11-30",
+      "company": "三菱UFJ、顧客管理番号5万件",
+      "service": "",
+      "affected_count": 50000,
+      "cause": "報道自動検知",
+      "summary": "三菱UFJ、顧客管理番号5万件が漏えい恐れ(時事通信)",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "時事通信",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkLTloVC05Mzg3WGxHUUJZRDZtTkZ3aDVSQ2dwUGtUVXRDM2dCRGs5MXFzQzl2WFgtZ1NrNjY3bk1RWjZlMGp0WUFaSjlIN1BjejVKakR5ck5oQjFVMlRFNDdaXzduazFzV2pZNzh6ZGY4UlQ4ZU9QTVJOWlNPMGM?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-9e861615e0",
+      "published": "2026-11-30",
+      "company": "ジャガー・ランドローバー・ジャパン",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "ジャガー・ランドローバー・ジャパンで個人情報漏洩の恐れ-委託先プレステージ・コアソリューションへの不正アクセスで",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVl3UDhLbXBHaWppS0hCS3R3SnZ3Y3RaX1ZnZjJTVHpWOW5EZlZiR0M0S1N0WTl3T2xHanhTM0VHSllvOFMzY09IcGduZVBwbWtnQWhiTFBHWkpXMnhHOGU2SEo5NnJRQ0dSNTRJaFB1XzZNeHg2aVFfYjFyZkc3VFBFNGowd2pENFFySTNJUTFPLUI4TFoyRXo3VXBjQ0R4Yy0yLWFKeEZ6SzFMTm8ybmEyaTA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-9c2d4bdbac",
       "published": "2026-11-30",
       "company": "米空軍のクラウド基盤「Cloud One」にサイバー攻撃との報道-FBI・CIA",
@@ -752,6 +1288,23 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FQko2SXlRVFVpSFY0M05iVTJjcGF4N3hLalBUY2M1TjJHSm12cUYwRENrNk94X0xPUS1jY0JhbVdvTmc4RjNMTUpUZV9WcGExN0R1U0lkWQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-8639430f7b",
+      "published": "2026-11-30",
+      "company": "KT Skylife",
+      "service": "",
+      "affected_count": 70000,
+      "cause": "報道自動検知",
+      "summary": "KT Skylifeで個人情報約7万件漏えい 業務システムに不正アクセス",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUE0xQzFlY0ZZRHRqSndSSVg1Ung2ZjRDOFlQd3ZEUG1GTElwS3duaG9jWEVHdDZxbHFuaTBrczNXcVIxd25iMjNNSUFJc3BVWDNkV2RQV0tvWm04TjFIa3ZiUkE5SFlFTGk1OGF6WjlsWEZmQVFhUW5SNDZJZlIwZVdGNEpReWNCYU5F?oc=5",
           "official": false
         }
       ]
@@ -869,7 +1422,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTJFMVV0NmpOVE4takZNb3FRRFJ5eFVqT0h2RDJkcExKeWVKU2ZIUGFEREQ3SkxxWDJZSGZjRXFKYi1QNXRYSm1nbWw1TXE5NFhTOTJmaGVsalE4TVRFdzRudWFDNVgtRTRuT0RfS3BQVW0yOENZWFUtRFZpN1Bkb1BVVUhzMzktSEU4ZnVOSEJoSzF1OXBXVU1Kc0VqdWFaeVhJ?oc=5",
           "official": false
         }
@@ -899,17 +1452,12 @@
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」(1/2 ページ) - ITmedia Mobile",
+      "summary": "楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」(1/2 ページ)",
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OU2xMQ29aeXpDUll4Q3docHFFN2J0RjR0UVlCMHRMbHZzMm02NTJSUGFUU1UxbloyTjk2ZmFnMFkxbGhmSWtfQkhaa19vdGhvRFV6MXN3RThhT1RRbm40aC1qRmtZLUZjeFVtZnN2eFVIUGtkLVNDb2pBQVZ0NkE?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LLTcyZVFUUWdFbUk2ZGs0U0xpMER6M0RETFZaZEg4NGoyZGtxUkNmT1Q5Tk1aNy1kU0JTanI5eFRFUUJDa0plUGpBcmFjRUVsd2RpVUFvcFZJSlVVYVBHZHZGM0ltb2lDcWxjUnZkONIBaEFVX3lxTE1mYTc0cUROYWFlZjhKY0szdkpadFBLRGlQa1dGR1RnSmdjNHRxMkJJVWR6OFJ6UmMzbnI0akFGV216YjhlSEh0QktnSXpsWGw5MlIxSkVtODlLbEdMaURUdXo4RndKQ3gz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OU2xMQ29aeXpDUll4Q3docHFFN2J0RjR0UVlCMHRMbHZzMm02NTJSUGFUU1UxbloyTjk2ZmFnMFkxbGhmSWtfQkhaa19vdGhvRFV6MXN3RThhT1RRbm40aC1qRmtZLUZjeFVtZnN2eFVIUGtkLVNDb2pBQVZ0NkE?oc=5",
           "official": false
         }
       ]
@@ -932,6 +1480,28 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-6d909b2efa",
+      "published": "2026-11-30",
+      "company": "武蔵野大学",
+      "service": "",
+      "affected_count": 8242,
+      "cause": "報道自動検知",
+      "summary": "武蔵野大学のランサムウェア被害 学生や教職員8,242人分の個人情報流出を確認",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YVk5IRGZDbGhONjdabnBWaXVvVHp6Y19ZU004UnJLaVRtc25YZC10eUFtZlozVF9fa05ZTU5uYzYyc1VKNzRnclBFY1dnZlhyZTh3M0RZRE9iNUJ0TmFN?oc=5",
+          "official": false
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNQUNTU1pFYk9lX092ZHhpVDJvb0RSYmI3b0Exb3ZRMlZNWnVfWTNiVUFIdWhFcTN3MFl1dTZmdUt6X1Bod2VZQQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-697edd18b5",
       "published": "2026-11-30",
       "company": "サイバー防御「戦略的に",
@@ -944,6 +1514,57 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1cGh5UVk2NF80NVhRY0NfYTF0S3lxOVU0RmlJR2NFb3pJVU1QUG1DWTR2SlI3N21MTGFlcWgtZkw1Y3pEQUpvOHBCdk9xZXVsZ1E?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-60ce75053f",
+      "published": "2026-11-30",
+      "company": "教育ソフトウェアのサーバー",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "教育ソフトウェアのサーバーに不正アクセス、一部サービスを停止-8月にも休眠サーバーでランサムウェア被害",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDBOWEowcUNQTFBJX1EyY01XZTZHX0IwWmxQQ2MyVlJhRzF1UTJkTlotczRPY2Ftay1JQ3B4VkJfOG13TG1Xd0poUDl6dVRBX3pDOTZrOGNqWTA2Q2Nkc2xKY2lYSzFTODZSVUNQWGlVQnBEMTVSVnA2YnFTNWtVVUgtdV91eEJpajdCdnBIUzFkMVVmcW91WEFJQThjOUg5UmZ3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-5ead7d0c99",
+      "published": "2026-11-30",
+      "company": "厚労省、行政文書ファイル4件を紛失 職員ら約1,400人分",
+      "service": "",
+      "affected_count": 1400,
+      "cause": "報道自動検知",
+      "summary": "厚労省、行政文書ファイル4件を紛失 職員ら約1,400人分の個人情報が漏えいのおそれ",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80OUdKbnEzVGFwQ09LVDdjT19ZaS0tR0owcDJaYzFVcVJXNWVZODhRRXVobFdqU29uNzJKbTVVSGlkN2pudXNZYWVCa0g2V0h0eGF6WTY1ZEZndTdnUGFKakxRRkd3UQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-4ff80db8be",
+      "published": "2026-11-30",
+      "company": "ランナー向けサイト「RUNNET」個人情報最大1万4千人余漏えい",
+      "service": "",
+      "affected_count": 10004,
+      "cause": "報道自動検知",
+      "summary": "ランナー向けサイト「RUNNET」個人情報最大1万4千人余漏えい",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6VWlaRm5zVHZfZkQ3al9MQXRxTkJWT1dxR2tlS2RpaFlUWnB0OGVNUVNKdmlwU0Rkb2J5Umg2WkkzMXRQTTJQWkI5bFpscGYzd1hBMmxqbXdEWjFXc3U0?oc=5",
           "official": false
         }
       ]
@@ -976,7 +1597,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "ScanNetSecurity",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uYTRWSEhoM1RjYnpfUWxtQUdQSEF6eG5tNVZHOGxlNmhPVlZ5UXZnT1B5VWtBTUt5b3lxVk54ZWNIZEVMYzkxc3ZzUFp5RW9pbTNJZ0lhSzJxYWszM093UDFJYlRNbF9vZmY2YQ?oc=5",
           "official": false
         }
@@ -993,7 +1614,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEZOQ2c5YVBWYXh4dmdzV1pIUFFCYmZfR1NBVHpna2tzbHBLa2I1c1JGbzBwTFF4YUpDQVJlR3lPeDhwZUplcWpYZHVNMXc5bUVjbG9sQ1BVTmpqRTFSOExObDdPUjA1VXhza3FhRUZ1a3RHOGNUdjVQemJNT2Vpb2ozeGZITzZyUHFBVkUweDBVazJvd2dtU094amp2S1U4dUpWVw?oc=5",
           "official": false
         }
@@ -1066,6 +1687,23 @@
       ]
     },
     {
+      "id": "2026-11-30-auto-37ed8d3279",
+      "published": "2026-11-30",
+      "company": "チョコットランド」など5タイトル",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "「チョコットランド」など5タイトル、不正アクセスによる停止から再開せず終了 ハンゲは年内の再構築を目標",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBabnEwS1J2MjFxWS1nODIxcFlMY1o0c1dZcXNqeVRlTVByU0FXMmM0bmh0NTl2NE9ocGpGTWlsVHZfMUNQZFh6NjZxVUFQLUtESUplcHhKdTgza0YwQktpRHh1eGlXYkthRXhQWGlB?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-auto-36a8f34f82",
       "published": "2026-11-30",
       "company": "ビックカメラのシステム",
@@ -1083,6 +1721,23 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11V2RSaWpFTlFpUW04b3ozdHhNRlFMbkxfaUVaOHJJWGVoSV8zbXBJT19xUUVtdmR1S1JHdVQ1bEJ6cG9ZU3VVVTR6LUpycDAtLVZsNTlDWHFqRGlGRm5v?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-33e9e58c80",
+      "published": "2026-11-30",
+      "company": "大規模漏えいで見えたIDパスワードの限界。次世代認証システム「RC-Auth」は",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "大規模漏えいで見えたIDパスワードの限界。次世代認証システム「RC-Auth」はどう挑むのか",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WWZYejZyU090UlZ3c2t3LW04dHhSeDFvRFZtbW9qWW9jUGZkT1VhQWZsbmJNR1Nrc1VONDdfV2VzVjNMWWFSN0xkOVNqRWN0SzRmWVZKbXVFUWs?oc=5",
           "official": false
         }
       ]
@@ -1132,7 +1787,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFRiR21GQS1qWDZOQVRtX2ZKNXRERGw3X1F4OVJwZ2NVVTkzWEd6Q196cHJxbnVEMEhkT2t3Y0UydmxHVEwzeUE4eWVJaTdKdkFWWU55MDUwMjZQVXVjRGNfSGpJVlNCRE9WRnRoS2VVcnpiUmt2aW5nSXBnUXhPS3ZsQ0JGcmkzZzd6RHc5RQ?oc=5",
           "official": false
         }
@@ -1149,8 +1804,25 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "読売新聞",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ibU4yaS1TaWN1Z0F2WWRERmN4bjFabEFBeGoyLXk1N0VBbjNZbE9kYjJoRWdud20wbXM5bkNveDZvYW1tTmpPeUZwTEs1dDNaZmpMRmVtNDZJR1ZiRFJHTktaRVczRU9sWk4zV2o5UW5iZnhHMktHTEZOc2RFUnM?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-auto-16d4ef343d",
+      "published": "2026-11-30",
+      "company": "韓国KTスカイライフ、外部ハッキングで顧客の携帯電話番号7万件",
+      "service": "",
+      "affected_count": 70000,
+      "cause": "報道自動検知",
+      "summary": "韓国KTスカイライフ、外部ハッキングで顧客の携帯電話番号7万件が流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xV3BaRjNfRUktLUY0MzRFblpxdGJoRmhobWF2YzNLd0s1WEtuRlBLMVd1cFkyampacXBnOHhKQ1NnaWZkUi16NnlxYmNOTzdaWEZRMFdqX2g5V1hibFhBV2NtMjVnMXpNNjNaZ3E2UTR1cm1l?oc=5",
           "official": false
         }
       ]
@@ -1295,13 +1967,8 @@
           "official": false
         },
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVU4Ym1KVF9oclg5NzRuS3lGTWd3MWhJUnRFdk1vTHdTcmhwVGs5Z2h4WlR3VGZvR3pEeTNuS3ZkdHlEQnhPbXVRSmhMYVBPSHlBRkJSMXFOVnRmYjJpWGRJaDFJbXZ1XzQ0c1p5R3BuYVN6WFVYUEdIZDZ0SE5sSU5MaGF6ZFZfdTdFcDdR?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Q1lvcXd5cno5VkxOLUY4OWVvdmVQUzVXMkZpVEJjQndKQVhzQ3JRazZ6d0JLLTgwMXprTlhTbFZzSzZ1djk1cFBrYXV1X283aFJ2Sl9oWDlUbHlsTXpEXzFJVS0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVU4Ym1KVF9oclg5NzRuS3lGTWd3MWhJUnRFdk1vTHdTcmhwVGs5Z2h4WlR3VGZvR3pEeTNuS3ZkdHlEQnhPbXVRSmhMYVBPSHlBRkJSMXFOVnRmYjJpWGRJaDFJbXZ1XzQ0c1p5R3BuYVN6WFVYUEdIZDZ0SE5sSU5MaGF6ZFZfdTdFcDdR?oc=5",
           "official": false
         }
       ]
@@ -1419,7 +2086,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "KOREA WAVE",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdjVTMVZNdlE2cDlxdkgyWDZCYVMybVlXWGZPanNUV1drU2RRRFVrRTJmdTc0cG9GVnZiZFFjTEtzb1NpbVdOX185dTNhWU9JRHJUMGJhd0VSUTdXOUFPQWNMM2lxdzFtMV9iY1J3ejB1VFdQaXRBQ1RBWHVUOEE?oc=5",
           "official": false
         }
@@ -1453,7 +2120,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeU9FVVBHQmpzbGxiWUpVVXM1WG1kTnhMbXFQaUNWWk1pVFNadW5Pck9LMFRkeEFHNGVrLXRHUUdJZW9CTDFHcS1aQ1BTV1FQQ0J3bDNMQk5zaGl0ZFJnRUl3U0lxMmhNSFFZdE9HYk16NUNpQ3VlWHVlTmlVWV9XaW4xUXVqTG94dk1jbXVyNGEyS1lY?oc=5",
           "official": false
         }
@@ -1596,16 +2263,6 @@
         {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PclgwQ09GcWxFa1h1ZTNrR1ZPeWg2YzExbWZiLUMtcW5yRTluaW9sS2tUVkJYTE1EU214ZGx0Qi1rSFd3ZUdYUENpck1FQWY4Z1p6cEdxem5RNlhBU3F0YUFZMm5kd3FIVjRpTg?oc=5",
-          "official": false
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wb05jRzdWaEdnX18wRUQ5aDhLaWlwMHk5Vnk0X01SSHJsOTVOTkV1c1hVTER3VWgtVzk5Sk5YQm5JeE5GczROcmlXTy1NR1BDaU5taHhFZ1EzWW5HeVE1RGJhWFpfa2NzUTEyaGJicmI3U1AwWEZCUDRScHlmV1E?oc=5",
-          "official": false
-        },
-        {
-          "name": "NOVAIST",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UVmZWYjFWREF1dlZoek1VYUVoN1NyYi1NSXEtLS1CVTNWY09LZEhLRTJfM0ljODB3MjA3ZVV2RWFtZmNJdHJRQk5UcWVqZGlhT0cySHduMUZKV2ZodVRV?oc=5",
           "official": false
         }
       ]
@@ -1825,7 +2482,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81ZjFZdmdzeE5NZ0dNeWwyMVIxYUdZbEdzX1Y1T09jQU5tTV9yZXpLdkQ3VlZqVWRqUlZDLXdLVWxHUFlVVjU3STQydkhXblNDT1BMVUlENDMwbFpzZXZjRUpOMHF0UjZuN0stTWJCUHBSZEpaSnh2VHlWeUlURHc?oc=5",
           "official": false
         }
@@ -1852,8 +2509,8 @@
           "official": false
         },
         {
-          "name": "株式会社アクト",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Md1VOWklDazN3Z2dmSG80cFdOLUw1a1BVZEppamIyMFAyd1FocFNqUldRbXRnblIyQ1kzdjVQWmVRclRsQ3JtSg?oc=5",
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5MUNlaWZJRUZURjNYTkdNcmZLX3hCYmswcTlzTmc2YmVUUnNXeGpybkZ5ZV9YbklaMDRjSlYzRDJrT09HWnNQVVRabE1tMElHaVhBX0FkejNPbzMzTmdhbmphTFotVGVweDU1SGxTNVdLVTF5?oc=5",
           "official": false
         }
       ]
@@ -1865,12 +2522,17 @@
       "service": "",
       "affected_count": 110000,
       "cause": "報道自動検知",
-      "summary": "GMOペパポ、パスワード11万件超が平文のまま流出 「ロリポップ!」など4サービスで",
+      "summary": "BASIC認証など約11万件のパスワードを「平文保存」 ロリポップで約51万件の情報漏えい:問われる保持情報の管理",
       "exposed_data": "要確認",
       "sources": [
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52d1JRNERIV2hqdEpqaU9kc3RXVjdGaWFSMnduaDdiSzZ6UFg3UEh2ZTNhN2VRYWEteW5CSFh4Qng3SWQ1UGh6STQxSjNzeGVIeVk4Ni1wNTViS1VNR3Y1RS1PU0dZTWFURTI0UUlOMFluUG0wZE5CN19INjQ4NHM?oc=5",
+          "official": false
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1S0tLNF81ellodkN6WXZNXzVVY25OSUN2REllTjB2V3Q4bC05TG5iNk43SHgyUXVYVzRWYUVOLUp6TjhpWTR3cFB2cjJFUkJuM3dPRWxicjFhOXFRYlRVdzRDdXg3eVNMZzFsUVBfSVNPQQ?oc=5",
           "official": false
         }
       ]
@@ -1979,11 +2641,6 @@
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaQ0o5YUZHd0RHR2M4dDNzRkxhbk9UVmNySzl3bUwybTZGRUZEVWFBVjRzRHVHeTdvYmp0Mko0dm1yUzg5VHp6eTIzM3RERnhkaFY5a2Zvanh5bjkxa3Ew?oc=5",
           "official": false
-        },
-        {
-          "name": "NOVAIST",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZNHI4ZkZjdlItdG11LUdxOC1RaWpMZFFOUTFJcGZUd1hZZV9jWk9LdUFzU2l5VTJ1Xy1ycHE5Q0dOTUZ0SzhPZ1JtVEVEZ3h5SnlIMTJjNEpMZU5UTnBacA?oc=5",
-          "official": false
         }
       ]
     },
@@ -2088,12 +2745,12 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "ビジネス+IT",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84aTNPWWNSSTVhMF9GMHh1cWJpSG9hUDhOQ1BzYlB1cmw1OHJxNFJaaFVKQzBKaV9OTldYX2xpMlJKTlFkdUVtVlpObF9zMkhVX21n?oc=5",
           "official": false
         },
         {
-          "name": "NOVAIST",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vaGVzaWw4TkJFbjZZcWVCREZTZGdVS1pnVzcyUlRvUzd4Q05sbU4zS0s5cGJlN2o3SU90MVVvX1BwdU80WkRRRkI5VHNYUW9jUF92TlNSQkIwX016dG1SRXZyMA?oc=5",
           "official": false
         }
@@ -2144,7 +2801,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNU02RzRIWm9haVJOLUFSMmVPUm1Xb0R4bHowQzZuNUMxTmlKYmN2bW1kNVNVTk1Oam9TMlVQLWlMV3NMc3dtNU1DY3NRN0xwNm9iLUFYcTNyN0h0OFY4T3NmZmQxSXRIWXhUU05hSWtaTGFscktBTmktc0k3S2M?oc=5",
           "official": false
         },
@@ -2156,11 +2813,6 @@
         {
           "name": "ITmedia",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ySmdVdWhETW5FUTJTQnZmNGx2SGxTc1I2MDA4MWJIWl9EU3FDZVZ0Ny1VeGJkazRJXzFNajVEVjZULUQ5b1RTYU9USnREeEc5RUFXT1JzY3JhNjJuOW80SXN5LWJNYU1TbkE?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtX2FUNkJIbFRyYXlFUEgzOUU5S3JaMFprbU52MjhEd3pKbGZWZzk0NVlMaWQzMkpfWjNRd3l1dHVyVVUxRzliQkxqREpIT2FpNDM2c3RKRkJhZE9XNVU2azhkY0prazFMd1NpbkhHQTBuUnk0VmtQWU5SdnJwamc?oc=5",
           "official": false
         },
         {
@@ -2232,7 +2884,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbi1WS0djdDlJOGZTR21XRjk3eVh1SHZtTFNzcHF6ZFNydTg4WkNoSXhMSm9ZdzAtNXN5WF9NcEFmSjJPWHJwc2ZiSTF5UUJ6WWFDbWtCeUszOG5qaTJNT0JZdGlxSFZkanc3VjU5N3FBc01FVmJqSWdYZHNSX0MyN2FLdzBCaEhXX2tmcDUtWQ?oc=5",
           "official": false
         }
@@ -2266,7 +2918,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "スポニチアネックス",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OZEoyYl9DVi04N1VLV1Z5bXEtRlU5SW5uU3dNTW1HbDR4MnBjVWJLSnZjX28tSWxLdHpsNW1TaC04U0FCSENNUEdGWVQzdlRmNlNDS0NoVjNCT3ZsRF80YXVuYzYtX1N6eVB3azRVYXhYdGJkcWpPQ2FYXzdqN1U?oc=5",
           "official": false
         }
@@ -2424,11 +3076,6 @@
           "official": false
         },
         {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iOXA0Z3JzdGVWOTFxYmJ6Yk5famxZd0tPWGJLMlh3RzVpMy1idEdLU3RIVUdYS214bGlGUnNadjcySmdtMnhYcGd2QUE2NWdPTzNKbi0yMnp4T3c2YWhvNTdVbEJsYkU?oc=5",
-          "official": false
-        },
-        {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SNm1nUVVGbzJranZvQUh3bDRiaXp3OTJWTmFfelRMcEdsRWRtSWVXTDRDR3B0N1AwekQ2cC00VU5BZ09EY0k5a0dVaEJKT2h5eEpjX1dyX3lzM3JnRkFRTHl0c2p2V3ZBNTZhbA?oc=5",
           "official": false
@@ -2454,8 +3101,13 @@
           "official": false
         },
         {
-          "name": "京都新聞デジタル",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtaDU5dEMyRDZHYWZjeHB1d2NETnlHSmNvVk1UQ2NlcVFBV0FNUXRwemhZUnNYcnd6ZHJUdW9mRnJ3YWRzWFI5MXpxSUZCUXBkUmZ3MHpmb3dkVUE?oc=5",
+          "name": "CNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQk5QdkhOUEl3cks4Sk1VSERqQWdjVld1TFYyQkM4QWVEemw5UmVnbHdIOTJzcXNOODltU0tJQm4tODE4SFhOSVRwZ19QMFZnaUE?oc=5",
+          "official": false
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wNm9pRjNBZ2s3c0MtU2ZXNGlUc1NkdFdXNEw3alRZejVCT2NMUTItS1JCV0duYlpxVkluNENRRVZidnBPQ3RLWWtnVjBHek9MY1owcTh2ZW5pY0pQTHdESnpBQnBNUVU?oc=5",
           "official": false
         }
       ]
@@ -2590,7 +3242,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14SGN6aEMtcVV2WVZIOVZfdkFrXzhzalpoREl1RjMwSnBrMXF0QVZsb2E1dzM5N0FFZmFNNGFRSFh3Z21kYUhFcUxndG5BSEphQUxGYktDMnNXMGs2RVJkYmxhTWhYWk9KeHBQLW1SdmR3bWl1UGpFakEzLXBFN0U?oc=5",
           "official": false
         }
@@ -2641,7 +3293,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTkwOG53QVk5cGg2V2NRaFBRT195X2U2cUhlUzBFdV9pZHU0amlQSnRSVmtwd3pvV1NmenptQml0RlZkZDc0a2otQnZhR1YxdHdHTDJvMUpkckRULXNEcGNraUxCVjNFTnRWVGVtYzMxMmt6RWcwZ1J1cTB1aTRIRWpFTUJyRVotVGVqTjFfX3NhdGU4MVpTOGJjelJmRmYxY1Zn?oc=5",
           "official": false
         }
@@ -2658,7 +3310,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "ｄメニューニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUMwS2dMYk5aV0FHdHZKb2tGQTllLVJ4RzRJLXlLWmFUNnFSaDFKNkJnX21qYU52bEpfM09hMDNFbEdYZE9HZm53ZEd0cUpaTEdlRGNwQTBEZUsyak5ySTFnb0FtcDJzcV84NFdRcnpqTkxSVVRpNnNhMk1yaWl0Q2RfdWvSAXdBVV95cUxNM3hsX2pSZ1ZsaF9TaTNLeWdLUnk4Q1h3WlhaQzVnVXBsc1c4R29ja3dneEZQR2FyNHhfb1NqYTFldXFEcUhtLUdBaW82WUxHcmJTNmRXTTJNNFJqS3drQm5hUFl3S1oxWVBkTk13OUNUbDlqSTd0VQ?oc=5",
           "official": false
         }
@@ -2714,7 +3366,7 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdTRZQUROSWNJRERob0FpUkd1MzdkTXJRMV9CX0NYem82enFFdEl4enJUQmhBRFBvTmlGOU52QWRhbTVERl9QWWVWTGJZdmRwZ0xObmp4Mld4ZC1OVFhzUFYzS3REOWRXaFFiMA?oc=5",
           "official": false
         }
@@ -2833,7 +3485,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80em5iUWx6eW5LaGNfZWFnS1prbWlhZW1VVDJvWllwUG11SlRhWEhWM0RQR2g2M0pOMmROeGlpbEQ2QlhBTk1BSVdJaEx2bXkxVHJwSldwaDBwSEIzdFpwVno0UVRGSXN4ZWxySEdvc2RDLXNmVlFUUExrekVRbFU?oc=5",
           "official": false
         },
@@ -2872,7 +3524,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "Yahoo!ファイナンス",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRExtdk9ETjBmUFNPY05jVXRpUGtkM1JkeTZ2OW9oTzFIZmlwLUtPU0NQVXgyX204WjVNOTQ2LUxvSFR2QnNjYm82MmUySE42TzFuZS1XVTZpN0Y3eE5iRUNDRDc2M3ZLZ2ZQamgxd0xUOFdDNkJZakJOaXFYa0dSa3dYekcxQ0U?oc=5",
           "official": false
         }
@@ -3059,13 +3711,8 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ELVEwazdTY3BUTGgtck90T0NLMUVqRm5FOGN5bFVnaUU5d3N5OGJXUU4ybVlRdjgtbG8wckJ2QnRjQWVNZVNIVnE0SFJCeDhiWXBWLVFTYzRfQmZ1dTRN?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuQ1B5ZVYxbnlwUTZHVS11bWZTQ3lHbk11M2dCOEhJeU16Z0EzLWdCNnpucDVEY0xGX2RiaWJQeS1YakVFWjQ2NUFLdGVkRk5EZUlSaGwzaDVXRXkzRjE1RzVKSDdfWGFLRkxUajNhcWptSC1nWl83VGNWcGNjM0U?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ELVEwazdTY3BUTGgtck90T0NLMUVqRm5FOGN5bFVnaUU5d3N5OGJXUU4ybVlRdjgtbG8wckJ2QnRjQWVNZVNIVnE0SFJCeDhiWXBWLVFTYzRfQmZ1dTRN?oc=5",
           "official": false
         },
         {
@@ -3256,7 +3903,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVYwM2Y0bWJ1SzFQTk80V2xLSlE3c0RFblpnUDdZM0FZS3otaWt6V2JtZ01NQ0doNE1JUEc5X3dpczVfMXltX1Q2OG1kR2hfOHUzM0JEZFNtSzBpUkdoV05XQUp2d1ZWR2J6VzBvcjdPNWxvbVRxcUZHMExtQVpWUk5pczlEMFdiWF85akhRTmhZbm9YWGhnTkFwLXRxWWRycTdUbHdzSDdtUGs?oc=5",
           "official": false
         }
@@ -3290,7 +3937,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "NHKニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aMGs3NXBVdm9lLXBHbUVHWHhqTTZUOWJRVDBjMmJMM2JGUjRpdXV1Vi13NjRBNV9ScHYxdTJxX2lJV1hITFZ1NzdBX3p3ajlGZEVWaXlDVHF5WXNRUDVZ?oc=5",
           "official": false
         }
@@ -3494,7 +4141,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTl2dVVwX0Q5TXVza3FfVmJJb01rSWNsbkVlWDc5S0hiQnhKV0I0SWFycUxuQ2ZpX3Y4N3dWV1laSkkyTkgxdFlzRF9zTDRqWWJuY1dnTzdrZUVVdmRVMmw1cFQ0Z3dKd1ZLUVR1aFZzeHJBaVc1aDd4TnpGN3NwdW1FZVdPaDdCaUVwcGt6UzQwRmJpUVQ1dWstekdaVHcwTGNwNXB3?oc=5",
           "official": false
         }
@@ -3810,7 +4457,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "ニッキンONLINE",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DS2s0ZzBuZVc3RnZWN2RwcEJJWXJMckktRlZTNkhoZVBjYlVTMjRBZHd5dzRGNWxVZmJsajlFTEFPaXpJX2VCb3JzS3ExLTRmd2NGaVl3?oc=5",
           "official": false
         }
@@ -3827,7 +4474,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "ScanNetSecurity",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94eHRtc1lpWEl3ZjFSY1A4ZTk3NDlkeHdLck5HLV9hbkQtMU1jdzFJYXcxU0lBZWlGUnR4OEpoWklQbElCcGhMUE4yMWcwN1E3ODlvcWxNdEVPME5OSGswRmxXQjllRjZsM1RITg?oc=5",
           "official": false
         }
@@ -3866,7 +4513,7 @@
           "official": false
         },
         {
-          "name": "innovaTopia",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vMWNYcUZuSi1HV1F2aUlnVjhCTVhIMXZ3dThaSmF2Ti1RLW9DeUVjdG9Gc05LY2xlRlR6MUhOWEJFOVlYWkdqeU9aSHg0WUFXTWZNOVJpMnMyMEs1VFVtb3pPby1qendRWTN3Q202Z2ZQeWc?oc=5",
           "official": false
         },
@@ -3876,7 +4523,7 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "株式会社アクト",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14Z3Y0TXBBX1MwSWJlY2habmdLMUpQQUc4MFJmel9KajJJV3hsV1NPSi1XcmpkckhCZ3JQYnJXYi00WEtGTjVSZQ?oc=5",
           "official": false
         }
@@ -3893,28 +4540,13 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "NHKニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sUE9aYzRzRkVFQVJiYlF3LVhuS1d0cFFqaENWVjZSbktrZnlrTEVFS1dpQXhxVUQzRGJOQVJncW9xNUY3dHhFUm8wd2h4amc0cEdBRzBJZjg1dEQzSFg0?oc=5",
-          "official": false
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xVFlRa2tPb1Z2c0UyNDBnak1mU2R5QnV3V0lwZ1ZFcEtLV0xxbGdFTERqaC1CRlVyT1pXazB5RXh2U29IUWhITTZKa3VQRzVyTXRjSHY2SQ?oc=5",
-          "official": false
-        },
-        {
-          "name": "ビジネス+IT",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FM2w5Y3cwMDRBTHUtakZYWFc1eHNmRklpVUtySmgxT0hHNGNGLUxkRXFaS0JFMEx2VVc3MWQzdVZhcGNuVXB5T0NuSTFRLWtFcmRF?oc=5",
           "official": false
         },
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyMlpMNkpFWmQxZWdmZms1OEw0NzRqaTE5eWNPenQ0UUN0WmdnMG54OFRBNl9EZmw4NEtNZ0h2b3ViNFNaWWlPY243Z1FIRUJyeXlHSVNOZUZuY0xXakY0NU1VMUNqWmRWZE52bVc2R0tXckl6ajgtRHRWVnhWb28?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmh5d2FSY2o3dE1iNjF4SS1TOFFycVI2S1ZUTTVCbF85VjNMb1dETWt6M2JfakJIUFpvQkN5SjUzZ2ZURXVrMUxwTVpzeVdtN3d6QmpETDRWSmhaVUhNeXJ6LV9IamROOFU3MHJ6R0hsR1hoRXBLY0Y3ZS1XdzBtUmxTZWJfOGRqal9YbEVDM2pPYUNHMzZudDJxTDdCa2FUZkVURXZB?oc=5",
           "official": false
         },
         {
@@ -4020,7 +4652,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHRna21Pdm1ZeW5oSGFLMEQyeU5RZzJuaG1OVWJnSGUtUldaY1ZtUUZvWUpTTTc0Mi1rVmgwMG1sQ3RnSjNDVjQtZjF5YjJXa3Z6VFhtWlp0d2thUnFOSzJsVndDcmxjY2UyV3dRTXFpaXlYVnZQcFdmaDZRLU9vcVE0ODhlRjNiRmpJTmFpMXhVbkMyOV9SU3FPZnBPTGxiM3JPUGRR?oc=5",
           "official": false
         }
@@ -4054,7 +4686,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "朝日新聞",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VUGZFNURGNEY4OTU5cjlWMkhNRGJfUFNTbjdkSEFpcEwzR191TnJSbjA4bmJ5X05TVC1fY1pMdjRYc0I5VDREcUVWTGdIN0FKdjRaOEd6UDl3aHNkM3pCQ2pIOHlYeVk?oc=5",
           "official": false
         }
@@ -4122,13 +4754,8 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamV0cXRXNUJoRkFtLUdzbWh1d2pXejFrRDhsQ1l6X2Z1U0JNWlFhQlBkTFVHa19oTm5NelN0cllTYlBVeTRKZ3JtQW5iYmV0b1NIWnppbG9Pank2OTVzUVVGVlZ1bTZ4RENPVWUyMkxkeDVOUGZpdVprcUp3dFJnZlc0SkZ6TTV1S0E4?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NTGtyb0M2SzdrdlA4SG1PZHhWWE5KQm5NYlY3YzFPcXc4cTZFYkF5a1hqTEdPZXZtRGZhOUU0aFotSThnUkFVZXNZTGEwY2p1VWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamV0cXRXNUJoRkFtLUdzbWh1d2pXejFrRDhsQ1l6X2Z1U0JNWlFhQlBkTFVHa19oTm5NelN0cllTYlBVeTRKZ3JtQW5iYmV0b1NIWnppbG9Pank2OTVzUVVGVlZ1bTZ4RENPVWUyMkxkeDVOUGZpdVprcUp3dFJnZlc0SkZ6TTV1S0E4?oc=5",
           "official": false
         }
       ]
@@ -4229,7 +4856,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZjU1eWx6aGY1VHFtVGxwckhmWlNDY3kyZnJvM0Y3dGpiRk9tWHZKN0MwT0w5b3pleFRJQjdHbHYtQndPOUdTZS03ZjRoU3oxTUZNNzdpRDluOGJPNFFLRHBvYmQwazRPZ3VmeG9DMXI5Qm9UdThHRTRtUVRQUVBCUHhmSy1UeU1VZ1NuWDgxWGNBOUpFVTlNaHYzR1c2RjB3eFU5bmt0R0VISXFwbktlN3pQZTM?oc=5",
           "official": false
         }
@@ -4484,7 +5111,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "広島修道大学",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04cThWMHpLTmJmSkljMEYyZjl1bXBRVjRrWmNCaVpVdDhETDBCSzZmQjBPbVJrWUJ2UFpiOUsybWlZOEpsMkVBN1pnMHNmYjFQNVJSMk40ZW1fNVJWMmNOdG92NzFGR2FvdF8zZ01Jb3I?oc=5",
           "official": false
         }
@@ -4637,7 +5264,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTzhoVF9rY0JHTjVzLVhCZEsxMWt5eklkY0FJUjFScFozNlhWa1MwVEZFZ0h6c0hVNXZmSHFURlVOc2ltd0RveXo0Um1fWGV0V184dm5LY3FMWTJVM2c2akNEcTUxeXlYTTVQZQ?oc=5",
           "official": false
         }
@@ -4739,7 +5366,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "読売新聞",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Q29pOWRsWTJwVUNzRHktNkhQUzhxZk9QVTdFenVfMU84QXZGakQ1d0FLQ21DanpuaHA3Rkt2Z3pFTFlGRVZUUjdUQjBEalBkZjdCUVJud183Sm10ZnhNMVpmWjNoTWo4ZDc4Sk9SN3BtVGtjb2hIc3BUcG1NVFU?oc=5",
           "official": false
         }
@@ -4931,13 +5558,8 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHMHhJTm5ETk9ZbXNoSEZXd05mQklhLXk1bGpIOXlwY2lBekYtcGpIMkNIdU1VcGJoMUR2Q2gzS2RxRzRRY1A3REc1ejhYWmNfSVh4WEhrdTFqWXdHbXAw?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVaTlKbjE3cDF0N0d2X1hNMUJMUTZVX0VmckVadWRZYVN4ZVo1ajVRWWZEYnQxUjc4c1VqUTlhdVpuNTcwMG1wYW1QY1J5Ui1VYW5WUF94aWtCcDVCYS1NSGJ3bFQ1MFVlZkJzZnlwQkNrczNBcHBaOFNvalRfNEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHMHhJTm5ETk9ZbXNoSEZXd05mQklhLXk1bGpIOXlwY2lBekYtcGpIMkNIdU1VcGJoMUR2Q2gzS2RxRzRRY1A3REc1ejhYWmNfSVh4WEhrdTFqWXdHbXAw?oc=5",
           "official": false
         }
       ]
@@ -4953,7 +5575,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "日本経済新聞",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JNm9xU2VFdnNuMWpRNGpLV0lCYlNPOGhUS29kS0x6em5rSnhqbVJSQTdocGVJM1pNLVVQdUJpT3M5S1Fwcm9EaTJoSVoxYXFlLXlXU0ZMckVVdW5zejlNbEpHVFFVcXMtSkJaQQ?oc=5",
           "official": false
         }
@@ -5327,7 +5949,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXN3UU1CQXFCbVZzVi1UaUl2S3dMUTh6M05jT0UyMGo2c0VjaWFxOWdCVnpEVFQwWHJtc1dBR2xGSU9LdE5wckxkQ2ZRSkxTX3ctMkJTNE9KeUswTDh1dzVkVnBDOEtJN2h5MGlCQ1E1SW5nZ2VrM3VQb0FvT3YyTkUwX0ZmQXVtekdncmJzcmxsOXpyLXVnaUVueGN4LW1vcGRkaWFUbHdWRGJ4MU1ubzFIOFEzdw?oc=5",
           "official": false
         }
@@ -5446,7 +6068,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTdLejQteUdCeEc4N3dDamZ6Tk94Nk0xQ2RpVmh0Q1FNLXl3blh0c2xaU0UwZWlMVy1ZNi1nd0dPT0ZOT3c1M3hjNzJWMUR2SUc0azZndWc5UERyTlNpZnBmaHNKa2VkbnUtU1FrVndNMTZuZ3dRTE5MVUdfQWVmRUczUUJUZE1GclJ2dU5R?oc=5",
           "official": false
         },
@@ -5490,7 +6112,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "ITmedia",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15dkpKOVRfdUptUERhTDByVXRLVm9sT0pHU05sQjFvSlZhbmItbTFJU1kxTzRONlN3TDZ0S2Ewbk0xRG9tMHYzaFJydVd4QmVVcVJ6VEh4Y0ZBUDhna0tPRTNfNF90eElhalVwQzcxZi1LZw?oc=5",
           "official": false
         }
@@ -5609,7 +6231,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaFR2TG5RYzVLMndpUFdmTThlZUVwMG9TSTkxNjNlaDJ1OVltRVRjSUkzcWJvWkNXRkRnVVhUcUlta05CM3RhalZ6d2tDSE5yOF9XbmlxVmFDYWFHdzIwb1M2TVAxQVFWcVJQekp2LUk3bmg5ZEZlbHBPRE1zZTdFY29iWDFPTUhrT1hDZnBlMjUxWU0?oc=5",
           "official": false
         }
@@ -5643,7 +6265,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RdWE3Rm5sN0VlRFQtaUNOMUNMSUljbGdwN0pUTS15Sk1lWENjMkg1MElFTnR2bmMzQkFsZDgxWGh4aHlVYVZfQVI1czJGYkN4LVcwRmVqVERGWUhva0RkN01fbE5rR2k2Z2tXYw?oc=5",
           "official": false
         }
@@ -5677,7 +6299,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEdjMTZHdkJ1bjVHRnNQeE5TcWxYdFJrMU90VDF6dE82VzN5TldzeHM1Y09GNjc1Q2hnSkxGcXdYLXg0eURtQ1UxOTVlRGVQTnJhX0RMMFpkVHViLVQ3eGRYX0FOZkpmQ3lHSm9vZmhVTklzeVpacDZUX09pUW82OENUV0piRjRfSnREcnktcTlUV0dYM214V1NFSjB2S2JIV19rNw?oc=5",
           "official": false
         }
@@ -5815,11 +6437,6 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ01KMlV0amZieE81V0QtYmhVd3JfM2p3UngzVVpOc05yMHEwTUNPdGs3T1JCV2dra2VzZWZnVVRxZkRVVjk3RUlHQV9jelMtNFpjMkw4QzJHV2lXTldJdElndVBQdkN5TGo0Z1VlSTJhamFiVFZncDcwcnRVR3dmTWR2TmNvSU5uVExfQ0VseENvX0xLTXc?oc=5",
-          "official": false
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUmg0dmZ4ei1CZDd2b291MVRmMHhBa2prWloxVVJQbkszVXJYZDBXRFE5LXp1aEhEUHprUjducDU5ZTJSeU4zVXVUUzB5eHhHOC1PYl82V1lBMDJyTVRCV3hQRlZZZXpHYlE?oc=5",
           "official": false
         }
       ]
@@ -5959,7 +6576,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CNTUzdnhNU21ERElBYXMwWXpocTNRdVJBdEFOQ2x1TVhUemEwdGtKYUJRU0dwbXM3WUhQSTFOWF9sOGo1TzZDRnBVZWZJNk1iX0VaWW1wX09IWmZYejJ1YXJmUTVYVEQyMXBkbDM1ZG9kOVNSN3Zfd2pxaV85MEU?oc=5",
           "official": false
         }
@@ -6061,7 +6678,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "JBpress",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ISTByWS1XUXhodXVEYUZEUnlaMjlXNmhNejN4U3Q2WnZJUXp4WXpGOEpJZzBYS2FpNC1iX2NSZjI3cDlFYVo5Q2JwNy05T1M3RWFSemtR?oc=5",
           "official": false
         }
@@ -6129,7 +6746,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "株式会社アクト",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4Z1p1cDFreDlvMzZ1VU0xTUVMajhXSVFCcjR3cTlJZEdHOWxuNl84b1I5RWxrS1ZCcFZQeVdSQjhhRzdrd1ZwUA?oc=5",
           "official": false
         }
@@ -6146,7 +6763,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "マイナビニュース",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aU2FxOUxsaUNSRGNhajE2X1N4dWcwMERsNmlBOXhMWkdmZjR6WnZJSkdfRE4xR2RRbmpRYWN3RmkwSjZuNm1FRkJRTlI4NG1fTVdsNW1CUmY4ZGlBWUhIR2liVHU2RVNp?oc=5",
           "official": false
         }
@@ -6214,7 +6831,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "INTERNET Watch",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UZmlEWDJEQ2J5VkZpRTJENllQWGJPZUdsMlExUHh1ZWZIeEdiR2UtNUxnZnZZYndFcy1vVktxd2ltcWlFMjlJVVdxbnlsQUNZRjBNb0toV1N2dXFUbTNyOWVSVnhBcGotbGdz?oc=5",
           "official": false
         }
@@ -6287,7 +6904,7 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObjk1bEdQTm5qeHdWdFdiTm8wU2xLajFJUHhaeUxwVDVQSV9IR0xqTllZSmxkNWxSN09WNHBoZ1pvemFIRnJoVWtxZmNudFZvWjN0SklUcjczTGowd3dqSUU1ejZ4eVR4RmdoZ0cxYWtuT1g4NXNiYjRfQ3Q5cE0?oc=5",
           "official": false
         }
@@ -6406,7 +7023,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "NHKニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSS1RBOG84djRoaF9FbUJpWTZPSU5hUFBNMjlYdFlHRkVTWExVTHJrbHNTMHpPdmZ2QW0yTllDcXVSc0pxQnRtcllpZnNSUzYzWER3WUFxQ1BDMXRpSjln?oc=5",
           "official": false
         }
@@ -6841,7 +7458,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "ScanNetSecurity",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOXNwekh0b09nSGdiemlzcEw4M3VRbnpiSEx4bFNjdmpscnBjNUdPR2VHVE5JZzVmSlExM2wwYzhPTFVxZ3FSMm41c2JCZUhHaTQyMldzdy1ZN3QyUTNzUjh3ZG1FX0pQUEdLeg?oc=5",
           "official": false
         }
@@ -6909,7 +7526,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "朝日新聞",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QzBYVi1kT2puTWhDNi1mMk5CQTE3d29kS2tKdlBtRVNPUWhHX3pmRUREVFFjc2ROcmtJdEpfN1k4NDdYSW0yRFlEdHJwc1p6a0syYWlINzZiSnROSjBmN3NLZi1mbVE?oc=5",
           "official": false
         }
@@ -6926,7 +7543,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXQybjBVMFVfT0ZvUFF0bWNWS2VRR1I3ZVZoWHFWMjhDUWF3dktjMUpwcVRFWThJVmd4WlhUSEoyTUtWb1NkTmtUd1plb2g5ZmhoVDVnYU1wREF0Vld1WExQNVBRSko5Q2FOd3NkWVFUTDhfbF82Y1VmLXVPc0ZFTA?oc=5",
           "official": false
         }
@@ -7334,13 +7951,8 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Bd2NLOHZiNVJTSHVUSU4ycjI5ak1ycG9hQlNfY3RadEdVVGhRY3dsaFFtMnBpM3Y1SFVGVzgzaUhsenBCYXEtM3dHdjhWbERoczVMQWhZVDl6enBSRHdGS0NzMXZVN1d0bG5Yag?oc=5",
-          "official": false
-        },
-        {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMzByenF4Z2Fzc0kwN3VCVUlkdFgyWVRpdlhtQ0NPSzVOSTZwTFdsSi05bkxwRVZRMG44UDVSZDVSZ3lIaVBJeHNGdkJxY2REZUpsRVB6c2hFXzRnQ0pKTFZ2djRyeG9tRUxDZ3h2bFZFR2ZDNHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Bd2NLOHZiNVJTSHVUSU4ycjI5ak1ycG9hQlNfY3RadEdVVGhRY3dsaFFtMnBpM3Y1SFVGVzgzaUhsenBCYXEtM3dHdjhWbERoczVMQWhZVDl6enBSRHdGS0NzMXZVN1d0bG5Yag?oc=5",
           "official": false
         }
       ]
@@ -7905,7 +8517,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "ScanNetSecurity",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45WFYwcnpDRmhqVVNaM1phZGNVTmdKVUtCME9xSGFJZEhTbUFmWWZLMWZRWU5xVDlzUXQ2Z204dEJycVFSRTdVUEVxcUdtUlk5aDl6THZITlJKRGplaHdOR0dFYWMxUjRDWU5lUg?oc=5",
           "official": false
         }
@@ -7922,7 +8534,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "朝日新聞",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UEVDU21Lcml6WEVKVjhpaXhaNzZCTW1HbVlfTmRPUXhpdGFVem51ekJHMTlkLTN5VGJKRzRyemtqWHQtdFd4THUzSFk1X250NGJGR1QzV19jVVMxUi10aTgtbDNpLTA?oc=5",
           "official": false
         }
@@ -8007,7 +8619,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "BigGo ファイナンス",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DYV9rYXpuR1NWeUtiMnlMOUxjT2hHZVpXYnZINHJyUUZ2MkprTjM1bGhvbmtXM3Y2SVp4VEN1YzRMekZBRTUtOWFDYTZIRTdNYkp1WFZxRXRkb2RfQmxJYUhidnRUektXemQtS2VDbE1kUU11?oc=5",
           "official": false
         }
@@ -8075,7 +8687,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "マイナビニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlMFd2QVdvMDdTMEdDMV9VdGluVVFUcExpb3FPRVRCLU55MUt1VS1oZEZ2aHJVMHQ5TFEzUENCVkxRbFBKd211N3UxX3djckJsanN4dVgxVDZmaDBMVEZzaUJkNUdwTXlN?oc=5",
           "official": false
         }
@@ -8109,7 +8721,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TYklNUndWLVphNzI3VndCSlNRZ2hRUy1qQ0Z3V2VZLUZIQ1RPWFVOYVZqUDNsWHdsVzI1ZHdDYXdFVHVhNlNwNGp1VFFpeTFXQmlxNTA4b0FaZXJHc3NXMVlqZVVReDAtVDA1eQ?oc=5",
           "official": false
         }
@@ -8228,7 +8840,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV05EbXpsbkNyU0pZSEpxbW81TDI5LUFzcUhVYWNWeWFSZ05HaEhwRmxRejRZS0ljaWxQN3JNTi00VUxCVDJCOHZhNXRPUXdnQlVoUGZuUHlOTXp6R3JqVGtqdzRNeWNNamUtNkJGSzdKV2tjN2s2MVB3MnlPZ2Fxc0V3ZDVHcE9EYUtld1RWU1BWVXl0V3R4Y2NzRUU2dFgxNWc?oc=5",
           "official": false
         }
@@ -8296,7 +8908,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORm1CbHZESGV4OVd4OXhsdk9PSHpOZFhSNGdlU281V2Z0dmZoWDI4dm5RenZMYkFfdmNZNVVwc1dwWGtGb2dZMmgzYmRsUWE4ZjY1R0NSZzVMNVNGSEtkUXZmV0ZkOFZlNTN1Y1lmX2VHeFJwUVN2a2tMTE80cHVoczZEcDlfZ3hBM0hoZGIzZ0s5UlE2QUF5cXJib2YyNkpyUE9lOFRaNTFaaFluc0E?oc=5",
           "official": false
         }
@@ -8335,7 +8947,7 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "TVer",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zd2V5ZEpqR19iT0NHb3lYc0R6Mmh5ampNMzdJOXBVUFlDX3NUQWI5WlpEVF9KQkg3YnYzNXpxMWlWeHhITEo2RE9oOA?oc=5",
           "official": false
         }
@@ -8357,7 +8969,7 @@
           "official": false
         },
         {
-          "name": "Googleニュース",
+          "name": "NHKニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZkZOZW85T1puQUFPVlN4UTJfNDZ3SUtjNmpfR3N6eVpHQW9sVG9UUUlEbzkxdWhRek4wSUI0eVZVc0FCN0RqLWNGdkcxclVPNzRldkJ1RHZBRTdYRHVJ?oc=5",
           "official": false
         }
@@ -8391,7 +9003,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTR3bkJhdnJLdll2NWwwVF9MTnA1QXg1djZqSXlPUFFYQmxrcExjaXRDdXZXaVZvQjQ5RFhoX3lZaTVTSTYwREphTUwwbjJIY0tBdlJhSC1LSUNta2EwamJtaFkwVlY1cUM3MEs3Z3dzR3NFYlJxNGhKejhoLU1kaHY3a25HU1RtY3BXU2tXT1J4dkw0VEF5cTNHa0RRTmlNQTVHNDUxcw?oc=5",
           "official": false
         }
@@ -8438,6 +9050,16 @@
           "name": "朝日新聞",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12bGJTeHZJb1I5UFpRbnlocnVsSml6Z05VLVAxUFNpdlNzZjdKUG5Edl9nbG4tS2c2MjBNZHZENDdEOE93TlNLVjZiZEl4QVdNU2huMXBJMW5xeWtJNVlCNG5fclE4c1U?oc=5",
           "official": false
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vMUgtbHRRMjliR0g1M245NDdZLVdsY1pWcndka3hPQVNUTHpfYXF6VUV1LW41NjVJLUxwaUxQVnhjVHRQVlhUQzJkRU1aZ3dQVGVlelhhUEZGMUJXWFhqd0dJcU5oUURsY09mLWxpb0ZvUGhNM0VfRTJJTERkOVU?oc=5",
+          "official": false
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSTRxYWtoWEsyVEpBSWl0ZUtXR0R5Z1pDVm1xTFRIU01vaE5ISDhJNUxMOWF4UE40dFFHQUdYY1VfS1ZGQ0N3V2ZQV0cyVmV1cFloV0tFblR2VzloQjE3bWkyV2tsVUtUMWVkUA?oc=5",
+          "official": false
         }
       ]
     },
@@ -8480,7 +9102,7 @@
       "published": "2026-11-24",
       "company": "リサーチパネル",
       "service": "",
-      "affected_count": 0,
+      "affected_count": 40007,
       "cause": "報道自動検知",
       "summary": "リサーチパネルに不正アクセス、個人情報漏えいのおそれ 一部パスワードは復元困難な形式に変換されず保存",
       "exposed_data": "要確認",
@@ -8488,6 +9110,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjVlX2NTWWhkSGlEak91UFF5VlZsbzlkc1lPZjRyMUxkcEVIZGFzUUg3emZ3OWtHX0FKd2laOVJpbFNtaHNpOWtiYnBEeVdyWEZPOFFuUFhySHFrTHdqSloyNldOQ25hZ3l2ZjcwOXZMeU5aNzdBVFVYT2lXSG5HMVNBQk5JUDdvWFRTRHhIUE9XMXd5N3ctSW42M1RoSTJoeW5ZbFBuTUQ0czQ?oc=5",
+          "official": false
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BQmhnSXZNVVhUTGJSYk1Jck5mWFh6azd0MmdPUExJLVU4VVItazBXdDlXQTVHcC1TQnZ6Q0ZQcERsRXJWSDdTMWhRV1kxV1AxczFwYzFjclplTFBhNWxabXVtVF9BcmZnRllQNA?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVXA0Um9BUE9IRVR3Mjh3UmhLQ0MzVkJVLTNaSElKeExZR2FxWGFSUHF1Y2tyVTI1VHZFVUctZ29fZkg0eGN0TE15ZmJHU3dSZGc?oc=5",
           "official": false
         }
       ]
@@ -8530,7 +9162,7 @@
           "official": false
         },
         {
-          "name": "NOVAIST",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmeFoybHVXajRyTm9Mbk90YXRwVDA5X2ZNc2JSRlpYSnhVc09jSXRtNG1NTjNJUVJ3aHFIV085elJTV2JCSEF5Y19HRkF0RDUwdi1yWHdTZnpDV0RRRXRwNzBYTXZJY3c?oc=5",
           "official": false
         },
@@ -8746,11 +9378,6 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tV0hBU0FEUVVDZFJjSUh5dXMtdEREMC1RRHpzU3BCdmJBVnNNeVZyMDlvTXFPT21HaEx6XzJ6NjVwT0Z3YTdCQi1XMG5vVW8xQXMtaFZyMDV0OVhQN0ptYVQ4Y2JLQ3c?oc=5",
-          "official": false
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WnJGV3BiRExtUHVxQXBObDNLdzhhY2l2Ym5yYWt2Q2RVa1h4cmhvdGR3TzZldkY2ZXRtSF9TamJDdXJqbzd4M1VSVU45MjZkU1RTb1NaaWFvNERTVFFfcEV2eHlNRTFjV0E?oc=5",
           "official": false
         }
       ]
@@ -10561,11 +11188,6 @@
           "official": false
         },
         {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oQ1EyYnc2OFI0azNJVWx0aERObjVWVnA2ZXMxNHRvQjYyNkUyaFBjcDE0YzN0SmdEY2p5cElJWXkzdG8tenhpVzNhVVIteUpUSUhJWXVNbm9SRjVZZWRz?oc=5",
-          "official": false
-        },
-        {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yaHlFZFRVWXU4TjI4YktaaEFmLXktc0pvNG9KN05aV3pGRGc4eEVHZUluQkd3V29XeHdKNTFGbjBuSDlCTWg5djFQQV9VMS1mTEdNZ093b3lBWEF0YWV2eXJHcTU3QUl2amFQUw?oc=5",
           "official": false
@@ -11773,7 +12395,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xaUdFX3BYTHlXcVpwZ2tOX01LcEFPbWw5WUowekR4ZXdtOE5ENVhJbTBPaFZZaks4bGxYUlZfZWV2R1IydkVyTURyQUVldUlwTko3UkRxQTF3d0xwSlNzbGZ2dEZGc2FxLVhwVG9DcEVPWm4xNGlkVG9QdU9oNTg?oc=5",
           "official": false
         }
@@ -16926,11 +17548,6 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnByT3NMSDRPTE56LXVqRXpCOUw3OXJLdjhWMUZkbmdVbm5MS3daNnktMG1VRW82VnV2VkwwaXNmb2F3bWk4eGZnbkRDYmZZOGJUMUJtck5fQW9haHRpTkFZdjFZYXplNU9XTGw4Q1hEcXc0bnkxaFdaYkZuS1owc185Y1JqYnVCVmIyWUU2RmNGRzBRZFJETzJYSl90a3lnRnlCSHNTVFQ5V0hzR0E?oc=5",
-          "official": false
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MRG9FLUZoWFVEbERybXN2LUNZdkk3QUI1WmZVWWo1aWpSeEpydnVJRFZ3cUhmSWg2ZE1nVll4ZXBXSEttajBubW1NMFNXUHYzei1YNk5EVnc0OEUtTk0wUzItT3JJeHlMMzlISVZ3N1p3NGxxbEM0aHh2dHQybW8?oc=5",
           "official": false
         }
       ]
