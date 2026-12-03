@@ -1,937 +1,1276 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-02T16:59:20+00:00",
-  "before_count": 2810,
-  "after_count": 2853,
-  "net_change": 43,
-  "new_count": 39,
+  "generated_at": "2026-12-03T19:03:10+00:00",
+  "before_count": 2853,
+  "after_count": 2849,
+  "net_change": -4,
+  "new_count": 58,
   "removed_count": 0,
-  "visible_before_count": 2810,
-  "visible_after_count": 2853,
-  "visible_net_change": 43,
-  "raw_before_count": 3859,
-  "raw_after_count": 3931,
-  "raw_net_change": 72,
+  "visible_before_count": 2853,
+  "visible_after_count": 2849,
+  "visible_net_change": -4,
+  "raw_before_count": 3931,
+  "raw_after_count": 4019,
+  "raw_net_change": 88,
   "new_candidate_ids": [
-    "2026-12-03-auto-afb7974a6f",
-    "2026-12-03-auto-98637de513",
-    "2026-12-03-auto-a3628e44b4",
-    "2026-12-03-auto-98979d44b5",
-    "2026-12-03-auto-2ba28046f6",
-    "2026-12-03-auto-a659090aa8",
-    "2026-12-03-auto-5bb687f50e",
-    "2026-12-03-auto-30e2b8d6f4",
-    "2026-12-03-auto-f1afa6267b",
-    "2026-12-03-auto-d0423af1a8",
-    "2026-12-03-auto-f41ef0f890",
-    "2026-12-03-auto-c6e2793bc0",
-    "2026-12-03-auto-9ff5110677",
-    "2026-12-03-auto-8fee8aff60",
-    "2026-12-03-auto-080c94e8c7",
-    "2026-12-03-auto-37fb88b78c",
-    "2026-12-03-auto-19c3bf753f",
-    "2026-12-03-auto-0b04faf5af",
-    "2026-12-03-auto-06c2fb553a",
-    "2026-12-03-auto-f9eacb7dec",
-    "2026-12-03-auto-459285f7f5",
-    "2026-12-03-auto-a33c0b9af0",
-    "2026-12-03-auto-f10722f7da",
-    "2026-12-03-auto-6d203b8a30",
-    "2026-12-03-auto-bc2bb125ce",
-    "2026-12-03-auto-8e45cf52e6",
-    "2026-12-03-auto-edbb8cbaab",
-    "2026-12-03-auto-b139588ad1",
-    "2026-12-03-auto-23e36bd0b2",
-    "2026-12-03-auto-947a4ab2b3",
-    "2026-12-03-auto-96876279db",
-    "2026-12-03-auto-13630ec632",
-    "2026-12-03-auto-7049f7ae01",
-    "2026-12-03-auto-9a968cc3f7",
-    "2026-12-03-auto-07283d1f53",
-    "2026-12-03-auto-7c4a381feb",
-    "2026-12-03-auto-6973d1bb8d",
-    "2026-12-03-auto-a0943855ea",
-    "2026-12-03-auto-ef27fb4c7e"
+    "2026-12-04-auto-96a0a673cb",
+    "2026-12-04-auto-7a9c9a7062",
+    "2026-12-04-auto-e1779ed388",
+    "2026-12-04-auto-fe5ec40e82",
+    "2026-12-04-auto-afd071982b",
+    "2026-12-04-auto-2a047bd68a",
+    "2026-12-04-auto-36235bdb03",
+    "2026-12-04-auto-53aef44076",
+    "2026-12-04-auto-18d5ad67e8",
+    "2026-12-04-auto-9901d6e32c",
+    "2026-12-04-auto-283fe86227",
+    "2026-12-04-auto-eb7fb50708",
+    "2026-12-04-auto-5359f0e5fa",
+    "2026-12-04-auto-c2d4b2859e",
+    "2026-12-04-auto-59399ae4fb",
+    "2026-12-04-auto-c9727e29ed",
+    "2026-12-04-auto-d994e8a9e7",
+    "2026-12-04-auto-601a4cdde3",
+    "2026-12-04-auto-0f52e45baa",
+    "2026-12-04-auto-922b75f130",
+    "2026-12-04-auto-19e892e34d",
+    "2026-12-04-auto-c746ce560d",
+    "2026-12-04-auto-399aa8b6c8",
+    "2026-12-04-auto-043699aa5e",
+    "2026-12-04-auto-201ed3c92d",
+    "2026-12-04-auto-3ab17b8efb",
+    "2026-12-04-auto-4f06a10dee",
+    "2026-12-04-auto-2f950d0a93",
+    "2026-12-04-auto-0ddfde2330",
+    "2026-12-04-auto-7ffb7c6de6",
+    "2026-12-04-auto-66984d34e2",
+    "2026-12-04-auto-daef4b71cb",
+    "2026-12-04-auto-41614c4a41",
+    "2026-12-04-auto-68a9f02e92",
+    "2026-12-04-auto-0485aba6cc",
+    "2026-12-04-auto-7a68f7976b",
+    "2026-12-04-auto-b7ae48a7ea",
+    "2026-12-04-auto-2efa9879a2",
+    "2026-12-04-auto-4875808315",
+    "2026-12-04-auto-a9c39d09b5",
+    "2026-12-04-auto-c3e8fdf9ca",
+    "2026-12-04-auto-262821efcd",
+    "2026-12-04-auto-0fea14daea",
+    "2026-12-04-auto-67fb9dce5f",
+    "2026-12-04-auto-13d3537062",
+    "2026-12-04-auto-eb69859e31",
+    "2026-12-04-auto-b21d5f8e5e",
+    "2026-12-04-auto-f4df171b9a",
+    "2026-12-04-auto-f8e2d0fb1a",
+    "2026-12-04-auto-72647f867e",
+    "2026-12-04-auto-ff60e5a227",
+    "2026-12-04-auto-70558c9cd7",
+    "2026-12-04-auto-90357ad3bc",
+    "2026-12-04-auto-0986ae93e5",
+    "2026-12-04-auto-38972e0664",
+    "2026-12-04-auto-675644cbd5",
+    "2026-12-04-auto-21d28837b6",
+    "2026-12-04-auto-79af804601"
   ],
   "new_candidates": [
     {
-      "id": "2026-12-03-auto-afb7974a6f",
+      "id": "2026-12-04-auto-96a0a673cb",
       "member_ids": [
-        "2026-12-03-auto-afb7974a6f"
+        "2026-12-04-auto-9720fab0be",
+        "2026-12-04-auto-96a0a673cb"
       ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "民間事業者等へ",
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "東邦ガス",
       "service": "",
-      "affected_count": 0,
-      "summary": "民間事業者等への不正アクセスに関する注意喚起",
+      "affected_count": 218,
+      "summary": "東邦ガスに不正アクセス 個人情報218件流出 個人情報の悪用は確認されず",
       "sources": [
         {
-          "name": "堺市",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NOGZXUUw0ZldXYnAwd2cxMGtGUUpSOVpqMGozSDVqakp0Uy1kZzhLcVVESFBua0NGQ3N3VTNpQVdtMlJqMXdxcm5KLVBNR3YybWNBb0RWakVIU25NcDZHdk1UWHRUYWZNX2ZsVw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-98637de513",
-      "member_ids": [
-        "2026-12-03-auto-8789bc3dee",
-        "2026-12-03-auto-98637de513",
-        "2026-12-03-auto-1926ff23fc",
-        "2026-12-03-auto-3b0b0faed5",
-        "2026-12-03-auto-74f21cbeb8"
-      ],
-      "priority": "A",
-      "published": "2026-12-03",
-      "company": "京都銀行",
-      "service": "",
-      "affected_count": 10638,
-      "summary": "京都銀行、個人情報1万人超漏えい 本人確認画像も NTTデータのシステム(時事通信)",
-      "sources": [
-        {
-          "name": "時事ドットコム",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JR1JadkNLeEREOGpZNTBqVlo0VExmSW9XQnMxYUFPeTNHczFEdnRDNk13MWY4X243NTJoTVRxcW9vWHgzMFRiY0Fmby1wcFpEa1RHVF9EWUt5czd5bjJfMjM2MA?oc=5",
+          "name": "北海道新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdmhURHZCcERCV2tySzk5OUZ0OVJfcmtIVlM3V2lUVlRSc3dRalljYVZ5WnE3ZVZzTXRQaEVkYnU4ZVZJM3VGUDVOLTloTUIwRU5MNUdyb1ZPQQ?oc=5",
           "official": false
         },
         {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wbHd0TUxpdDhPR2QwaFFwQXpwS3UzMUkwZ2FHdU9iQWRNXy13bjRtbjZjRnljNEkydXFkWTduUmZWVk4wOFZPTkgya01FLVVfNjIxVkVxcWZzMFYxRVEw?oc=5",
+          "name": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFei1LS2NBRkdBWGUybEVOQnBzWlh6dW9PZG9yTWs4Nmx4MnhVTV9jaEV0TThFWTJ3LWIyRGZGM0tVRElXYlM5aGVtaFkzcjZhN2FFU1NZYzd5cWtZSTVuUjlnMXdIYTVzeWh5YVZLWDlkS0NNdmc?oc=5",
           "official": false
         },
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1aHpybmEzcGNtbUJiSkFqMk1ZdzlmVzU3U0FGaDhVTXM1c3FvLVBQRmJqMDh6YXFpTURGY3cyNUVHdFhIWkpjSng1TFF0Zng4T2UwbkJvM3ZpR3diZzdkbkFRdER5Vzc5ckVHUERCaUVfYngtNy1reEZDY21FNkk?oc=5",
-          "official": false
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RYko0NV9JUXZRMGtHb1VDaHVXSDdZTUdjTE5YQnlPcEJOMW5xRzRMZ1RJRGJULTU5MzRKNHdxN0VydmhFMlNXUm9ZRUNtSjJK?oc=5",
-          "official": false
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekQ4Yi1SYWhfbXNPQlZMbU5zNURaOW1PZURYeHlVWmNEaUhrXzdwdU53NS1yZHVQd0RKTFo3bFhWd05mZWtTY3NLTERCcXZFRGdXWVNHUHNvYmxaVGVuUWFPOHFWMy1CVHc0MWRjMTVVeGF3dWFsUVJiUGtEaS1HS2lYc3BnbUpGODhFTlBONE9fX0FzMTlDMmFNTTRldw?oc=5",
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQkhQOU82dG9mWTFzQnlEbzNESEhjd0p5N05WaHQzUGY5ZUR1SEM4U29sNTBYdkd6bzY5RVlNMHNJY0JlYVEyLVJtX0dISXlDM195d09uUmhfOTQ?oc=5",
           "official": false
         },
         {
           "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PSGVHLTBSUExDTnp6a0RuS05uVTk1SWFERWRzWjkyc1BFNl9fSjlaU1BWTE1RTkltd0lwdUlQQ2piQUJlemdxN0liSklXUUxEanBYcHJnTFV3QktfYXotdzlQVkJRaTNPamUyVA?oc=5",
-          "official": false
-        },
-        {
-          "name": "時事通信",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4cmgtczVmNDBwZ3o5aFR1MVpMUUI1eHJuUmFxc2JlRVZLTEcwM1dVR0x4QlFOSEZOYVZYNXBtdG9HNGNUX2UtdTBRU2hKdTFZby1DLWZzQ2dWeVNiR1hNR1oxdjBvanlkOEFtMVJzeWd5ZWw0NlZKYVQxMy1ET0U?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82UEE1TEp1RzBPOV82TVA4cXFLcUY4bDR3RXNWSUwxemtfa3p6UFBTcjdIcTFUQXViTmV5bWd5TG51bmhPN1haUFJuNGU0SU1MUlJGQ1VQV1J0c3FsazdaTm1PaE1SZ1N5TmFnRA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-a3628e44b4",
+      "id": "2026-12-04-auto-7a9c9a7062",
       "member_ids": [
-        "2026-12-03-auto-a3628e44b4"
+        "2026-12-04-auto-7a9c9a7062"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "X Mile/求人サービス「クロスワーク",
+      "published": "2026-12-04",
+      "company": "県立淡路佐野運動公園における施設運営管理システムへ",
       "service": "",
       "affected_count": 0,
-      "summary": "X Mile/求人サービス「クロスワーク」で不正アクセス、個人情報漏えいの可能性",
+      "summary": "県立淡路佐野運動公園における施設運営管理システムへの不正アクセスによる個人情報漏えい",
       "sources": [
         {
-          "name": "物流ニュースのLNEWS",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzU0Jxd1BzSV9qMWUxM28zVVRDaUNfYi03cXJPeHhvR3dsTzRPWXljSXRDY3B6Z2RibENMczRpLVFLTk5ub01aTXV5NkF1b1JBMDMyVA?oc=5",
+          "name": "兵庫県",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-98979d44b5",
+      "id": "2026-12-04-auto-e1779ed388",
       "member_ids": [
-        "2026-12-03-auto-98979d44b5"
+        "2026-12-04-auto-e1779ed388"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "綾瀬市の予約システム",
+      "published": "2026-12-04",
+      "company": "厚労省「共育プロジェクト",
       "service": "",
-      "affected_count": 704,
-      "summary": "綾瀬市の予約システムに不正アクセス、704件の個人情報が漏えい",
+      "affected_count": 6508,
+      "summary": "厚労省「共育プロジェクト」が不正アクセス、セミナーに申し込んだ6508人分の個人情報が漏えいか (読売新聞オンライン)",
       "sources": [
-        {
-          "name": "カナロコ",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01Rm9kVTVLMFAxS0ZCMnJVZjlTbGw5ZlRveTdvMXdFU3VtbjhRNkFOYmQxMWxRTlJ4UC1aVmdCTVdsWDcwWHRFaXVKRTAwYlE0TFY2b3ZYNElrdGstYlhaVmgwOFJ3cE1mZnhrSw?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XT0VVT1FEcHFoOThSd2dmVWFBUUJ5djN0QzF5NmUyTWRGSDN6SDRpeFdja21SZFI3c0dzbmk4WEE1dkwyeXhLQkc4MA?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-2ba28046f6",
-      "member_ids": [
-        "2026-12-03-auto-2ba28046f6"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "京都銀で免許証やマイナンバーの画像流出",
-      "service": "",
-      "affected_count": 0,
-      "summary": "京都銀で免許証やマイナンバーの画像流出 26人分、不正アクセス [京都府] [情報漏洩・個人情報流出の最新ニュース]",
-      "sources": [
-        {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Und2QmFlQ1RNUDBuSnVkTkI4Rl9WS2hzSkpDbkd6RzhoQmR3TXpSZG5CM2p3MUxyOVVVaWJ6NlljQ21kTWZXZHRDVXlCLXhGVUxiaW03ZWdnb3duaV9KeWVCLThrcEU?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-a659090aa8",
-      "member_ids": [
-        "2026-12-03-auto-a659090aa8"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "NTTデータの京都銀行ローンサイト",
-      "service": "",
-      "affected_count": 10000,
-      "summary": "NTTデータの京都銀行ローンサイトに不正アクセス、1万人超の個人情報流出 免許証画像も",
-      "sources": [
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VFVYbGpqUnltRUx2dFB1djdTcWQzelYxclJTZEptdm91c243YUxIcnNFMlBMRDBYMGxGbHBjNzhWUzBKLU1SemJkMXQ0c3EyQ0xCaUpLN3lxX2h3bEtjSUpDeTN5OHZQR3c5UGdNZFlDODhJ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-5bb687f50e",
-      "member_ids": [
-        "2026-12-03-auto-5bb687f50e",
-        "2026-12-03-auto-f5ddd96c25",
-        "2026-12-03-auto-62bd504aef",
-        "2026-12-03-auto-829def426e",
-        "2026-12-03-auto-4eac28e68d",
-        "2026-12-03-auto-272d8ef230"
-      ],
-      "priority": "A",
-      "published": "2026-12-03",
-      "company": "ビューカード",
-      "service": "",
-      "affected_count": 4838,
-      "summary": "ビューカードに不正アクセス 個人情報4838件漏えい アプリ停止 (Impress Watch)",
-      "sources": [
-        {
-          "name": "CNET Japan",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhbzB2cWg2V2xDVHRkWjNZMkt2MkVCSVdkc2pEMWNZZWZrNVdoeGIwMHItZ0dheEpmS2N5NDRjWWdHRlJqNGVaYWExcFNQemM3bGc?oc=5",
-          "official": false
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmdHROYzJuNk5CUTlibTc1bVpBRjNucDFfd0cybXNsWENrNndKSDEwUjRJU3NmcjFCRC1YeTFGWHdNOFRGMTBfenE0eTEzT2tiYktoSEF0QVNBWmRKNVk5MU93UEhGdE5RQ2VaMENub1BJamRxc3NZSWctdzU0NUE?oc=5",
-          "official": false
-        },
-        {
-          "name": "ASCII.jp",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54MnUxQlhzSjZQeW5NbHRxM3FHYWtQb0JiQkhmcWpnNXZnOTRzQVZJUWZiVGVrV01KX3E4V2FkeDc5aXNaODZFcXM0YVpIaWRmWDlvOA?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTBpYkh0MEhndHRrS3VNN0o1UldQX3Bla1pjT2F1OWpxNDdxWU5BNUdVcjF2dUVQakQ1aFNfaXlIdUVpYkhkd1U3MWJ1bTFoNkVTUlZSYTM5bDBwRmF2dDh4T3dXQmFnamRmMzJhTnBRMlBOWWFnVmVJY29TUzF4dzhNMElJajQyanBnd2ZR?oc=5",
-          "official": false
-        },
         {
           "name": "読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4MTZqaHdPbWFTZWVEdG5uUlp4S0NEMnc1ZjlNeHZXMm5NUlJoYV9WVzhtS2VhWVQtenFvZkxsVkdRckVMTGU4LWpqYkZ1LVZiU3Q1OWM2NWpRaVdqeUx2Rk5aRjM?oc=5",
-          "official": false
-        },
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSTV9qQVFaOXhhOGIxS1U1SmY1N0V4UW9HNUtDZV9DWmtCcVkxal9WemJibWRGQmxRem9PRUZQMHFyNTBqY043NmcyVE95VnVGNDlYT25PZzNJUkMwazlRTEd4b2tRY0toajlNaFlmS1JsY3d5?oc=5",
-          "official": false
-        },
-        {
-          "name": "TRAICY（トライシー）",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01VElhOG9qOElic1NFTV9paklVY1RzdWR6MmNVelhNbjZtSE5FN2hJNWtDQ2drZUlTcDNCRVlJZUZoOGsyaDJJZ2JIb3o2cGxTTy1DTnc4SQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZeDVJWVJIVkNnQTdaQlZUcm1MejRUVWxubkRvUGw5MTlhMlpGRTZ1Q3RrVnppZXJ3Zm5BOTVLLWVMamVvcjNLOVFqOVp4S29KY1dGNHVIQkxoMElneXpxUWVhdGpXUQ?oc=5",
           "official": false
         },
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41WkcyMFBjNlFyS2dqbWFDdGRXa1BCWHFFbkNFbk9kdGFkcGQwUXZmaXd3QUlETWVBenNPTDkxOEhXeXJTbVJzTGhxZ0ZWaG1XM2I1a01OaC1BbjNMb3lN?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYlYtRXpKOWVnaW9qTnZGUjZsR0tlZldleml3WlNLTEQwRUtzX3NOSW9zMkhlQms1NnJWdWdVaF9vVEVaX2dVNXdMS2lZM19sY2pBZHJ1endZdGpsNmRaUmxXVEJPNWdpQ0g1R2lEc3pOMDFQdzFqcHBaZXZmTEpWbHpQVFY1enlPNC02RVFn?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-fe5ec40e82",
+      "member_ids": [
+        "2026-12-04-auto-fe5ec40e82"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "おわび申し上げます 「中日教えてナビ」のシステム",
+      "service": "",
+      "affected_count": 0,
+      "summary": "おわび申し上げます 「中日教えてナビ」のシステムに不正アクセス、利用者らの個人情報漏えい",
+      "sources": [
+        {
+          "name": "中日新聞Web",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80VTZxbWVkcWxvZkNFZnBlbEhXbUViSUVWMmxuXzBqUUdfd0JvV2d4d25TaFdWOEtNdWlhNlZYUkVEdHNOc2h6RU1weUZ4eF83OGpteA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-afd071982b",
+      "member_ids": [
+        "2026-12-04-auto-afd071982b"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "不正アクセスで医療的ケア児等支援センター",
+      "service": "",
+      "affected_count": 0,
+      "summary": "不正アクセスで医療的ケア児等支援センターの個人情報流出か 香川県 (KSB瀬戸内海放送)",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xVUZhMGtsazdDTmhPZmlJbkI2MmpOVngwbC02T3Nxa1V1RDM0RDl4S3hHRVpLTEtwTHFpTXRNUmhpV3QyaktVVU1wT2tjeU5JX1dGR1l0U2czU0ZTaGVaMklLZ09WZnJTMmJuYjlwWGlMdUNKVk9vd1paZ1JJWW8?oc=5",
           "official": false
         },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLTBSaDdpbG9QZi1xM2hzdy1od0xrdnp5UFJvNmVtUUlxS1FwX0x0Y0ZtY0RMYzNWMjRZUVdvb0tHLWItdkU2dUhZbXdKWW5GaE5QZXRMMVJGRkxCdVAtdTRScFFOYld0cVJNbk1kUzNjcTAtODVHVVliTV9jNnUwdFZGR2g4dDJHa2tIeTRR?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-2a047bd68a",
+      "member_ids": [
+        "2026-12-04-auto-2a047bd68a",
+        "2026-12-04-auto-3714e29bfb"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "県立看護大学",
+      "service": "",
+      "affected_count": 0,
+      "summary": "県立看護大学で不正アクセス 個人情報漏えいの可能性を調査",
+      "sources": [
+        {
+          "name": "上越妙高タウン情報",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUnZUNWIyVVllazdIdWdfempuUWhBdmJ0WEFleENSXzhPaWpiNTVDaUdheExTLUZoNElXU3Z5aEtjdFdTN0EtVGRWU0FJSDRBRXpxWjNR?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hei11cEVEQk51WlNaQVdySHEyQm9FY0UtZXdSRXBsNnAwUXdqQ2Fkc3p6YlRJRUNtaUI1WjYtYWNhMm9KTTg2Yk55ZUZXSVMyeWxwUg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-36235bdb03",
+      "member_ids": [
+        "2026-12-04-auto-36235bdb03"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "県立看護大(上越市)",
+      "service": "",
+      "affected_count": 0,
+      "summary": "県立看護大(上越市)で個人情報漏えいの可能性、学内システムに不正アクセスの痕跡",
+      "sources": [
+        {
+          "name": "新潟日報",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxMjllcDM1VFJIOXRuaW1RdkVISVk3VlltYXFzS1djQmxVTGs2Q3Z4QW5mZEYzd3l6M2p2Rm9OOW9hTHFVRzBuVmt2VFlyMWp4S3hTNklmZWgweUk1Umc?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16WUpKM05FY3JkMlYxdmZ4Z2pRcXJ2ZnA3QzE3ME1tOTc2SDE0cHpNNEp6NVJfN2IxZXB5U2NyM3F5VXNfRUFQbHZpUQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-53aef44076",
+      "member_ids": [
+        "2026-12-04-auto-53aef44076"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "柳井のウェルネスパーク",
+      "service": "",
+      "affected_count": 0,
+      "summary": "柳井のウェルネスパークで不正アクセス 教室参加者の個人情報漏えい",
+      "sources": [
+        {
+          "name": "中国新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xUFFxSmV5ZVVzU21idV9Ua0JNNWp6b3hJcEE1RUNBYUdCaGFaRGpCV0dXUUpVTUduVmsxalFyZ0o0QnhqOEp5VEhEU2lISUlaSDlIenREcGtLQQ?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02dHVzYkdUa3FlcTg3M1lXQzBMbC1yMUxnWHJ6MzRRcl9KRnNNTUVUZ1ZwbHlDSXcwaTNVdk1NbnF1WjhmeXRVM25oZw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-18d5ad67e8",
+      "member_ids": [
+        "2026-12-04-auto-18d5ad67e8"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "厚生労働省の委託事業「共育プロジェクト」のサイト",
+      "service": "",
+      "affected_count": 6508,
+      "summary": "厚生労働省の委託事業「共育プロジェクト」のサイトに不正アクセス 6,508人分の個人情報が漏えいのおそれ",
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1taWRxNUFGR043aV9iZlo0LXNlRkFwOWtjam50cm9RR0Q3a2VNWXdtejE4Qk1JcExReGNkU0tJV1FDMlVRZjZUUQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-9901d6e32c",
+      "member_ids": [
+        "2026-12-04-auto-9901d6e32c",
+        "2026-12-04-auto-121057326f"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "AOKI・ORIHICAの公式通販",
+      "service": "",
+      "affected_count": 0,
+      "summary": "AOKI・ORIHICAの公式通販で個人情報漏えいのおそれ 再委託先アクルの不正ログイン対策サービスに不正アクセス",
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52X2g0dHZIWDNjWWhWamdvT196UXhLRlJQVnY5bnU2bldTcFdWNkQ0bEFZZFlZTUtrczJKQlo3RC1Zdm5xa0c2VA?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQlJsZjhnc2YxUW8tcHQwYjRRSGphTm9yLXJWVWpPdmR0RU1hbmdDNnFPbEJyeTljeXRvSmZTdnk5a0VmU016UDNwNVNsSUMxYWNxeFRHTnN5U3JTbWg5YWE1bTg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-283fe86227",
+      "member_ids": [
+        "2026-12-04-auto-283fe86227"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "不正ログイン対策サービス",
+      "service": "",
+      "affected_count": 0,
+      "summary": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか (ITmedia NEWS)",
+      "sources": [
         {
           "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFdW1TT2RPdGR5RVV0TGpGM1otcnVCdlRwQzZkUkppdngzLUk3NlNHS005Uk5VcEhMRFVEN3BSWmJnanp3cEY4Y1A4ZTBKY2syaEVLRjFfcWpDa0lPdUhxakF4dVpjZV95TFE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHdjFaMjlaelBnZjN4Q0dwVDBGZGVWU0dNcG9nU0FLRURpM0dXNS1iTndQTG4wWno0b1RFVnlFUnFWTEEwYWFoa09pODA3RDh3anZBbjhVOVlITWVLZzZUQTUwbkQ4d1JiMkE?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0txOUZsSXlYcmhjeEptQ3Fxbjctc1JuTUVRRzZHRFJWTHJPWWZMQ3llblg0dmtjVmVPU0ZqN3Qwb2dCMGxibEtkU3JvUGt1NEpuRHp1cVE3bWkzNTZvZVBMek9RS3dteE10NzBMbWxwNm4yd1BQOVdDb3JyLU5heDhQdGcyRlVMT3ZkTFdR?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-eb7fb50708",
+      "member_ids": [
+        "2026-12-04-auto-eb7fb50708",
+        "2026-12-04-auto-3f796c959f"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "トイザらス」公式アプリ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ 認証情報悪用されたか (ITmedia NEWS)",
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RVmNvVS1XZWhFb242Y3hhckNlVUNLZk5JTE9DYVFCSC1pMVZNcXYtR3BFaThnOUZZc1NTb2F6LXZEN3RxbFJZTDl0aDN1eW5pSkNUbm5vVFpnalR5eEVZRHBTd21PMFl4alE?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcmhIeDJNYXBuUVpyTWc5X1dhOVlyQ2RhaGFYZkg2V2xsYzJmSHFneVFXdmtVNThLSE5zUnlaME13dHd0eS1wd1F0MUtkWmhMTnFjWUNBRm5wQjdGYThmcWZsRHo0UC13SVBNSkdNS1J1eDRWeE5lcmQ5OFRRc2RiTmJNQlhRYWdaQmQxbFVn?oc=5",
+          "official": false
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43dlJiWWRZb29EY05PYkdzWE9qd05LSG52OC0zSzV1WGhabngyMENjMmRtVmRjQVFtR1lLaGpTVUxQaWJLTXQ5MA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-5359f0e5fa",
+      "member_ids": [
+        "2026-12-04-auto-5359f0e5fa"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "介護記録ソフト「Care-wing(介護の翼)」にサイバー攻撃、利用者",
+      "service": "",
+      "affected_count": 0,
+      "summary": "介護記録ソフト「Care-wing(介護の翼)」にサイバー攻撃、利用者の個人情報漏洩を確認 施設の部屋番号も流出",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUhLZjlTbmxTS2FHSVpVUTBYVEhRbFJNOWlvQzl6SUhLcVozRGExZjRQMWxjb1oxVTYxTmI4Sm9TVzQ3RnZMOGYwSGtEaXZOTkd4ell0ZzR5blhZcV9CTnBtdjVienczMlhWa0JEWGNmMFlkWVJtaDV4OHVRSnZzbF9FaVVoN1hi?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-c2d4b2859e",
+      "member_ids": [
+        "2026-12-04-auto-c2d4b2859e"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "占いサービス運営会社cocoloni(ココロニ)にサイバー攻撃",
+      "service": "",
+      "affected_count": 0,
+      "summary": "占いサービス運営会社cocoloni(ココロニ)にサイバー攻撃、携帯キャリアの利用者識別IDや購入履歴が流出 2026年1月にも情報漏洩を公表|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0dhMHhGMGwwYzJRRUZNTEhad3I1OEpCeDdkcWo5LXJ1ZWNFRWNPcVhZZzVUX0t4MklpRzJJYjB1ckNJTlJPNW5qYmtzTF82ZEg3TXJWckRHdXprUjVEWENjT2t5elMwRkxyemFUVWRPbzZ2OHR5Wk85RFAybVFvQnZJUEFtNU1rQWtaMTF5REZkVFJiS3FQdjVrYm9acVhqYWJ2ag?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-59399ae4fb",
+      "member_ids": [
+        "2026-12-04-auto-59399ae4fb"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "厚労省委託の育児サイト",
+      "service": "",
+      "affected_count": 6508,
+      "summary": "厚労省委託の育児サイトで個人情報漏えいの恐れ 6508人分",
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iOTd5b0NQWEptdUUtb09JeXdRQ2NIbFgxOWMtcnlXellpRGtZYnotUWw1d3hLTWYwamVuZzdMWUVRU2llXzlsRlFrX0RRUTg3RWk4V0FEVjdQbFcweXhvb29UbTdHakZI?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-c9727e29ed",
+      "member_ids": [
+        "2026-12-04-auto-c9727e29ed"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "厚労省の共育サイトで6508名分漏えいのおそれ",
+      "service": "",
+      "affected_count": 6508,
+      "summary": "厚労省の共育サイトで6508名分漏えいのおそれ、投稿や催し申込者はフィッシング注意(ビジネス+IT)",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MMW90eUtFT3NhOTUtX2RqVlR6RGM1YWFFVTAwd1JCcHY0UWktQ2k4ZGpjSHVKczhwMzY2R2ZBWUI2SkhWNExydHpvTE9xeEF2UDh5RGRtWFVlcmFEd2JyNU5aTkowOTRPdk5sVG04QnczNlBNMUx0UGhvdTY2TFE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-d994e8a9e7",
+      "member_ids": [
+        "2026-12-04-auto-d994e8a9e7"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "北国銀行の来店予約システム、不正アクセス",
+      "service": "",
+      "affected_count": 10000,
+      "summary": "北国銀行の来店予約システム、不正アクセスで情報漏洩 延べ1万人超",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUkdFRl9wenNqS3hRS2doaVY2M1JmZjJFUjNiNlgwTmk0WnRZbU9uSFpVbWF6bFJpWFQxVDJDQVhFbTdOMmVDdnp5WWczQjZRNU9IUnBxN1owdy1Ddl8yOV85cXYwczNPdktxWQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-601a4cdde3",
+      "member_ids": [
+        "2026-12-04-auto-601a4cdde3"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "広島県総合グランド",
+      "service": "",
+      "affected_count": 0,
+      "summary": "広島県総合グランドで個人情報漏えい(2026年12月3日掲載)",
+      "sources": [
+        {
+          "name": "2026年12月3日掲載",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ONW1zRGxEMDNOS3pOeDcwTVdkbWx6WkRPV1BGcW5qVENqVXduc0dWWkJyVjZXenZONTZ3R3ppbHpHREFuOVdyTGFxaXpfQk9BNEhKM0oyM0ZUcnVic3gtM0c1ZEc3bFJ3ZzVfWUtmSkpWakRBNGRZSWh3Mlk2Mlk?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-0f52e45baa",
+      "member_ids": [
+        "2026-12-04-auto-0f52e45baa"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "じげんグループの転職エージェント「タイズ",
+      "service": "",
+      "affected_count": 119,
+      "summary": "じげんグループの転職エージェント「タイズ」に不正アクセス、求職者のメッセージ情報119件が漏洩の恐れ 2021年から認証・データベースの設定不備|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkxTVEVORF9PMlVhWWxwTHFHb0JlZkxQMnhxbkFEVFJuRVF5Z0FuUHRiRWVCc3JGQTdEVkJoWDJUTGhkMW1wVTVGTUNYMUg4VzNicERaYnlhVzhENWY5NEFoNEdSTGR0dzJuMEo2NUF6cWlobGx0UTZ1X1hiTnJ0SnBEcVRJQWNNU0JhSE9BNTcwZkRfYjVNeV9VR3I?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-922b75f130",
+      "member_ids": [
+        "2026-12-04-auto-922b75f130"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "厚労省委託事業",
+      "service": "",
+      "affected_count": 0,
+      "summary": "厚労省委託事業で個人情報漏えいか",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fY0V3dmNfd3J2SzRGNDhqNzZyMDFtZGpxeDFjeFFaNlpPOFJxMlk1M0NzMEFhV2dHcnZ6LVIxQlhCZHlJRk80NDB5QQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-19e892e34d",
+      "member_ids": [
+        "2026-12-04-auto-19e892e34d"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "サンゲツ、再委託先ナノテックへ",
+      "service": "",
+      "affected_count": 50500,
+      "summary": "サンゲツ、再委託先ナノテックへの不正アクセスで50,500件の個人情報漏洩の恐れ カーテンの注文・配送情報も対象",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVdsWEstQUIweC1hMVFNRDBibmI4akJmdUIzUXlWcUVWZTRDY21rLV9uUFowQWJoMENiZldieXJFS0NPa3l1Z1ViS1BrSXdLMUk3N3ljRUZ3QVplbUh2TTZocVFRdk5TN2lnNHAxZTE5V1o4ekkweGdfbHFIRzVFMXY5RzJlQWhIbVYwbnM0d2EweXlDMzNmVHVoMmZxdw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-c746ce560d",
+      "member_ids": [
+        "2026-12-04-auto-c746ce560d"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "ミズノの施設運営管理システム「BIZ MANAGER",
+      "service": "",
+      "affected_count": 50005,
+      "summary": "ミズノの施設運営管理システム「BIZ MANAGER」に不正アクセス 第二報で対象が80施設・約5万5千件に拡大",
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SVV9qdnNibURsOXNZa2FwSzAwM1NyRnpydGxyemMyWW1wZHhHS0VkNFR4bmxGRFVuOVpzbnV2QnBFREU2Q0xiWQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-399aa8b6c8",
+      "member_ids": [
+        "2026-12-04-auto-399aa8b6c8"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "不正アクセスで下関市総合体育館の利用者情報漏えいか 山口",
+      "service": "",
+      "affected_count": 0,
+      "summary": "不正アクセスで下関市総合体育館の利用者情報漏えいか 山口",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kbnZzMFhhX2dsSmptbk9XN3hueU03V0ZIa0J4dndXS3dOdF82eENiZ19vRTZiSUdDMzQxT3I2aWpGVG5VaElwVC02al9FSXJYa3kxSVZFUU5PeUE4T1ln?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-043699aa5e",
+      "member_ids": [
+        "2026-12-04-auto-043699aa5e"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "【山口】不正アクセスにより下関市総合体育館の利用者",
+      "service": "",
+      "affected_count": 317,
+      "summary": "【山口】不正アクセスにより下関市総合体育館の利用者の個人情報317件が漏洩~決済情報はなし(KRY山口放送)",
+      "sources": [
+        {
+          "name": "KRY山口放送",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XVVZ2Qm1rdVJjWlVCRlc1VlhKQUZVNXNXeWVTNTYxakY0YlZyRkotbW5FMXJ1ZUQ1MHlza1IyNUdMR1dOU280UkxONGljOE10WUtUdmhxbm9nZk45SzBvQmI2NzJSOWd1NE14RUJhcFdZbGEzR1BKV2lfcUd0Wm8?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-201ed3c92d",
+      "member_ids": [
+        "2026-12-04-auto-201ed3c92d"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "クラウドPOSレジ「CASHIER(キャッシャー)",
+      "service": "",
+      "affected_count": 3800,
+      "summary": "クラウドPOSレジ「CASHIER(キャッシャー)」に不正アクセス、約3,800アカウントの個人情報漏洩",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT0xIUkNQZXNyY1FWTEhPQVJpRHZwSnhwNkhzLXo0OXFUb0h1M0Z1UU5KNDJuQ1R3ZG5JME5zbFZ2NWFRWkxPZFM2eldQSVlZaDhaYXhPMjBVSG1VRW44UnNIR0pHWXlycl81MkdWSC15WEEwNVA5b3l5ZXZmY0Y0aGVDQkRZVHVKR3Awdk1XZ3h4UUcyTUE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-3ab17b8efb",
+      "member_ids": [
+        "2026-12-04-auto-3ab17b8efb"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "ミズノ 顧客氏名など最大約5万5000件",
+      "service": "",
+      "affected_count": 55000,
+      "summary": "ミズノ 顧客氏名など最大約5万5000件の個人情報漏えいの可能性",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50dk83QUt2LXg1YW9tcEs1SlN5RmxKMVR1aG41UzVYUVVWNnlhZUJIQ1BJbFZFYjI4RGVHNXpKdlV6eUQxRXNqR25XQWhmWEpBdDA1bHkzN09RRlM1VTA0?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-4f06a10dee",
+      "member_ids": [
+        "2026-12-04-auto-4f06a10dee"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "トイザらス・ベビーザらス公式アプリの顧客管理システム",
+      "service": "",
+      "affected_count": 0,
+      "summary": "トイザらス・ベビーザらス公式アプリの顧客管理システムに不正アクセス、個人情報漏洩の恐れ 子どもの氏名・生年月日やポイント情報も対象|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc25xeXU5b3JScEZQUHRDUy14STRnN29iME4ydnNnVjZHLWY3SklTS3N2M0lsSmNvS2UzOWgxV3NrVGxDSHJVaGpwQmpBR0xhYUdjNkUzWDBZcmFqTi1SU2llMEo2RXhoUXhXY18teG5wZ2J3RmRtV2ZlMERmdHZCYzAtckxFMWl5SmNSc3d6ZzVkdkFIUS1TVkliZDBtNVhL?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-2f950d0a93",
+      "member_ids": [
+        "2026-12-04-auto-2f950d0a93"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "沼津市総合体育館",
+      "service": "",
+      "affected_count": 10900,
+      "summary": "沼津市総合体育館で個人情報など約1万900件漏えい 施設運営管理システムに不正アクセス 閲覧やダウンロードを確認=静岡・沼津市 | 静岡のニュース | SBSNEWS | 静岡放送",
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwODBHakR1ZEx4MHFCdE5kVEFJZ2FGNHRyN0ZldS02WHBFclhraGVwemI1NnBTR21maWZyT05TeGFTTG1mMUlVc2lzbTFSdTVjMnpmX0xGcGxrZw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-0ddfde2330",
+      "member_ids": [
+        "2026-12-04-auto-0ddfde2330"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "三十三銀、顧客情報753件漏えい 外部サービス",
+      "service": "",
+      "affected_count": 753,
+      "summary": "三十三銀、顧客情報753件漏えい 外部サービスに不正アクセス",
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aTlBDeWZwSWtnQUtfQ3ZUYk5WTzhDUTJTeXFpMFN1RGZnQzZqTzQyNGdfT2lXb1JrSmFDaEo4aTZFbFY0R3BoN0RQRW5zUHhWSFYxVzh3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-7ffb7c6de6",
+      "member_ids": [
+        "2026-12-04-auto-7ffb7c6de6"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "パルの通販「PAL CLOSET",
+      "service": "",
+      "affected_count": 0,
+      "summary": "パルの通販「PAL CLOSET」に不正アクセス 顧客情報漏えいの可能性",
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55ZlNTT2xtVVRhRWU1dGRIamlLcEdEbHQ5MFhWWVZWTWlJUU9hTC1IVGdSRzdTdHZncVdheUlPUm9XaDJEckU0bA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-66984d34e2",
+      "member_ids": [
+        "2026-12-04-auto-66984d34e2"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "1万368人分の口座番号など漏洩か 北國銀行「来店予約システム",
+      "service": "",
+      "affected_count": 10368,
+      "summary": "1万368人分の口座番号など漏洩か 北國銀行「来店予約システム」に不正アクセス(石川テレビ)",
+      "sources": [
+        {
+          "name": "石川テレビ",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGRzl6WlQzcVQ1dHozMU9VSzNiRlViVFRqUFdKdzgyREhZLTFHWUlobVZ6em8xNEpHaGRjeWpkcmg5a0htUVlPamhxWWt1eks0RnkycTkyNzRwOFA5andxVWJTVWpubWhQSGRkRVI5X0F0RzBXN1FYLWlUVnh1aGs?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-daef4b71cb",
+      "member_ids": [
+        "2026-12-04-auto-daef4b71cb"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "防災ネットあきた」利用者",
+      "service": "",
+      "affected_count": 0,
+      "summary": "「防災ネットあきた」利用者の情報漏えい確認されず 業務委託先が不正アクセス被害",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nMGxxQlBUSzN4VW50bGFoMUJrdktuZFpCanphdkdyYXd5QkVNSDFKZ3k2QU0yVndRVGJaOG1iSmc4NmZfOFZ0RmYxRQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-41614c4a41",
+      "member_ids": [
+        "2026-12-04-auto-41614c4a41"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "韓国プロ野球NCダイノス、会員",
+      "service": "",
+      "affected_count": 0,
+      "summary": "韓国プロ野球NCダイノス、会員の個人情報流出...氏名・電話番号・住所まで、被害規模は非公開",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CbEdBYXRhQjhFUldBMnp2QjNiWlNxNFE5SjQzYzMzOGVNdzBHRjhpOXh3bEVCLUVrRFdfb3VtaUxpVTJsY19aOXJMMm9Kc19oREpUUVJqcm51Wi05dG5oa0RJMjg3MWxaeW9XaDIyVWpVUUg1?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-68a9f02e92",
+      "member_ids": [
+        "2026-12-04-auto-68a9f02e92"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "NTTデータのローン基盤",
+      "service": "",
+      "affected_count": 10638,
+      "summary": "NTTデータのローン基盤に不正アクセス 京都銀行の顧客1万638人分が漏えい",
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FSTJVZkE4M2p1aEYtQkp2UzljU2hiN3hPNkVfZjJVUU9mQURDdHZJZXdZVVlwazdpV0VGYWJyRHpmREdVWDZ4dQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-0485aba6cc",
+      "member_ids": [
+        "2026-12-04-auto-0485aba6cc"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "JR東日本系ビューカード",
+      "service": "",
+      "affected_count": 4838,
+      "summary": "JR東日本系ビューカード、会員サイトとアプリを停止中 氏名や住所など4838件漏えい(ビジネス+IT)",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44M3h6QlhoOVVRZGc1SlB1Tjd1VHpmS25oVkJtalhESFZIRnFodmh1eTcwLWdrbXVFZ2lQalFHSFhDY1BRb3lPbVl5elhlZUoweE9DUXlFRnpGSjhSeGRsT1BtZHIxVkpSTDFvU2J0NGtvbWdNbGEtWmx4SlRHWVU?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-7a68f7976b",
+      "member_ids": [
+        "2026-12-04-auto-7a68f7976b"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "イードのECシステム「marble ASP",
+      "service": "",
+      "affected_count": 0,
+      "summary": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbldxQ3E1aUpibHRpNXdsTHZ2RnVKYVNBOEJwbGx0Rzdsa3lINUdVYlFHREFyS0prSjR6Z0lTQ25LekhKTlp4TFQ5Vjg2Nkh2a3AwQ3dkZmoyVFY4OU5ONUFjSWJEdDl4?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-b7ae48a7ea",
+      "member_ids": [
+        "2026-12-04-auto-b7ae48a7ea"
+      ],
+      "priority": "A",
+      "published": "2026-12-04",
+      "company": "Dynabook「保守パック Web",
+      "service": "",
+      "affected_count": 230000,
+      "summary": "Dynabook「保守パック Web」に不正アクセス、契約企業など約23万件の担当者情報・パスワードが漏えいした可能性",
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ec3plZVpYV1RUcjhrLTFrR3V5MENELXRGOW11M0pZZW5PMFJwZW82RFl2VFJqNGdRSFFSLUFoVS15eUJ0bzJNOFE3ZXFZOFRsMmc2a2Njb0w1bzVXeHRLMGVPR2JLOEk1ekNtcQ?oc=5",
+          "official": false
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXBiV3k4Qmtfa0UxWnM0dzJPZ1YxanJoQWgyWnoxT1BSTWdMaXNkRHN0X0ljbUZYeTN3NjQtaDIyeXFQWk1JVjJ6Uk9EZlJPUDFlYnpkdzhRS3NIeUFLdFlWckVHc09aeWRLNWdTSDEyd3lDV0RCSzMwY3UzWEtXMzl0azh3Y3ZaSjFVbEVadG1xcVdiYkFtb2NZaXpMQQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-2efa9879a2",
+      "member_ids": [
+        "2026-12-04-auto-2efa9879a2",
+        "2026-12-04-auto-acd01434d1"
+      ],
+      "priority": "A",
+      "published": "2026-12-04",
+      "company": "テレビ東京、最大62万件",
+      "service": "",
+      "affected_count": 628212,
+      "summary": "テレ東、テレ東ID登録者のアドレス最大62万件漏えいと発表 「KARTE」で不正アクセス",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS1NpRGNnQVNjT3VaaXlIT2JGdkJyY3NzWldmLU1wTDV3T1B0eEZVdFRjTmdZa0NTdm9HMEtLTG1EcVM0aFVSYl8zbm5SQmpKcUFMeXRB?oc=5",
+          "official": false
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMbWRTdHcwSGxvbkNFbllYTmFGR09LTnY4UDZHSWMzMnM0X3YzMGVzZjdoYTJNaklPMW5TVjYwRnN0MHN1OENBUWlaMHBQOExsSGVSV2lZVWdmdll4LTR5dlp4ck5XZzdUUDZlblk5ODl6OVBy?oc=5",
           "official": false
         },
         {
           "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2x4eDlaTjJOS3pMY0s2Z0lFUS1hVHlJZ0pHaVMzNG9jYWZ2OGhBQmFHdnhRWmQtTkdvYmdicGdUZm9qV3BCUC1lNE5paDFFOUFIX2V0dFN3bXg2a09DU3NsRmNvOFFKalpYWQ?oc=5",
-          "official": false
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjVKcF92aDFDX052YTBUeTg2R1phR1JaU0hOeENSc0xSRHNVY3FCaGlJVDllUjE4bVhqZWRuMVNKbFltNWl6YVVEZ19iYVJ6ekFzNEtjYTI4LVB0cDBfV0tWTkppMEFFbnZnNVhvZUxLd1pfX016WkktMFFJVUpVRGllWk5oUTViV0ZMN3Bvc1JxbnNtblhxVA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdXdLYzNfeHRlU01SdmJLV0otMjhETWt1TEVBbEFkSjJnTTRlT3dUT0VlWUQ1LWFzalo5STV5cDFLQmxBWGFoNE9RSy1uSHBEZmduQlNxVkJTYk9iaWt6azdrNVFfYzJyME0wRw?oc=5",
           "official": false
         },
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWo0MXdKeUJCZXYyYUhVdlZDTjlReUVXUEtESnJBQ1pnalZiRjBhS2stME8xWGhPcWtfYmhyT1ZjZjR4ZlczUFktR1hyZXZjQ0t3b2Z0Tlp5YzdSb1VHTUNVbGNkRzlCd2ZDSDhXSkZTTWxJc0hXMHNRbDd0d3V2VXpXQ2tUYnl2MHNlMQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qUzdHNlR3dEQtN0FieHdwbEhuZkNjUEZhbFQ4TjdUMF85TDRqNE5RajhQc2dsa2o2VWNOeG43ckJZeDJMd3RRUzloNll1YjhnV1VGWkQ5bFpUazFzM1dNRl9Ncw?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-30e2b8d6f4",
+      "id": "2026-12-04-auto-4875808315",
       "member_ids": [
-        "2026-12-03-auto-57855d8248",
-        "2026-12-03-auto-30e2b8d6f4"
+        "2026-12-04-auto-4875808315"
       ],
       "priority": "A",
-      "published": "2026-12-03",
-      "company": "富国生命",
+      "published": "2026-12-04",
+      "company": "顧客情報1万人漏えい 北國銀行 口座番号、氏名など 来店予約",
       "service": "",
-      "affected_count": 520000,
-      "summary": "富国生命(フコク生命) サイバー攻撃で個人情報漏洩の恐れ-最大約52万人に影響 銀行口座情報も対象、マイページ未利用者にも影響か|セキュリティニュースのセキュリティ対策Lab",
+      "affected_count": 10000,
+      "summary": "顧客情報1万人漏えい 北國銀行 口座番号、氏名など 来店予約に不正アクセス (北國新聞社)",
       "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndqRXVDUEhDWGpqMDhjSHY5RFRRa21wQ1dTT0c1cnIxWTJBWUo1NmwtQjdNMlFrTl8xNHN4VmlRamo3eU45MV96M19TM0FhajBuTEtwc1FVd0F3YWhrUjFpR1BpdWFnNzI2ZTBScTNyQXVQZ0VIX3RkTFN6bHlmcHVaUDFDZm5JMHZHSjB3?oc=5",
+          "official": false
+        },
+        {
+          "name": "北國新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94ODh5bl9MN21vZV9uZmR4NHpBY0I3YmZfWWR3WGMyb1Q4WHhxSTM0M1JqQ0UtTWlYQ0lSeWFpUGxHbXUwdVNBMlZ0NFdEcEdpT3JVX3dYaw?oc=5",
+          "official": false
+        },
         {
           "name": "47NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Nd094MVVRVWVqeGYta3VsVzdxMWx3VEhtbDVfcHpNYVIzZmp0SXUyRjg4NXNHNW5xbVJIOEhmUnA0WXd0bkFFS21YZw?oc=5",
-          "official": false
-        },
-        {
-          "name": "読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TbENkQUZ5aE1xUkQ3NHVIeldtNmJtdGhCeGotX2tQRWs5TVBpMTlWQnl5R1o5V3U3VWZXZ0FTR1pzV0ZUUGFpenBYY3VsTVp5NnhJV1V4R3pzOGJFMzJXSTdxZ1M?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pX3c3a3MxZUlIMFQ3MlZEMTBuUTFldWlVekQ2SldUMGU1cXNpckRFVFM3Snd0cWJkTzZvMUpkRGVJTm9KaFFvUDZEVQ?oc=5",
-          "official": false
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSC12d2JCelBMaG9sSTdQZ2hLV0ZVYXptUjdIaGVvdjZWMTI2ZWdPN2RURUxxOXVGVmpLdjRCOThzX195Rk53cDdTcG5SM2VkMWRFLW9KOHc5VURvbktpX1RKdlRQVjc4Mm1tU0ZzRzFMTUZmdV91cVZJMlkwalpHZzZHVzU1YWtQTVkxbFlHWndkQ3ctTTJfektjbU1uM28?oc=5",
-          "official": false
-        },
-        {
-          "name": "ニッキンONLINE",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CVTFXQjdyemc2ZFF6QlRwQnkza2JmLTAxckhkdGhlVGlHZ0dPU1ZjT3hKb2NJUkozUjVKZjhySVhnTnoxcVI4TG0yekoyczFOOVhhSW9n?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCYm8zeS1YNC1CZVRMWjBHeWMxRlRzYWF2VllCaV9vVmtPUHB1RHREcm41OTBrLU8yUWowcXhRWEY2QkpSdHM2ZHBYRQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-f1afa6267b",
+      "id": "2026-12-04-auto-a9c39d09b5",
       "member_ids": [
-        "2026-12-03-auto-f1afa6267b",
-        "2026-12-03-auto-66ec62eabe"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "台湾との窓口機関「日本台湾交流協会",
-      "service": "",
-      "affected_count": 50000,
-      "summary": "台湾との窓口機関「日本台湾交流協会」 個人情報約5万件漏えい",
-      "sources": [
-        {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LLXFQa2JuN2V2ZjliUjVRMGY2WW4tQTBFQ0ZraEUxbzhhdi1kRkx5dmN4RmZaNWo2akJXd2R1QVZ4eDRaY29GLTlsbXY2QWtqa05xMlJSQ3hCTDFhdGFz?oc=5",
-          "official": false
-        },
-        {
-          "name": "株式会社アクト",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82VFJ6SXdZMkM3OUxBMEcyZ1VhMXNsYURUV1VYS3dQY2ZhcXYxb2xmVV9nM19BZWJ4VlVyNXEzbG1DdE9ZVjdhYQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-d0423af1a8",
-      "member_ids": [
-        "2026-12-03-auto-d0423af1a8"
-      ],
-      "priority": "A",
-      "published": "2026-12-03",
-      "company": "ニュース検定受検者ら",
-      "service": "",
-      "affected_count": 530000,
-      "summary": "ニュース検定 申込者53万件の情報漏洩 システムに不正アクセス",
-      "sources": [
-        {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvNnVhcE5Nd3F6Z1NMTlAtcXlYWUNoeXJsQi1fOVVCc2dSYjZuM0dtVkd1YXZETEhDSS0xUW1GMlFuY2h5N0RSdDNYQ1FXaGZRWUhUOXVQaTkzWnU4Nm1ZaE5jWXRwS0E?oc=5",
-          "official": false
-        },
-        {
-          "name": "毎日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vS05ERUliLXlQVjE1OU51cmRURGNXV0liWXJRSGRVcWhHU0NSb0p0WW1jZmlBb0RsbnItdFVuQnUtaHNfanFJVEJKNUFwMW9pZjE1SkRyem83emxHamU5RW5EeXJ1dVJu?oc=5",
-          "official": false
-        },
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3TW1MSEJWdG9yYnlLcmVIQWgyblZPajVtaUl4emh4TFNPMV9GMEtya19uYUhhNl9SemZiYmFqVnduMXVhM1k4SnIyZw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-f41ef0f890",
-      "member_ids": [
-        "2026-12-03-auto-f41ef0f890"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "NTTデータ提供の京都銀行ローン申込サイト、1万638人分",
-      "service": "",
-      "affected_count": 10638,
-      "summary": "NTTデータ提供の京都銀行ローン申込サイト、1万638人分の情報漏えい 免許証画像も(ビジネス+IT)",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2VHplaHVWV3hqZ0hEd2Y4WmRYLWR0elBIeEpfXzdpYXAwTk5MZjU3VUI3S1lPSndqOFRiNkd1ZTV3dWpsc2xENjBBZXVUVmdFT19pbjdmLWZEdVZLYS1GeXdHQXAxeXhDOEM1ekxJTWJHWDFfZGhKSWk4ZnZPNU0?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-c6e2793bc0",
-      "member_ids": [
-        "2026-12-03-auto-c6e2793bc0"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "メディカルノート",
-      "service": "",
-      "affected_count": 577000,
-      "summary": "メディカルノートに不正アクセス 会員情報約57.7万件などが漏えい",
-      "sources": [
-        {
-          "name": "株式会社アクト",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05eFpRZjlvM1V1V3pGWEtpb1U5UERCTURJZ1UxNmFLM2tVVTRueG1ScjlYMjJ4SFhYMnFhVU9iSXRxaGpmeklvWg?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-9ff5110677",
-      "member_ids": [
-        "2026-12-03-auto-9ff5110677"
+        "2026-12-04-auto-a9c39d09b5"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "山口きらら博記念公園や県立下関武道館で利用者",
+      "published": "2026-12-04",
+      "company": "オープングループ、クラウド不正アクセス",
       "service": "",
-      "affected_count": 0,
-      "summary": "山口きらら博記念公園や県立下関武道館で利用者の個人情報漏えい確認~施設運営管理システムに第三者の不正アクセス",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nX0thOTVTeDREWm9FZGtKQnpNRlRXSUJ2UHFHTFVkOHFPYWhPOWRRS3l4cVFrS1hKdEVNYjFuMkM2bUJzZW1MWU5KZmRRcjBOc09XTVI0bTNnVTZCbXRENXNOU1ZydmdzZTlqSzNvZThwWlBycEtmdUp4WUo4QzA?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-8fee8aff60",
-      "member_ids": [
-        "2026-12-03-auto-8fee8aff60"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "石川・志賀町の町営スポーツ施設、会員情報272件漏えい 指定管理者",
-      "service": "",
-      "affected_count": 272,
-      "summary": "石川・志賀町の町営スポーツ施設、会員情報272件漏えい 指定管理者に不正アクセス",
+      "affected_count": 8868,
+      "summary": "オープングループ、クラウド不正アクセスで顧客情報流出を確認 メールアドレス数で最大8868件",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13ZUVkcmVwMEtNTk9UeXZSU1o4UDVVMF8zYnBYWmFLYkp4LUw0Q2IxeHpPQnYtLUNsM3JtYkl5b3hEamJmMEh0d2RHSHlHa1laVHNzMmdyYVVLSlRkd3pHMFlEaUo1QQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeXV3NEMwU1lFeU9lWl9LUlUxdUdqTkM2dDBzM3NqZjdFSEZMQkxPQl9VRzFoUV9rMVZTN2VheWNTSXM5MzFCX28yRDIwVjJHYjJEZHhFVGg1akI0cjV2Y1pfa05ob0F4SVR1Q19BVEtudGM2MFZsRkpiUWNTRWNXQzA5NnVVMGV3dHpKcHJ5VQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-080c94e8c7",
+      "id": "2026-12-04-auto-c3e8fdf9ca",
       "member_ids": [
-        "2026-12-03-auto-080c94e8c7"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "X Mile(クロスマイル)の求人サービス「クロスワーク",
-      "service": "",
-      "affected_count": 0,
-      "summary": "X Mile(クロスマイル)の求人サービス「クロスワーク」に不正アクセス、個人情報漏洩の恐れ 職歴・応募先・推薦文も対象、転職詐欺や脅迫に注意|セキュリティニュースのセキュリティ対策Lab",
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanNKUURJYzJKOV9SWnhCbzhkR3dXaWR0Ujdsazl4SDhrSF9YZURER2hDc3pVbzhmOWlJYTRiNWl1TTBrSGVqUFJpLVJveDF6ckdMYlJ3RHdWWVYyUjRZeU9CMzF0elRWcUJYN0hDQ2xiN3JPWURGUVhGa2kyT0k0WUx2TWNYNHJYTzRWdEtReXNNZmFsRHBwUg?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-37fb88b78c",
-      "member_ids": [
-        "2026-12-03-auto-37fb88b78c"
+        "2026-12-04-auto-c3e8fdf9ca"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "NTTデータ、京都銀に提供するローン申し込みサイト",
-      "service": "",
-      "affected_count": 10664,
-      "summary": "NTTデータ、京都銀に提供するローン申し込みサイトに不正アクセス...1万664人分の情報漏えい",
-      "sources": [
-        {
-          "name": "読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkc3lYa3FxaEtxaVR5SER2NlpjalJ0eS1ZZ1Q3LUhvSnFIQVpReDFkZUlScjRyTVNMRDVJSGs5cUdLUjlraDMtTDhXb25xOG5XdEVPXzVvWXQtR05faGVhSWp2Szc?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-19c3bf753f",
-      "member_ids": [
-        "2026-12-03-auto-19c3bf753f"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "ふるさと納税運営代行のサイバーレコードにサイバー攻撃、3万8,319人分",
+      "published": "2026-12-04",
+      "company": "熊本県のふるさと納税、3万8319人分",
       "service": "",
       "affected_count": 38319,
-      "summary": "ふるさと納税運営代行のサイバーレコードにサイバー攻撃、3万8,319人分の個人情報漏洩の恐れ フィッシングで業務用チャットに不正ログイン|セキュリティニュースのセキュリティ対策Lab",
+      "summary": "熊本県のふるさと納税、3万8319人分の個人情報漏えいか...委託業者社員が偽投稿のURLにアクセス(読売新聞オンライン)",
       "sources": [
         {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHBvbEQ1N3NrQTNSUEtURjdxOVQ1WnBmTUpPSDhXYXdzdU1QZjRLdWY1VWNnenVVUjc1Y1I3OUtHaFFack1ra3h3aWNoVFViakIyVERTN0VTTkdCa08xZ3c2dUFZcHkwRHJpWFo5bk83VGNyR01xc3dsVHpQeXhnUUxGZlZReUxwSkEwZW1EazBiOXJuTGhRMG5NT3lTYWdEbEZYQWpoYw?oc=5",
+          "name": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYlFqazRHNF9Id09fLWZGVk9UbzJWcEhIbkE0LTNPdW1PYWJhdWthVjV0NmdLX0N4bEFpdnhWODA4bzBPWndERHZ2UWtqSFVBNkpINkgycDdUX0lmMU1vclZzQkdicV9pZ1V4M0g0S3RTbXBfWmE3a2JuYkxnOGM?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-0b04faf5af",
+      "id": "2026-12-04-auto-262821efcd",
       "member_ids": [
-        "2026-12-03-auto-0b04faf5af"
+        "2026-12-04-auto-262821efcd"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "兵庫県三田市",
+      "published": "2026-12-04",
+      "company": "京都銀行のローン申込情報1万638人分",
       "service": "",
-      "affected_count": 972,
-      "summary": "兵庫県三田市、市民のメアド972件漏えい マイナカードの交付予約用、不正アクセスで(神戸新聞NEXT)",
-      "sources": [
-        {
-          "name": "神戸新聞NEXT",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeFpsV3ZpNDROU2QtV2ptVUVJZUNRcEhXTlR4UzdtcXlzVlhleGxuMm12LXhwX3JURXJzRXVEQVdYLXF4cnk0aVMtYjRPbGRLUGhpNDBfUGZQbDVMSHhEUEFhekdqSktvbDh0TmcxaWx0ZzlPVGJUWUJXaldjY1k?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-06c2fb553a",
-      "member_ids": [
-        "2026-12-03-auto-06c2fb553a"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "競馬ゲーム「バヌシ伝説」にサイバー攻撃",
-      "service": "",
-      "affected_count": 0,
-      "summary": "競馬ゲーム「バヌシ伝説」にサイバー攻撃で情報漏洩した恐れ DMM GAMES版なども対象",
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpSYnMtN2dFNjB0WGRXRGFRSEhwdkFIbF95STRySGo4V3dFdkFyYTl1TFYzODFRUDdTRmI3S0g0Y0lEMmNLNnZveXBhSHdCN25tT21JODk2TTlieklJRUpkSFd3Y3VwOVFzV3QxS0xkSGJhSDFJTzZNOXdkUW1EbGtnR25uMFdCR0tVMHloV0JwdkppOE9qUF9R?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-f9eacb7dec",
-      "member_ids": [
-        "2026-12-03-auto-f9eacb7dec"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "志賀町富来B&G海洋センターで272人",
-      "service": "",
-      "affected_count": 272,
-      "summary": "志賀町富来B&G海洋センターで272人の情報流出 指定管理のミズノスポーツサービスから(北國新聞社)",
-      "sources": [
-        {
-          "name": "北國新聞社",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HaEVGT1prNExDTUlHaVZyVVFuQVdmOGlHRmcyWHlPVDRwYXFYTWFkVTBKRUZLV0lJSG51V2tucS16NnUtcjdJeWo1bERpMWtwbnY2Q1VLODFhcnZYVU5xXzgwYmhfd0dScjdwSGlEMHhBY3JLQ1JQWFFTZFJscGM?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-459285f7f5",
-      "member_ids": [
-        "2026-12-03-auto-459285f7f5"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "熊本県にふるさと納税をした人など3万8000人超",
-      "service": "",
-      "affected_count": 38000,
-      "summary": "熊本県にふるさと納税をした人など3万8000人超の個人情報が漏えいのおそれ(2026年12月2日掲載)|KKT NEWS NNN",
+      "affected_count": 10638,
+      "summary": "京都銀行のローン申込情報1万638人分が漏えい NTTデータ提供の外部システムに不正アクセス",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2xJVzJOWWtqVmdCYnBlR0gtWGV4d1ZlM0g1UmhWTnNPWjFWNldKeWlSbzNJQ0VQY1c5SnZ1NWRseXVSM0E2VUpiOWtpM2lsUHRkTDl5TmJteERCUDM2VlBpQlhzV3dqaWJybVp3QWpqc0djZVRId002aXNZa1FuMjNFZlB3UHM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZjVoRHJVaUdqa0c0SXBEWWFBazNiNXlPblhsWE5ENzFFWGNDUVliUWNQNGtESWhlLUVyLWtSUWR5SDFiZEtaSzVfZnFNdm9WeUh0Vkp2VnBqMWVNdHpQWA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-a33c0b9af0",
+      "id": "2026-12-04-auto-0fea14daea",
       "member_ids": [
-        "2026-12-03-auto-a33c0b9af0"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "NIMSのWebサーバ",
-      "service": "",
-      "affected_count": 1300,
-      "summary": "NIMSのWebサーバに不正アクセス 研究会参加者約1,300名分の情報を保存",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MNU94NVBjTG9iZV9sLVRYdzhsWHh2SG5pUXhMUXkwRVhjaGNVcWZGYlQzNk9pOEFDcjRmLW5NcEx3ZlpjaFdGTg?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-f10722f7da",
-      "member_ids": [
-        "2026-12-03-auto-f10722f7da"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "ツムラ、KARTE・ChatPlusへのサイバー攻撃で医療関係者",
-      "service": "",
-      "affected_count": 52933,
-      "summary": "ツムラ、KARTE・ChatPlusへのサイバー攻撃で医療関係者の情報漏洩―5万2,933件の内部ID流出、クラウド接続用認証情報にも影響|セキュリティニュースのセキュリティ対策Lab",
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-6d203b8a30",
-      "member_ids": [
-        "2026-12-03-auto-6d203b8a30"
+        "2026-12-04-auto-0fea14daea"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "エポスカード利用者",
+      "published": "2026-12-04",
+      "company": "京都銀行、ローンWeb申込で顧客1万638人",
       "service": "",
-      "affected_count": 0,
-      "summary": "エポスカード利用者の個人情報が漏えい ~ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス 3枚目の写真・画像",
+      "affected_count": 10638,
+      "summary": "京都銀行、ローンWeb申込で顧客1万638人の情報漏えい 委託先に不正アクセス",
       "sources": [
         {
-          "name": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15WU5QYUZ2cTVDWUhTZDJHSXRBX3poeWlvVF9zUTc1eGMwREw1RWNjUllMUEdYZ1BoSXlHWnA4dEh3dkR4dGFrZUpJRkxFeWdHZzdDQVM1bTUtQ3NFcVNYSkNaVUlUWWxEcU1QVA?oc=5",
+          "name": "株式会社アクト",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ck1XRnQyellod2NxcFg3TjhqUk1fYnlTTEF4V3AyWTZmWndsODMtWF95aTVMR2VSQkxoTUNnWFBNYmlieDNEOQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-67fb9dce5f",
+      "member_ids": [
+        "2026-12-04-auto-67fb9dce5f"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "赤ちゃん本舗、顧客情報漏洩の恐れ 外部サービスへ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "赤ちゃん本舗、顧客情報漏洩の恐れ 外部サービスへの不正アクセスで",
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10cDZ2QkRDRHFOc1F3cUtxM1dmZWl5WnRFUUZsRUM2VDZOMzYtTHpLMlNQSnRTQkVCbVhaM19iRWdrR0szRFFtUnlKT2JjU1FjSmVtUk9adUVvald3bkVrVXM4SGd3UHRLMlRteg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-13d3537062",
+      "member_ids": [
+        "2026-12-04-auto-13d3537062"
+      ],
+      "priority": "A",
+      "published": "2026-12-04",
+      "company": "北国銀行、延べ1万368人分",
+      "service": "",
+      "affected_count": 10368,
+      "summary": "北国銀行、延べ1万368人分の顧客情報を漏えい 来店予約システムに不正アクセス",
+      "sources": [
+        {
+          "name": "中日新聞Web",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BMVdYeXZCQ1R6bmNUVTRoUWJ0eERLd3JkWnFqcmo0UUFneGRmMG9YTnJsV2dROU5VM0ZydEdTNmw2LWh2MVp4Um5hY0Z0Nk45LXAyRQ?oc=5",
           "official": false
         },
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZEkzOF8wRTJISmgyZ1FlYlNNcVlhdkhTQjhNVmZQWW1QNDVnVzNHVzB6UV9RRDF2Wm9vZTUxMnFBQ0dLdVJCbk5XdERrQ0lXeFpObTMyODhhdkNfR3IwdHBfVmlETUROQUVSbkE0ak9FcFota0E?oc=5",
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wVVlfemxnRzc4Nzd0dE5EczRYZUhQM2UzdGNuanpnMl9uc3N1d1ZBVVJrd0dWOURRYUM4QUdrN3A2N042ZUVacGM2SQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-bc2bb125ce",
+      "id": "2026-12-04-auto-eb69859e31",
       "member_ids": [
-        "2026-12-03-auto-bc2bb125ce"
+        "2026-12-04-auto-eb69859e31"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "大和工業アリーナ姫路で開催のスポーツ教室",
-      "service": "",
-      "affected_count": 473,
-      "summary": "大和工業アリーナ姫路で開催のスポーツ教室 会員情報473件が漏えいか 不正アクセスで|姫路",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Zd0U5Tl9neUQ0dzhVdUw0cTFCekNQYzEzQlk0OGdYTDA5TFdVSDViZDZaa0JIdGNqbWRxaF9xS0NlYkxSbzdwRDhRc3hhYUVVbW1FeUIxUjd1WG1mOUpKMXVsZ0Y5WUwyajMzTQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-8e45cf52e6",
-      "member_ids": [
-        "2026-12-03-auto-8e45cf52e6"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "「原点回帰」相次ぐ不正アクセスで「アナログな方法」に注目 防犯グッズも売り上げ増",
+      "published": "2026-12-04",
+      "company": "3COINS」のパル、顧客情報漏洩か 通販サイト",
       "service": "",
       "affected_count": 0,
-      "summary": "「原点回帰」相次ぐ不正アクセスで「アナログな方法」に注目 防犯グッズも売り上げ増 大分(TOSテレビ大分)",
+      "summary": "「3COINS」のパル、顧客情報漏洩か 通販サイトに不正アクセス",
       "sources": [
         {
-          "name": "TOSテレビ大分",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVmE4LTlPQ3E0bm03M2tPcnFpaVE3OVBGQ1cyQ3M3eTNKRnRpNUQ1Uk1rOGJDd3hxZ0JSTjV0VXN2VlllbDV5UVNVcWd5R2NkSTlGOW13dWJVRERPbHJWejg1NEpIanRJNE0yUHJFazBXcWl6WnhJSE9GU3I5TlU?oc=5",
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBSkh3R0tGRkZPQVJobENiSEFTZEZreWl2WFpvN0tDVi1OZGlpYy16ZlRmcXdwYVJyUngyc3JybU1IVzh5NnJjZzFNZUZqVHdSeFJwWHFzTzBEOV9pUDZkaWJYRFBCVHZkT3RqNQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-edbb8cbaab",
+      "id": "2026-12-04-auto-b21d5f8e5e",
       "member_ids": [
-        "2026-12-03-auto-edbb8cbaab"
+        "2026-12-04-auto-b21d5f8e5e"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "映画館チェーン「109シネマズ",
+      "published": "2026-12-04",
+      "company": "アクルにサイバー攻撃",
       "service": "",
       "affected_count": 0,
-      "summary": "映画館チェーン「109シネマズ」に不正アクセスの可能性、オンラインチケット販売を停止 19劇場で当日券の窓口販売、個人情報への影響を調査|セキュリティニュースのセキュリティ対策Lab",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdG9jNzlBeUhfY18xVXZReWVabTZ0aS14Q0Z2ek9pZjI0TGZvOVdrY1lkMkdOM0dFaVYxa0RsdVM4Uno4MUNsT0szbUlPbUVDTnJDclNnZFpTOWlnZjRjTEtuUEYyYk9GcndNMWFYTWpDdnVtVHF5YU9VOFF3M2FKa3Y3SDBrVjRHc21zaEw0NkYtVlptVFVWeTNPbHVZalVzc3ItMVlVbm41QThyeXYzUTJvSnUxWnV0STVDMw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-b139588ad1",
-      "member_ids": [
-        "2026-12-03-auto-b139588ad1"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "ストライプインターナショナルの通販サイト「STRIPE CLUB」に不正ログイン",
-      "service": "",
-      "affected_count": 0,
-      "summary": "ストライプインターナショナルの通販サイト「STRIPE CLUB」に不正ログイン、24名のアカウントに被害 17名の個人情報漏洩の恐れ情報漏洩のニュース-セキュリティ対策Lab",
+      "summary": "アクルにサイバー攻撃、不正ログイン対策「ASUKA Account Protection」・転売防止「Chant」のデータ分析システムに不正アクセス|セキュリティニュースのセキュリティ対策Lab",
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUszai1oZG1hZlI2VU90YUMxbjllNC1lY3pyRmF3bW9IR013d0xaVG04b1YyWWNaQlBKc0d3VXJCbkVOa0FLZzNBOXFJazF1SlN4Xy04eXExamRMVUtzVUdtck91TTFOeWFlMXZyZFFoaXBzOFJZZ0VWSVNOcktvSHk1emt0YUhkZ2pNTTBIV3JuMXVTd0NrV0w1UTdaQVk3V3c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXNYYVlvSFZXdFBxcmc1T25sempwLXVGd1pDSmdQUHQtRVJxQnR2enM1RTlad2JaSnl3V1BCanVSanpvcHY4d2VnR0JsenBlaTh3WGx1bDdBSVV2TzllRDYxTERqXy1odVhJWGV1aGV3dWU3c3NmeWl0UGd4eGFESnlFd3JWalJLX0swS3ZtYkpscktYd0hwRDMxeHdlRnZJVFNVcTc3aEFTUQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-23e36bd0b2",
+      "id": "2026-12-04-auto-f4df171b9a",
       "member_ids": [
-        "2026-12-03-auto-23e36bd0b2"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "日本の対台湾窓口機関",
-      "service": "",
-      "affected_count": 50000,
-      "summary": "日本の対台湾窓口機関で個人情報漏えい 旅券番号やメルアドなど約5万件",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hc0VzemVad2lnUGFLYU9uTXR0ZjFwZW9zUnB5bTY0RnU1UDF6Uk5kdmEta3FBbnhnQ0l6YU9ZYlhoWGNXVmNHbkNaZ0FaZTVIWVlueGhQUmVrRlVTbFE?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-947a4ab2b3",
-      "member_ids": [
-        "2026-12-03-auto-947a4ab2b3"
+        "2026-12-04-auto-f4df171b9a"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "AOKI・ORIHICA(オリヒカ)公式オンラインショップ",
+      "published": "2026-12-04",
+      "company": "パルの公式通販サイト「PAL CLOSET(パルクローゼット)",
       "service": "",
       "affected_count": 0,
-      "summary": "AOKI・ORIHICA(オリヒカ)公式オンラインショップで個人情報漏洩の恐れ、再委託先アクルへのサイバー攻撃で",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2ZlRU8yeDZ6bmpUZ3RRbHdaWkY0VVJGY1lvUVRfMUVxMzRERlh5WXRDUXhwbjdJbXFFbVE4bUVhZk1mNjJJb3Y1V1czRDREUUlKZlU0azBVMTBPUmhMbFZ0X21fZXNOZW5nTnJpRHhORUpnaGFHaG1mb0RNT1AwSDRLTG5uSjgwcGF5ZXlDSlNEQQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-96876279db",
-      "member_ids": [
-        "2026-12-03-auto-96876279db"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "三菱自動車の見学予約システム",
-      "service": "",
-      "affected_count": 2062,
-      "summary": "三菱自動車の見学予約システムに不正アクセス 予約者情報2,062件流出か",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsVmNCNnh2cUduZmRoVEIzMC1pWEI5MVRVb1hvd25qNHNrcmRlTWFkN1VNWGhhbGRPb1IwR0I0ZWE2cW1oWDFFcQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-13630ec632",
-      "member_ids": [
-        "2026-12-03-auto-13630ec632"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "注文端末のt’order",
-      "service": "",
-      "affected_count": 0,
-      "summary": "注文端末のt’orderに不正アクセス、店舗と客の情報流出",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2pGWk0zWVlZY0dxQTdKZnZZM3RiWDY3MGhxWjYzalRVMlE5c1c2SVRGUmJpZWZhR2NZZFZUdUNzRXNlWGJsVS1oSXh3Q1luRGlISm11dnR3cjk5SFNxV2tFaVR1LW9NUWpJU2prYkRteGdBZDJucEpmeEFtT0I3ddIBlAFBVV95cUxPYm1NT09LQzB6eEw2aEZ0Y0lIcGQ0V19kYy1ucjFJOGNTTEdZVDVNSG5MU25wVTdWeG50RG50T2NzdmRYX1NfRjN2dlg2TjhrUUxCdjM1TUtpbUZfa1hpdWJQdEpsNktmcnZMZWQwMkZvaWsxZ1I3czdIcnN2X2w0emdYVng3czEyTWJOQlZiWFFwUG5m?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-7049f7ae01",
-      "member_ids": [
-        "2026-12-03-auto-7049f7ae01"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "ロームシアター京都公演でチケットサイト利用した人のクレカ番号が「流出」か",
-      "service": "",
-      "affected_count": 0,
-      "summary": "ロームシアター京都公演でチケットサイト利用した人のクレカ番号が「流出」か 不正アクセスで",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iNWJQUmlzYUFrZ2hSMUc0N0JYSDVBMGVSeHYySTRGWEdMY0xKQXh6VWxkUkRmRk4tcjFRanpmaVd6YUt6X0V0Tm9teXVEcG02b2Nha0wxU2w?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-9a968cc3f7",
-      "member_ids": [
-        "2026-12-03-auto-9a968cc3f7"
-      ],
-      "priority": "C",
-      "published": "2026-12-03",
-      "company": "109シネマズ」不正アクセスのおそれ",
-      "service": "",
-      "affected_count": 0,
-      "summary": "「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止 劇場での当日販売のみに(ITmedia NEWS)",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQmUwLTdqNU41cWdHbTV1cWR0U2ltQVdLUFdzcjdRVFJFVU5nNWQwSFJwMk90OFpIOHlKYjlycTdGWGZwNmFpcnNxa29fLTRIMUl1VmxrTzVvQl83eDVWUldvY3lEUFZvTWZ1cFE1WFR2eW9id09aLVBkeW0tUDA?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-07283d1f53",
-      "member_ids": [
-        "2026-12-03-auto-07283d1f53"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "同環境のブログ用ソフトの脆弱性を悪用か ~「RAGTAG",
-      "service": "",
-      "affected_count": 1200000,
-      "summary": "同環境のブログ用ソフトの脆弱性を悪用か ~「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性",
-      "sources": [
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eTRrQzNsakcxbXFhdnNFVFY0NEVHZjdQd3Q4M3R4cmZzOWQ4aEliV2Q0NWJHTnRCSTY2U0JJMnFPZnVwUk4zUUR0TG0weDQtXzlWUGZGT3poVWt3bC1tS3djN09vRDBGTS1Raw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-auto-7c4a381feb",
-      "member_ids": [
-        "2026-12-03-auto-7c4a381feb"
-      ],
-      "priority": "B",
-      "published": "2026-12-03",
-      "company": "マネードクター」のFPパートナー、保険契約者4万6,273名",
-      "service": "",
-      "affected_count": 46273,
-      "summary": "「マネードクター」のFPパートナー、保険契約者4万6,273名の個人情報漏洩の恐れ 委託先が利用するセキュアSAMBAの設定不備で|セキュリティニュースのセキュリティ対策Lab",
+      "summary": "パルの公式通販サイト「PAL CLOSET(パルクローゼット)」に不正アクセス、情報漏洩の恐れ 3COINSなどを展開、12月2日夜にサイト再開|セキュリティニュースのセキュリティ対策Lab",
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFBETjRIcHBGWUpkWEhiRE8zeTNqSWpzTDdFRjNrVGZyb3N4c3pWMGN4SWp4WE1qdFd3RjFvWjBEcGk3OEJDNWNuS09wb29aOTNtc2ZLZzEyUEhuSGFBbl92cWhjSUw0MkQ2bXFrbDBON1hETnF1SnNIeE15cVhCNWhuNXZYajI1VVd1ZXM0aVpkWWJPZlF1UE9KbDdXOWs?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFQzMEpPZUV4Y21BNzJYdEpOVWhxMlY4eUNCY3FjQW1xV251cWREMEhyNnFZeVMwYmNYSGZVdzJRUWM2N0FyMDJfRm1Sczk1RXlKZVZzVWV3dXJxUDdIX3dsM29IbVlxZ0w2dWk5YTc3Y2g2c3Z2RElxandBR2I0RDZjZEVZSVRwMTJBRjJnLXY1OXVXQk5tUjVyQVI4Mk0?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-6973d1bb8d",
+      "id": "2026-12-04-auto-f8e2d0fb1a",
       "member_ids": [
-        "2026-12-03-auto-6973d1bb8d"
+        "2026-12-04-auto-f8e2d0fb1a"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "東京駅の大型商業施設「ヤエチカ」、最大7万2,985件",
+      "published": "2026-12-04",
+      "company": "トライアルの決済アプリ「SU-PAY」、会員ID",
       "service": "",
-      "affected_count": 72985,
-      "summary": "東京駅の大型商業施設「ヤエチカ」、最大7万2,985件の情報漏洩 TOPPANが利用するLINE連携サービス「COMSBI」へのサイバー攻撃で|情報漏洩のニュース-セキュリティ対策Lab",
+      "affected_count": 60000,
+      "summary": "トライアルの決済アプリ「SU-PAY」、会員IDの漏洩が6万件から約59万件に拡大 KARTEへの不正アクセスで携帯電話番号・メールアドレスも漏洩|セキュリティニュースのセキュリティ対策Lab",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkdpUTZiMkRhLVVpdWFNMmY2Z2RtR1dCaDBlV2U5Qk9qTGUzMHVQUWQzZFI5cUwzcXVaRHdycWp5R3FTam1DdlZEMDR3TnotRlpuSUNvZ0tZT2EtMUNOZHdNV1g4Vld1Q2pmMHVHYkJLT3NDNy1yenZrYm9LSDA3M3BMR0VGdWZMbTRKeWkyZkFxSTFSQzFidnNRdWxUWTVYcVJZ?oc=5",
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObml0OW9Md2xxc2x5b2dxby1IXzkwcWVIN19sdmVsRWFWNFFycVEzNUwwSWpuNXNMNEpGTzdPajh0emdKVFpEcHBxcDRxTGVYSHlqa0lVd3FteGVEUmNIVzFFM0E5VG9rREV1NHhscDhYbGpPeUdrVDBxVEFOYVl4MlFoVEVkNkpfVUFHR0VRUG9RMlhJWG92RlEtcFFOQ0tEQ0g4OXFfN0c?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-a0943855ea",
+      "id": "2026-12-04-auto-72647f867e",
       "member_ids": [
-        "2026-12-03-auto-a0943855ea"
+        "2026-12-04-auto-72647f867e"
       ],
       "priority": "B",
-      "published": "2026-12-03",
-      "company": "埼玉の遊園地「むさしの村」、最大6万4,702名",
+      "published": "2026-12-04",
+      "company": "ミズノの「BIZ MANAGER」へのサイバー攻撃",
       "service": "",
-      "affected_count": 64702,
-      "summary": "埼玉の遊園地「むさしの村」、最大6万4,702名の情報漏洩 COMSBIへのサイバー攻撃で、LINEブロック済みの利用者も対象",
+      "affected_count": 55000,
+      "summary": "ミズノの「BIZ MANAGER」へのサイバー攻撃、全国80施設・約5万5,000件の個人情報漏洩の恐れ 京都市や滋賀県の公共スポーツ施設にも影響|セキュリティニュースのセキュリティ対策Lab",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGVtdGkwbkY4d1VyVGUxaWNJVF96NkJGQi1qVUxWUGtBVnJtaUZxMDRfeV9zRWdURGdWMmFBOEQ3cmlMNl8xRHBycGp4MVBMR0tuN3lpcjFiWkh1LXROc3hxX2dyempab0JtcXZTTVN5ZlhJN0ZKTk41ZlZ2OVMwcVExSVpPdTI3SzlUNEs1Yw?oc=5",
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWUdyV1Nmc0EzOEtwR3VFVVNPenVsWkI5cmZUTWduT2RIRVUxanE2QmJ0WFlpclhtN1ZGTGZ1RWh0V0p1VmZnYnhCX3dOelhJblhZUHQ1NWsyQWZpazNRTGxCZ3RVZlhpV09VSDFRLWEyd1dqQVZPUElJYWpfNzdKT3RTUFZRcm9uOTU2dzU0TUluWEJqdFl4bHZZemUtSTN0OUJLblBCeUhSNjR6NzA3NkJzcTRic000dnRnSll3ZzVnbXJneGFVVGxNQlpGTV9tQjczU0ZfRUY5VHFkcVZ1QkVuS3dFQm03VjhURXVBV3lHU3gtWWpNbk1fbTc2d2NkMUo5SzM4Vy1IaExNOHBqZE8zdTRXYUJVUU5VTS1WWklxYjhQMlhSQ1JnVHFGZTQwQmExXzBERy03V25MRmUzaUg0UHR3cVViSUVtcDZvWjZ2R2V4VTVCRzFmS1hISnVx?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-03-auto-ef27fb4c7e",
+      "id": "2026-12-04-auto-ff60e5a227",
       "member_ids": [
-        "2026-12-03-auto-ef27fb4c7e"
+        "2026-12-04-auto-ff60e5a227"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "大手精肉チェーン「ニュー・クイック」、51,942名",
+      "service": "",
+      "affected_count": 51942,
+      "summary": "大手精肉チェーン「ニュー・クイック」、51,942名の情報漏洩の恐れ LINE連携サービス「COMSBI」へのサイバー攻撃で",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzFka1B4UzZXSnVUb2JZaG9ETUtlYWsxX1NDdnEyek44SmxZc2x6dGtHWkh2TDF4YnVxbmR5dmJRVVlfeXpWVW5SQlYzUXFPdE5Hc1Y5aHAxSHlwWF8tLUZ0Wno0TnM4R0hXeVc5QW1VeF9uT1NrSFhvUE1KR0RELVFWcFRENmVJUW96SU54MzdWSFpBQUhjUU9KVQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-70558c9cd7",
+      "member_ids": [
+        "2026-12-04-auto-70558c9cd7"
       ],
       "priority": "C",
-      "published": "2026-12-03",
-      "company": "アルプスアルパイン子会社にサイバー攻撃、15,245ファイル",
+      "published": "2026-12-04",
+      "company": "研修管理システム「manaable(マナブル)」にサイバー攻撃",
       "service": "",
       "affected_count": 0,
-      "summary": "アルプスアルパイン子会社にサイバー攻撃、15,245ファイルが流出し個人情報の一部が公開 Panzerが150GBの窃取を主張",
+      "summary": "研修管理システム「manaable(マナブル)」にサイバー攻撃、43団体の会員・受講者情報漏洩の恐れ 岐阜県看護協会は全機能を停止|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2hiMHZZNkdRM0lmZURPN2MtUjdLOTBGbktWWmJhOHk4TThMZFAybUlsVEtVVEd0a0xjRUdsU0lOUUZSeTRacmc5TVNYcXZ2Umwxall4ZEI1WjVHWU82WWFOVDgxWlZzRG9QQ3J1dllzNmN5N2NWV0VCTnNLTDhHbm9KeXZuYXFKbERDak1RVmxTS2pKV1hiXw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-90357ad3bc",
+      "member_ids": [
+        "2026-12-04-auto-90357ad3bc"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "脆弱性診断とは?情報漏えい事例から考える必要性|プラットフォーム診断とWebアプ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "脆弱性診断とは?情報漏えい事例から考える必要性|プラットフォーム診断とWebアプリ診断の選び方",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXF4dE9GdHBYU2N5OGw5WXIyMlYyZGlsSXRURDVwT1BJeGhKWlRvVklRbjFlNXRkNWlmdnB0Vnh3anJTMkF2QjZ4ajBTVExFd0JsbWtmd1k5RGpFdGJoS0czN3R3bGVLT1JDa3dtUHQyUTJPRFQ2ekYtclBqWm9MZ2gyRkF3WFRoZVRYVVl4cWRNLWhkMU9nWGUtQVM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5N1IwbzloaFdzTTlhdGxmQ010SUJneXNTZm5UZ2MtbXNJYXFxYmdnLTkzemlsTW5WeTk4eWNnM1BmaTV2dGVDaGp2SEJlUnUxN1p5ag?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-0986ae93e5",
+      "member_ids": [
+        "2026-12-04-auto-0986ae93e5"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "宮崎三菱自動車販売にサイバー攻撃、Microsoft 365へ",
+      "service": "",
+      "affected_count": 10028,
+      "summary": "宮崎三菱自動車販売にサイバー攻撃、Microsoft 365への不正アクセスで1万28件のなりすましメール送信 個人情報も漏洩",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdTd0YWlNMTJ1b3RJal9SSXBYdlNRRHd2enY1My1tR19rMTZNelVaeF9ScTd0UUxyWHp6RkF1VE5JUll1WDMtTzZyUDRUSWk1V1BzNEowMmwxeUQzb1RZaU9hSUFsSlNsbi1VdDdJb0NvelNKVUhUT2o1V3dURXdGd2RYQXV2OFFpbXZWNUFqMFJXY0NpVHhiV2RqdnZ3N0I0Y1NaYVJ6a1ROdHp6czVQLTVkYXh4UW5Vdk5WSQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-38972e0664",
+      "member_ids": [
+        "2026-12-04-auto-38972e0664"
+      ],
+      "priority": "A",
+      "published": "2026-12-04",
+      "company": "京都銀行のローン申込システム",
+      "service": "",
+      "affected_count": 10638,
+      "summary": "京都銀行のローン申込システムに不正アクセス NTTデータ提供分で1万638人の情報漏えい",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aRE9xSVMzM012U21hMGVpeGVCLUFBcWVMWHhEYUhYR3BDZGRuc1lLNGtwMU1fZ0F4WEp0WjBjU0g3SEp3YmlEUGRkZm1mQlN3Vnc?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-675644cbd5",
+      "member_ids": [
+        "2026-12-04-auto-675644cbd5"
+      ],
+      "priority": "C",
+      "published": "2026-12-04",
+      "company": "大阪・八尾の大型商業施設「LINOAS(リノアス)」、最大27,413名",
+      "service": "",
+      "affected_count": 27413,
+      "summary": "大阪・八尾の大型商業施設「LINOAS(リノアス)」、最大27,413名の個人情報漏洩の恐れ 利用終了済みのCOMSBIへのサイバー攻撃で|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcS1nV0NhWC1wVHNVWHdQRk9RZFlsb2t4Xy0wWUFPNzdlNmZZV3hPVi1qV0EzMXpIOWNZdVNMemZjVXVnS2lydzk1bERUN29BR3VBMjVTX0tiX3dBTU5PUHBMNkp0aHdxcEUzN0x2OVQyUS1TTldLbTJ1Q1MtSUhOSkc5R3BsQU5TalNXcDJTZkt1SEhWTDVZ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-21d28837b6",
+      "member_ids": [
+        "2026-12-04-auto-21d28837b6"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "リクルートのゼクシィ関連システム「zebra",
+      "service": "",
+      "affected_count": 16420,
+      "summary": "リクルートのゼクシィ関連システム「zebra」に不正アクセス、最大16,420件の個人情報漏洩の恐れ リクルートIDにも関連事象、最大238件|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa29zbVhUc28xVXdDNjVoNmQxSWowdGQtNmhwck9EOUI3MU5UMVdGaTV3NjFGbXVyY2s3Y3Y5QnN4ci10LW02N3o0YVVGNFlhcWQ3LVNRRWJQUmZBZEN2OTBlNV82RWo5X2ZxN1FFcmExaVhtX1ktTWlSNTdQdmNJbXBaYTZtd2dMUHZra1V1VVc0eHYtRWx5enRadDMwMDZnWWxoMFlac28?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-auto-79af804601",
+      "member_ids": [
+        "2026-12-04-auto-79af804601"
+      ],
+      "priority": "B",
+      "published": "2026-12-04",
+      "company": "台湾の鴻海(ホンハイ",
+      "service": "",
+      "affected_count": 200000,
+      "summary": "台湾の鴻海(ホンハイ、Foxconn)にサイバー攻撃、ハッカー グループ「White Armor」が55GBの情報窃取を主張 求職者20万件超、従業員・取引先の情報漏洩の恐れ|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXppelhMTTFSQURkM21GUUJsYkV1djFteGJVUlhId2ROS2ZjZGphUHhXOXhIdXZQNmQyWnVtQkY0YnBSZElkZExrcjc3Q1JQeU1aTjZ4UzhJcWQ3NWlWUWs0UEFQNjhqb2RKRGc0RXkyQVRRQ0J0bnVrTzBjekwtaE04UlB0VHdBdy02eHlGOUxGejdOZEE?oc=5",
           "official": false
         }
       ]
