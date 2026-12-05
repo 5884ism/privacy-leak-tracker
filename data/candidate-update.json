@@ -1,301 +1,116 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-05T10:57:23+00:00",
-  "before_count": 2988,
-  "after_count": 2996,
-  "net_change": 8,
-  "new_count": 14,
+  "generated_at": "2026-12-05T19:28:15+00:00",
+  "before_count": 2996,
+  "after_count": 3011,
+  "net_change": 15,
+  "new_count": 5,
   "removed_count": 0,
-  "visible_before_count": 2988,
-  "visible_after_count": 2996,
-  "visible_net_change": 8,
-  "raw_before_count": 4154,
-  "raw_after_count": 4173,
-  "raw_net_change": 19,
+  "visible_before_count": 2996,
+  "visible_after_count": 3011,
+  "visible_net_change": 15,
+  "raw_before_count": 4173,
+  "raw_after_count": 4178,
+  "raw_net_change": 5,
   "new_candidate_ids": [
-    "2026-12-05-auto-3485d8b711",
-    "2026-12-05-auto-21c5bb6717",
-    "2026-12-05-auto-3a4f710971",
-    "2026-12-05-auto-620d7e8b61",
-    "2026-12-05-auto-d15f14d7d3",
-    "2026-12-05-auto-836378b242",
-    "2026-12-05-auto-8e1c3657b9",
-    "2026-12-05-auto-a8043cb669",
-    "2026-12-05-auto-4e8d57fa3a",
-    "2026-12-05-auto-5336febb03",
-    "2026-12-05-auto-a3e1c4948a",
-    "2026-12-05-auto-4414a11a89",
-    "2026-12-05-auto-7209f592b1",
-    "2026-12-05-auto-ce46d78e2d"
+    "2026-12-06-auto-071a371733",
+    "2026-12-06-auto-35e2a04b52",
+    "2026-12-06-auto-751f880ca1",
+    "2026-12-06-auto-98ad6748a8",
+    "2026-12-06-auto-0658ecd8cf"
   ],
   "new_candidates": [
     {
-      "id": "2026-12-05-auto-3485d8b711",
+      "id": "2026-12-06-auto-071a371733",
       "member_ids": [
-        "2026-12-05-auto-3485d8b711"
+        "2026-12-06-auto-071a371733"
       ],
       "priority": "C",
-      "published": "2026-12-05",
-      "company": "韓国11Street、外部から",
-      "service": "",
-      "affected_count": 7485,
-      "summary": "韓国11Street、外部からの不正アクセスで販売者・顧客7,485人の個人情報流出",
-      "sources": [
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ua2dNSmtySG55OUhaczlVV0hxbHBHOWRmME1KQks0OHFRRER4VkRYcHhDeDVrd2tfMWFiMU5aaVd3MmtKck5CbXZ6UmlVWHU1RDc3Y0x1Ukg5cE5ReGluSkZRMXA5TU5KUUJ5elp3WklyS3Qt?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-21c5bb6717",
-      "member_ids": [
-        "2026-12-05-auto-21c5bb6717"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "メールアドレス547件漏えいか",
-      "service": "",
-      "affected_count": 547,
-      "summary": "メールアドレス547件漏えいか 不正アクセス影響で群馬県渋川市 | 上毛新聞電子版|群馬県のニュース・スポーツ情報",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-3a4f710971",
-      "member_ids": [
-        "2026-12-05-auto-3a4f710971"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "11番街で7485人",
-      "service": "",
-      "affected_count": 7485,
-      "summary": "11番街で7485人の個人情報流出、不正アクセスで",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhFOWRRblI5WmhJZ2hKLUhFQ0pVMTBJUk0zd0JKWDNDb21RNy1vbFVNV1ZiRl9hTURsTklaVmowVUVWbEhIcjJ3b19wVWloeGNNdEFVYXBhbWJ1U2lKYk5wdi11Sl9LYUpqaGZvb1pMWTRwZGl2WXBNUnBTVDdaU3B30gGWAUFVX3lxTE9tRlk1WkZiVWhPYlc5eldpNFdxV1JqelhPRUFKRi1EOUgtYVQtQXpWcXJjRUI1M0dHcDlfWERtRVBuREo1dXhqbjZRTzltbmFmMlhZSl9pVXpkZ3RFMmdtNFd3aUFoUEFLRng5MW1DSWlMUk1Ib3lUb29mUHpNZUZSbXVBZVhCWHFuRzhjZkxlRGNReG5fdw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-620d7e8b61",
-      "member_ids": [
-        "2026-12-05-auto-620d7e8b61"
-      ],
-      "priority": "B",
-      "published": "2026-12-05",
-      "company": "県看護協会利用システム",
+      "published": "2026-12-06",
+      "company": "KDB産業銀行、退職年金システム",
       "service": "",
       "affected_count": 0,
-      "summary": "県看護協会利用システムに不正アクセス 研修受講者の個人情報流出か(山陽新聞デジタル)",
+      "summary": "KDB産業銀行、退職年金システムで不正アクセスの兆候 個人情報流出の可能性",
       "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0QVBXWGZ6WjBKYVNLc1ExaEZLQlJ2TWtxQTlBcUdOSjkyMVA5VEZFUmJNOFE1dWZ0UEgtaXNySDNFZU9mV1hVNUx1NmpxNm1RaHBtZWxCYXlwOWlTX0IweXltN0IwbXczQzJ3OXl2Y1I1SVBFOGNyTmt6bkFXd3c?oc=5",
-          "official": false
-        },
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SYnFRMWdlOVRQbWFuQW4tUjQ5dWFMdVpsUUdzTGFEbnIyUXBaaEZUT0wxcG9qX1BxTHhxVXBpSGhkOGNwZGZiZWE2RQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeU5DRXQ4cnp1QWp1YjRva21XZ0dNemZjU0Zoby00ZmNEZklLVzJOZi1LZWYzdktwRW9BV1hmTmdOQ2RUd1FLamloTzBFMG1SZTZHZ2U1TXVBN3EwTXRCTk9Xbm5xSWN4OTBBMElyY3JaZTJQQ3RkdEN6LW1oM0wwb1JQZ0xEZWtTSmhLbk1hMmJ1RGZ3bmtyV2lVNkFtUXl5NGxfekFoWXYzb2lLZFRBZ05qaGxtcWRFLWE3MW4tanBrdTUwanMwS2trSG1EZ1NId3c?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-05-auto-d15f14d7d3",
+      "id": "2026-12-06-auto-35e2a04b52",
       "member_ids": [
-        "2026-12-05-auto-d15f14d7d3"
+        "2026-12-06-auto-35e2a04b52"
       ],
       "priority": "C",
-      "published": "2026-12-05",
-      "company": "粧美堂の公式通販・楽天市場店",
-      "service": "",
-      "affected_count": 9774,
-      "summary": "粧美堂の公式通販・楽天市場店で個人情報漏洩、対象注文は計9,774件 GoQSystemへの不正アクセスで",
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkZ0ejhORldOQlU5UE9sdG93cDlBN19ueU9OZDgxMFJ1V0FvVUdpcEI4UE1NYlB0aWVlWkxyb2xoSDNRcDBvbEsxdkdOX0c5UVZTWDhwWU84d2pEbDZ0Q2VWVGpjRHQ0dHA5YVhBMzdsV2lmNnI3cmJmR3RMZ25OcGh3am9YaUVnM0NwdlkzSQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-836378b242",
-      "member_ids": [
-        "2026-12-05-auto-836378b242"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "三条市のメール配信サービス",
+      "published": "2026-12-06",
+      "company": "相次ぐ情報漏洩で“アナログ回帰”の波が。紙で守る安心感に",
       "service": "",
       "affected_count": 0,
-      "summary": "三条市のメール配信サービス、個人情報持ち出しの痕跡確認されず 不正アクセスの最終報告",
+      "summary": "相次ぐ情報漏洩で“アナログ回帰”の波が。紙で守る安心感に、健康まで叶う「家計簿」の魅力 - mi-mollet(ミモレ)",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43MWJjR2lUcWhKcmRaeGdUeEpYcDk1N3NQSllvb2FhMERTOTU2RndpNjBlQUQ0TkZ1Ukl1SERtSm9uOWxudkVUaGdR?oc=5",
+          "name": "ミモレ",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tNkNCQXRYZlo4UXU4LWtDV3NTVlpZQVRHOTFCLXpOSVN0SmRkNlJaSy1xSk9jYm9MTkZZTWgwbi1zTGRBLWI0aXBuc0NITGpsQWtqUHZCckdVanc?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-05-auto-8e1c3657b9",
+      "id": "2026-12-06-auto-751f880ca1",
       "member_ids": [
-        "2026-12-05-auto-8e1c3657b9"
+        "2026-12-06-auto-751f880ca1"
       ],
       "priority": "C",
-      "published": "2026-12-05",
-      "company": "109シネマズ、12月8日・9日は全劇場休館 新た",
+      "published": "2026-12-06",
+      "company": "GOLFZON COUNTYで予約情報流出の恐れ",
       "service": "",
       "affected_count": 0,
-      "summary": "109シネマズ、12月8日・9日は全劇場休館 新たに情報漏えいの可能性が判明(モデルプレス)",
-      "sources": [
-        {
-          "name": "モデルプレス",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14cmhDdDZNbFp1czg0cFlzb0dOQ1NvVDB3Y0VQWUFHRG9KelA2My1fLU9waEdvSUREblRZd1lwSGZOZ21XZENRX19aMFJlSVI5emg0bnpFZkJraU5rdlhSRUxDWmpSQkstWThXZFkyRE9iMTZ2c3RDM2MwT1BheUU?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-a8043cb669",
-      "member_ids": [
-        "2026-12-05-auto-a8043cb669"
-      ],
-      "priority": "B",
-      "published": "2026-12-05",
-      "company": "大和証",
-      "service": "",
-      "affected_count": 220000,
-      "summary": "大和証、22万件漏えいか 不正アクセス、個人情報も",
+      "summary": "GOLFZON COUNTYで予約情報流出の恐れ、不正アクセスで調査中",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ybUFqbm1hdlRTb0xDYlFkWjVlQU1NN1pFeXRiTjNOckwxVlBpOGY5WGc1a3JFU0Z1QUlHazBCYTZ5eVBmSU9iU0JSRDJwaGRPZWlqU0oyZVo2VXM1WmlFVHZlWHlFaE8zWTN2TVRudzRPb1U0YWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DV1M1bmVQM1hYYk93dkpxQ2pXMHFNRnlLdkU4ZjJUWHdZMnVsOXdXLXBiUC1WdUZGM2pGVElyWVdRc1oxYlNpNlhlZTBiVU53MjlUZnE4UGhyZ2xCQ1hBSExLS2tibHJmMDVxWnV6RQ?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-05-auto-4e8d57fa3a",
+      "id": "2026-12-06-auto-98ad6748a8",
       "member_ids": [
-        "2026-12-05-auto-4e8d57fa3a"
+        "2026-12-06-auto-98ad6748a8"
       ],
       "priority": "C",
-      "published": "2026-12-05",
-      "company": "【不正アクセス被害】札幌市営地下鉄にも...『さっぽろえきバスナビ』運行見合わせ",
+      "published": "2026-12-06",
+      "company": "Great Books",
       "service": "",
       "affected_count": 0,
-      "summary": "【不正アクセス被害】札幌市営地下鉄にも...『さっぽろえきバスナビ』運行見合わせや遅延など事実と異なる誤情報を配信 個人情報の漏えいなし",
+      "summary": "Great Booksで個人情報流出、問い合わせ窓口に無料Gmailを使用",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdi1uVWU3VmcxVDlkRVJKOXFXb2MtY1g1aHNYbm5aQnh2d2lsalMtVC1WOEI5cy1KWlVvMXIwM3l3TXowR0FrbXROSzN0SUpzeDExVEY4SzNPZjhoMmxVcXRfNmxha3Zvc3FFVHFpdmtsYUVZOXlzTFY3RWlpZko2LWhvRkJ3b1N1N3k4UDRUTWtHQ3QxeFJZX3h1SHFzaFgzdm9Jc21sdVFGaW5BVG10ZkIzWFdtbW9VUzhGakJ5Z1BvOXY5c3drbHVOOXJPdmphTFRISm02T3NfSXhySnd3bEF6dTh4VTBwSm9pUC1GOFE5YWVscFE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xbGZMQTBwOFJUZUlVV2loSzlScUlXUTh3QjZTOWlNbnk4NDhZQnhKS051MmJENWVqWVZfdXlLMW5NQlJKYVhNNG1VYXJQeUREakIzX25FLXhzeHM5WXlZM0RnMG9SRVhnZWI0LUxidw?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-05-auto-5336febb03",
+      "id": "2026-12-06-auto-0658ecd8cf",
       "member_ids": [
-        "2026-12-05-auto-5336febb03"
+        "2026-12-06-auto-0658ecd8cf"
       ],
       "priority": "C",
-      "published": "2026-12-05",
-      "company": "映画館「109シネマズ」全劇場休館へ。不正アクセスで",
+      "published": "2026-12-06",
+      "company": "格安SIM「Eyagi Mobile",
       "service": "",
       "affected_count": 0,
-      "summary": "映画館「109シネマズ」全劇場休館へ。不正アクセスで、新規チケット販売は既に停止 - kawariyuku-machida.com",
+      "summary": "格安SIM「Eyagi Mobile」で会員情報流出、ハッキング被害",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUVhEM2FWY0Q1NGpwYm10SUVISEI0eTFzeThEREtWOW9JeC14Z00teGp6a2hvcFN6X0VkT3NWV0tvY25YSnFCY3RNaDhNVFhkWEpqT0hwRVFySWw1OXc?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-a3e1c4948a",
-      "member_ids": [
-        "2026-12-05-auto-a3e1c4948a"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "MM総研",
-      "service": "",
-      "affected_count": 661,
-      "summary": "MM総研が漏えい動向調査を発表し10月末までの事案は661件で過去5年最多",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtbzh0bmhYeE53YlRoSklWOWlqRjQtR1g3Z1c3bElPcktWdTYzekRGbWttcHZ0UV9kOXFSa0xEdEFWTVFfZnJiMy1vMHBlNE9QRlE?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-4414a11a89",
-      "member_ids": [
-        "2026-12-05-auto-4414a11a89"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "11番街、外部から",
-      "service": "",
-      "affected_count": 7485,
-      "summary": "11番街、外部からの不正アクセスで顧客・販売者7485人の個人情報が流出 : 企業·産業 : 財経日報",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vSExIUjUxYTNxbzF3UVdlUldIT1ktR2pLYUlDR25GUW9NQWFvb25RY1N5VXdzbDZrRHJObjRzMEJScUg4bkZSRV9FeWV5VlhFZ1RTYVoycXd2TVlpYmIwNy1FTQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-7209f592b1",
-      "member_ids": [
-        "2026-12-05-auto-7209f592b1"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "韓国・郵便局にサイバー攻撃...書留の差出機関も流出",
-      "service": "",
-      "affected_count": 0,
-      "summary": "韓国・郵便局にサイバー攻撃...書留の差出機関も流出、配達員かたる詐欺に警戒",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrdUl5Y0FUNEhQM1J2bXM5Y2RlbHItY2dYaHltOEl2dnRqZVBkWXpTaC1fTTVHeFhMeFlhLWNwYWduTUZha2U1ckdYYnJiRFg5TnRHWVU5bjRRaVZCUTFoTE5vNzXSAWpBVV95cUxOTjQ2RWFuOWd0U2NyNmhaWlZ4ZVZDZ3lTTzZmNVp3eTlES1FwNXlQRGh4cmhQeEZDUUt2WTdBc01RU1FEVWtBWHFFd012dy1BVndkMmtMaW9GN01qRzIxZU9WbFphNTZnVWx3?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-auto-ce46d78e2d",
-      "member_ids": [
-        "2026-12-05-auto-ce46d78e2d"
-      ],
-      "priority": "C",
-      "published": "2026-12-05",
-      "company": "【情報漏えい】同時多発",
-      "service": "",
-      "affected_count": 0,
-      "summary": "【情報漏えい】同時多発、異例の事態 「顧客囲い込み」標的",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BUDZWYTdrYkd5ZlBXYUF5VXZ3M1ZyUlJnY0hRS3phWnRTMHRJbnZJM1BmZFNhZnZmZDJZUGNwNEoyTlJsZWRWSFZCQmdPY3JyTUZHdTNPbWlFTU5QNm5QUGxwa190VmM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tOU81NVR3T2ltU2NPamtXd3JwbC04bWMxdlZsQ0hWVUMzYmRoM2cxZU0zUHFHb0dJT0JLSVpxWlZzX3FmOWJDOS1IR0NlLU94aTUzUndRQzFCTmQxeEtoWWFSelNXclVyc2l5eGlvWQ?oc=5",
           "official": false
         }
       ]
