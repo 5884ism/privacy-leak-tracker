@@ -1,116 +1,156 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-05T19:28:15+00:00",
-  "before_count": 2996,
-  "after_count": 3011,
-  "net_change": 15,
-  "new_count": 5,
+  "generated_at": "2026-12-06T01:53:02+00:00",
+  "before_count": 3011,
+  "after_count": 2863,
+  "net_change": -148,
+  "new_count": 7,
   "removed_count": 0,
-  "visible_before_count": 2996,
-  "visible_after_count": 3011,
-  "visible_net_change": 15,
-  "raw_before_count": 4173,
-  "raw_after_count": 4178,
-  "raw_net_change": 5,
+  "visible_before_count": 3011,
+  "visible_after_count": 2863,
+  "visible_net_change": -148,
+  "raw_before_count": 4178,
+  "raw_after_count": 4190,
+  "raw_net_change": 12,
   "new_candidate_ids": [
-    "2026-12-06-auto-071a371733",
-    "2026-12-06-auto-35e2a04b52",
-    "2026-12-06-auto-751f880ca1",
-    "2026-12-06-auto-98ad6748a8",
-    "2026-12-06-auto-0658ecd8cf"
+    "2026-12-06-auto-a5398112b4",
+    "2026-12-06-auto-077f50374f",
+    "2026-12-06-auto-b902bfdad7",
+    "2026-12-06-auto-99eb642ea1",
+    "2026-12-06-auto-6fb9b6b839",
+    "2026-12-06-auto-c276b85fa0",
+    "2026-12-06-auto-ef56f161ed"
   ],
   "new_candidates": [
     {
-      "id": "2026-12-06-auto-071a371733",
+      "id": "2026-12-06-auto-a5398112b4",
       "member_ids": [
-        "2026-12-06-auto-071a371733"
+        "2026-12-06-auto-a5398112b4"
       ],
       "priority": "C",
       "published": "2026-12-06",
-      "company": "KDB産業銀行、退職年金システム",
+      "company": "1社へ",
       "service": "",
       "affected_count": 0,
-      "summary": "KDB産業銀行、退職年金システムで不正アクセスの兆候 個人情報流出の可能性",
+      "summary": "1社への不正アクセスから2200社の顧客情報が流出...プレイド「KARTE」にみる外部連携のリスク",
       "sources": [
         {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeU5DRXQ4cnp1QWp1YjRva21XZ0dNemZjU0Zoby00ZmNEZklLVzJOZi1LZWYzdktwRW9BV1hmTmdOQ2RUd1FLamloTzBFMG1SZTZHZ2U1TXVBN3EwTXRCTk9Xbm5xSWN4OTBBMElyY3JaZTJQQ3RkdEN6LW1oM0wwb1JQZ0xEZWtTSmhLbk1hMmJ1RGZ3bmtyV2lVNkFtUXl5NGxfekFoWXYzb2lLZFRBZ05qaGxtcWRFLWE3MW4tanBrdTUwanMwS2trSG1EZ1NId3c?oc=5",
+          "name": "東京新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-06-auto-35e2a04b52",
+      "id": "2026-12-06-auto-077f50374f",
       "member_ids": [
-        "2026-12-06-auto-35e2a04b52"
+        "2026-12-06-auto-077f50374f"
       ],
-      "priority": "C",
+      "priority": "B",
       "published": "2026-12-06",
-      "company": "相次ぐ情報漏洩で“アナログ回帰”の波が。紙で守る安心感に",
+      "company": "外部サービスから",
       "service": "",
       "affected_count": 0,
-      "summary": "相次ぐ情報漏洩で“アナログ回帰”の波が。紙で守る安心感に、健康まで叶う「家計簿」の魅力 - mi-mollet(ミモレ)",
+      "summary": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に―集積情報狙い撃ち・民間調査",
       "sources": [
         {
-          "name": "ミモレ",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tNkNCQXRYZlo4UXU4LWtDV3NTVlpZQVRHOTFCLXpOSVN0SmRkNlJaSy1xSk9jYm9MTkZZTWgwbi1zTGRBLWI0aXBuc0NITGpsQWtqUHZCckdVanc?oc=5",
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fY2xhZHh3Z3dacFFyRWJFR2ZhM09KQmFtUVVKb1YxT1JkUGF1ZFo3bVM1bXlfanJ0dkYxc05qS2t5cFVZWmc0WGh6WmF4YXhsX1VBRHV2WGpsUW5raFFhdk1vcw?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-06-auto-751f880ca1",
+      "id": "2026-12-06-auto-b902bfdad7",
       "member_ids": [
-        "2026-12-06-auto-751f880ca1"
+        "2026-12-06-auto-b902bfdad7"
       ],
       "priority": "C",
       "published": "2026-12-06",
-      "company": "GOLFZON COUNTYで予約情報流出の恐れ",
+      "company": "オムニコネクト「MindGaze",
       "service": "",
       "affected_count": 0,
-      "summary": "GOLFZON COUNTYで予約情報流出の恐れ、不正アクセスで調査中",
+      "summary": "オムニコネクト「MindGaze」に不正アクセス、検査記録など流出",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DV1M1bmVQM1hYYk93dkpxQ2pXMHFNRnlLdkU4ZjJUWHdZMnVsOXdXLXBiUC1WdUZGM2pGVElyWVdRc1oxYlNpNlhlZTBiVU53MjlUZnE4UGhyZ2xCQ1hBSExLS2tibHJmMDVxWnV6RQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PWnRXb0lYODc4Mkg4ak02TDNCV0RFR2swY0x2eFVWMFNHSTRVWFhzeGpsUnU3aEJSNHFycTFBdnBlVS1uWGEzZzAtaUlwVHNSYk9pN3lpWl9DQWxjdzFwdDM1S0hkOENqYnpPMEFIbw?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-06-auto-98ad6748a8",
+      "id": "2026-12-06-auto-99eb642ea1",
       "member_ids": [
-        "2026-12-06-auto-98ad6748a8"
+        "2026-12-06-auto-99eb642ea1"
       ],
       "priority": "C",
       "published": "2026-12-06",
-      "company": "Great Books",
+      "company": "E9PAY、25億ウォン不正送金に続き258人",
       "service": "",
-      "affected_count": 0,
-      "summary": "Great Booksで個人情報流出、問い合わせ窓口に無料Gmailを使用",
+      "affected_count": 258,
+      "summary": "E9PAY、25億ウォン不正送金に続き258人の個人情報流出",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xbGZMQTBwOFJUZUlVV2loSzlScUlXUTh3QjZTOWlNbnk4NDhZQnhKS051MmJENWVqWVZfdXlLMW5NQlJKYVhNNG1VYXJQeUREakIzX25FLXhzeHM5WXlZM0RnMG9SRVhnZWI0LUxidw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqSHE3Z0RqZGVUTmktMFNTY2s0SlE4T05SNVBBR0JkRGQzZG5jczg3TEZ3dGZJeTNUZEJPYmFOSmFZak5GQTBqZllYcGE3N1hjRFVZX0pDcV9ILThUN1FiWEZKSTEtT213SDRyeHBHMA?oc=5",
           "official": false
         }
       ]
     },
     {
-      "id": "2026-12-06-auto-0658ecd8cf",
+      "id": "2026-12-06-auto-6fb9b6b839",
       "member_ids": [
-        "2026-12-06-auto-0658ecd8cf"
+        "2026-12-06-auto-6fb9b6b839"
       ],
       "priority": "C",
       "published": "2026-12-06",
-      "company": "格安SIM「Eyagi Mobile",
+      "company": "Danal Entertainmentの「AURORA」で2,625名分",
       "service": "",
-      "affected_count": 0,
-      "summary": "格安SIM「Eyagi Mobile」で会員情報流出、ハッキング被害",
+      "affected_count": 2625,
+      "summary": "Danal Entertainmentの「AURORA」で2,625名分の個人情報流出",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tOU81NVR3T2ltU2NPamtXd3JwbC04bWMxdlZsQ0hWVUMzYmRoM2cxZU0zUHFHb0dJT0JLSVpxWlZzX3FmOWJDOS1IR0NlLU94aTUzUndRQzFCTmQxeEtoWWFSelNXclVyc2l5eGlvWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lTnhnbHZBZE43b3JOYVFHZnlBZy15Y2QzQnNacm1vUzdiei1OSGZzMlJBUXhmSVFLSlAzaGV2S3VVOVFPYk4wMzdvWnc0US0yVnB5Z0lTaUpxUXdDcGtoLVFleWxxMlcwLUQxYVRPYw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-c276b85fa0",
+      "member_ids": [
+        "2026-12-06-auto-c276b85fa0"
+      ],
+      "priority": "C",
+      "published": "2026-12-06",
+      "company": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目",
+      "service": "",
+      "affected_count": 0,
+      "summary": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目が流出か",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UnRQZ3p0QUJBWkFTb1JLUEtQSTRWZC1iVmlTZ3k4UXU5WTVCSjYwZ0RNdk1OMWdWcE5yMkRoSUZyeWsyNzlSck00TXBnNTh1TUtROU9RTDlfVVN6RVo0aTNNLTVwSXVxOEwySmxnUQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-ef56f161ed",
+      "member_ids": [
+        "2026-12-06-auto-ef56f161ed"
+      ],
+      "priority": "C",
+      "published": "2026-12-06",
+      "company": "Woongjin ThinkBig",
+      "service": "",
+      "affected_count": 212,
+      "summary": "Woongjin ThinkBig、個人情報212件流出も告知に項目・規模なし",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zMFUyNFJud1ZtNTcyNVFHSTJzUXpnY1RTQ1FUaGJZN0lhZ1FkWVYxZ2UyQ2Vwc0pVTHhpdUZRQU9yTkk3VGtyWHp2eU1OQU16Z1VhYUFSZjNJellxVktKelNWSFJ5R3N1ZUQ0RVFkZw?oc=5",
           "official": false
         }
       ]
