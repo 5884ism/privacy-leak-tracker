@@ -1,120 +1,10 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-06T10:53+09:00",
+  "generated_at": "2026-12-06T11:29+09:00",
   "update_interval_minutes": 60,
   "news_count": 4190,
-  "latest_detected_ids": [
-    "2026-12-06-auto-a5398112b4",
-    "2026-12-06-auto-077f50374f",
-    "2026-12-06-auto-b902bfdad7",
-    "2026-12-06-auto-99eb642ea1",
-    "2026-12-06-auto-6fb9b6b839",
-    "2026-12-06-auto-c276b85fa0",
-    "2026-12-06-auto-ef56f161ed"
-  ],
+  "latest_detected_ids": [],
   "news": [
-    {
-      "id": "2026-12-06-auto-a5398112b4",
-      "published": "2026-12-06",
-      "company": "1社へ",
-      "service": "",
-      "affected_count": 0,
-      "cause": "報道自動検知",
-      "summary": "1社への不正アクセスから2200社の顧客情報が流出...プレイド「KARTE」にみる外部連携のリスク",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "東京新聞",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-auto-077f50374f",
-      "published": "2026-12-06",
-      "company": "外部サービスから",
-      "service": "",
-      "affected_count": 0,
-      "cause": "報道自動検知",
-      "summary": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に―集積情報狙い撃ち・民間調査",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fY2xhZHh3Z3dacFFyRWJFR2ZhM09KQmFtUVVKb1YxT1JkUGF1ZFo3bVM1bXlfanJ0dkYxc05qS2t5cFVZWmc0WGh6WmF4YXhsX1VBRHV2WGpsUW5raFFhdk1vcw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-auto-b902bfdad7",
-      "published": "2026-12-06",
-      "company": "オムニコネクト「MindGaze",
-      "service": "",
-      "affected_count": 0,
-      "cause": "報道自動検知",
-      "summary": "オムニコネクト「MindGaze」に不正アクセス、検査記録など流出",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PWnRXb0lYODc4Mkg4ak02TDNCV0RFR2swY0x2eFVWMFNHSTRVWFhzeGpsUnU3aEJSNHFycTFBdnBlVS1uWGEzZzAtaUlwVHNSYk9pN3lpWl9DQWxjdzFwdDM1S0hkOENqYnpPMEFIbw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-auto-99eb642ea1",
-      "published": "2026-12-06",
-      "company": "E9PAY、25億ウォン不正送金に続き258人",
-      "service": "",
-      "affected_count": 258,
-      "cause": "報道自動検知",
-      "summary": "E9PAY、25億ウォン不正送金に続き258人の個人情報流出",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqSHE3Z0RqZGVUTmktMFNTY2s0SlE4T05SNVBBR0JkRGQzZG5jczg3TEZ3dGZJeTNUZEJPYmFOSmFZak5GQTBqZllYcGE3N1hjRFVZX0pDcV9ILThUN1FiWEZKSTEtT213SDRyeHBHMA?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-auto-6fb9b6b839",
-      "published": "2026-12-06",
-      "company": "Danal Entertainmentの「AURORA」で2,625名分",
-      "service": "",
-      "affected_count": 2625,
-      "cause": "報道自動検知",
-      "summary": "Danal Entertainmentの「AURORA」で2,625名分の個人情報流出",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lTnhnbHZBZE43b3JOYVFHZnlBZy15Y2QzQnNacm1vUzdiei1OSGZzMlJBUXhmSVFLSlAzaGV2S3VVOVFPYk4wMzdvWnc0US0yVnB5Z0lTaUpxUXdDcGtoLVFleWxxMlcwLUQxYVRPYw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-auto-c276b85fa0",
-      "published": "2026-12-06",
-      "company": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目",
-      "service": "",
-      "affected_count": 0,
-      "cause": "報道自動検知",
-      "summary": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目が流出か",
-      "exposed_data": "要確認",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UnRQZ3p0QUJBWkFTb1JLUEtQSTRWZC1iVmlTZ3k4UXU5WTVCSjYwZ0RNdk1OMWdWcE5yMkRoSUZyeWsyNzlSck00TXBnNTh1TUtROU9RTDlfVVN6RVo0aTNNLTVwSXVxOEwySmxnUQ?oc=5",
-          "official": false
-        }
-      ]
-    },
     {
       "id": "2026-12-06-auto-ef56f161ed",
       "published": "2026-12-06",
@@ -150,6 +40,23 @@
       ]
     },
     {
+      "id": "2026-12-06-auto-c276b85fa0",
+      "published": "2026-12-06",
+      "company": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "サイモン・グローバル保険仲介、住民登録番号や診断名など26項目が流出か",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UnRQZ3p0QUJBWkFTb1JLUEtQSTRWZC1iVmlTZ3k4UXU5WTVCSjYwZ0RNdk1OMWdWcE5yMkRoSUZyeWsyNzlSck00TXBnNTh1TUtROU9RTDlfVVN6RVo0aTNNLTVwSXVxOEwySmxnUQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-auto-c207d11673",
       "published": "2026-12-06",
       "company": "個人情報",
@@ -179,6 +86,57 @@
         {
           "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqRHJSU1ZFZnhFZ0xDRzFhcml0emF3SS05bVRTNHdPVXBfNDEtSEtJSjRsTFhmQlFWX0gwN283Wk5hcmJjWjZ1SVVfbkJpNGFkUnRHX0V6QndpVDN0eTlrOGVn?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-b902bfdad7",
+      "published": "2026-12-06",
+      "company": "オムニコネクト「MindGaze",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "オムニコネクト「MindGaze」に不正アクセス、検査記録など流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PWnRXb0lYODc4Mkg4ak02TDNCV0RFR2swY0x2eFVWMFNHSTRVWFhzeGpsUnU3aEJSNHFycTFBdnBlVS1uWGEzZzAtaUlwVHNSYk9pN3lpWl9DQWxjdzFwdDM1S0hkOENqYnpPMEFIbw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-a5398112b4",
+      "published": "2026-12-06",
+      "company": "1社へ",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "1社への不正アクセスから2200社の顧客情報が流出...プレイド「KARTE」にみる外部連携のリスク",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "東京新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-99eb642ea1",
+      "published": "2026-12-06",
+      "company": "E9PAY、25億ウォン不正送金に続き258人",
+      "service": "",
+      "affected_count": 258,
+      "cause": "報道自動検知",
+      "summary": "E9PAY、25億ウォン不正送金に続き258人の個人情報流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqSHE3Z0RqZGVUTmktMFNTY2s0SlE4T05SNVBBR0JkRGQzZG5jczg3TEZ3dGZJeTNUZEJPYmFOSmFZak5GQTBqZllYcGE3N1hjRFVZX0pDcV9ILThUN1FiWEZKSTEtT213SDRyeHBHMA?oc=5",
           "official": false
         }
       ]
@@ -252,6 +210,23 @@
       ]
     },
     {
+      "id": "2026-12-06-auto-6fb9b6b839",
+      "published": "2026-12-06",
+      "company": "Danal Entertainmentの「AURORA」で2,625名分",
+      "service": "",
+      "affected_count": 2625,
+      "cause": "報道自動検知",
+      "summary": "Danal Entertainmentの「AURORA」で2,625名分の個人情報流出",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lTnhnbHZBZE43b3JOYVFHZnlBZy15Y2QzQnNacm1vUzdiei1OSGZzMlJBUXhmSVFLSlAzaGV2S3VVOVFPYk4wMzdvWnc0US0yVnB5Z0lTaUpxUXdDcGtoLVFleWxxMlcwLUQxYVRPYw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-auto-612f936fc7",
       "published": "2026-12-06",
       "company": "下関市総合体育館",
@@ -275,7 +250,7 @@
       "service": "",
       "affected_count": 0,
       "cause": "報道自動検知",
-      "summary": "109シネマズ、不正アクセスで12月7日は原則休館 4館で羽生結弦さんの公演映像のみ上映",
+      "summary": "109シネマズ、不正アクセスで12月7日は原則休館 4館で羽生結弦さんの公演映像のみ上映(CNET Japan)",
       "exposed_data": "要確認",
       "sources": [
         {
@@ -315,6 +290,23 @@
         {
           "name": "ミモレ",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tNkNCQXRYZlo4UXU4LWtDV3NTVlpZQVRHOTFCLXpOSVN0SmRkNlJaSy1xSk9jYm9MTkZZTWgwbi1zTGRBLWI0aXBuc0NITGpsQWtqUHZCckdVanc?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-auto-077f50374f",
+      "published": "2026-12-06",
+      "company": "外部サービスから",
+      "service": "",
+      "affected_count": 0,
+      "cause": "報道自動検知",
+      "summary": "外部サービスからの漏えい急増 サイバー攻撃、11月は全体の2割に―集積情報狙い撃ち・民間調査",
+      "exposed_data": "要確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fY2xhZHh3Z3dacFFyRWJFR2ZhM09KQmFtUVVKb1YxT1JkUGF1ZFo3bVM1bXlfanJ0dkYxc05qS2t5cFVZWmc0WGh6WmF4YXhsX1VBRHV2WGpsUW5raFFhdk1vcw?oc=5",
           "official": false
         }
       ]
@@ -585,7 +577,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "BigGo ファイナンス",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTzhnNlVBOW1QSU5TN0tOdi0telY2TEwxU3J2cDd3bUFEazhjTzZLNFJZblgxRUt3YVZib3QtVWFoMjJWOFA0bWlsMVdvdUk5LXFxUTlxU0tUTTlrcU10aGd5MHJHQnhqOHZYTzdqcjB3T3Aw?oc=5",
           "official": false
         }
@@ -700,7 +692,7 @@
       "service": "",
       "affected_count": 183886,
       "cause": "報道自動検知",
-      "summary": "ベアーズが不正アクセスで顧客と従業員18万3,886人分の個人情報漏えいを発表",
+      "summary": "家事代行のベアーズ、18万3886人の情報漏えい 口座や鍵管理情報も、不正アクセスで",
       "exposed_data": "要確認",
       "sources": [
         {
@@ -1154,7 +1146,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "ビジネス+IT",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52NllOVG55MHctaWNseHk4UEVEXzBBVy1mWlc5RmV1ZF90XzRNbHc1NFJCMlN3a0hLQW1kWGlFTGxIaTlsVm15Q1hMR3F2YllOczdn?oc=5",
           "official": false
         }
@@ -2409,7 +2401,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "下野新聞社",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RYTRydXZ3TkNFbjVpN1lFeXFaSHBoRy1aYjFWUjhvNV93UnhVdy1oMFE5V2ViZllmemM4X0lIMzF4Qnh5MTlyeUh6ekVMbm5lQmxpY2FMd3JUckk?oc=5",
           "official": false
         }
@@ -2579,7 +2571,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "サカイタイムズ",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CMXBMX2V4cWtZV2VxZVUzZkpDbG1QeGFrV0lTdU9ad0NjblJjWFFLdlY1bDZpNnJPS3BPRVM2MkVieXNuZmE3aVhkSQ?oc=5",
           "official": false
         }
@@ -3195,7 +3187,7 @@
       "service": "",
       "affected_count": 1700000,
       "cause": "報道自動検知",
-      "summary": "109シネマズの不正アクセス、劇場窓口や券売機でもチケット販売を停止 12月4日~6日上映分、個人情報最大9万1364件が漏えいの恐れ 1枚目の写真・画像",
+      "summary": "109シネマズにサイバー攻撃、新たに約170万件の会員の個人情報漏洩のおそれ パスワードも対象、12月8・9日は全19劇場を休館|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
       "exposed_data": "要確認",
       "sources": [
         {
@@ -3236,6 +3228,11 @@
         {
           "name": "テレ朝NEWS",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fTTc4Mk9Gejh6ckllSUVsZ3I0Ry1TMFE5UDZMdVJXaHk2SkZXOTlGam83OGI4eEJCUV9QcDJCVFplbkJ2ZmtOTGxPSHA4NUpUdm80djY2OUtwWkFVdVE4WGRzWHJtX3RtYWpIVjJYT3R6dw?oc=5",
+          "official": false
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBma21aTC15d3BWTVp3RDNEZEZvNjh1bmptYVlfd09RWFFLZ3ZxMVNCVFF0bHdtYmpXRGxiQTZWWlRXc2xPMHppcGVQUGJqQWExMkJRMU5seHI3di1rX3h0cUp4TVQ?oc=5",
           "official": false
         }
       ]
@@ -3421,7 +3418,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Yahoo!ニュース",
+          "name": "関西テレビ",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4WXh4V1p1RGJ1dlROcklHRTRESWRNZXRWR1E2NEFIbnI1REUtVWZhSlJneXpiTnpjbEwwRTNKZmV6MnpYUTRVYkV3REM3eGtEeFg1eVFjdHZzNGNQM2JlcmhyVUUtLVgtdU15TGZqbnU3LWFnN3g1X2pEd3dRU00?oc=5",
           "official": false
         }
@@ -3647,7 +3644,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "Googleニュース",
+          "name": "北國新聞社",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdndqRXVDUEhDWGpqMDhjSHY5RFRRa21wQ1dTT0c1cnIxWTJBWUo1NmwtQjdNMlFrTl8xNHN4VmlRamo3eU45MV96M19TM0FhajBuTEtwc1FVd0F3YWhrUjFpR1BpdWFnNzI2ZTBScTNyQXVQZ0VIX3RkTFN6bHlmcHVaUDFDZm5JMHZHSjB3?oc=5",
           "official": false
         }
@@ -3851,7 +3848,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "上越タウンジャーナル",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hei11cEVEQk51WlNaQVdySHEyQm9FY0UtZXdSRXBsNnAwUXdqQ2Fkc3p6YlRJRUNtaUI1WjYtYWNhMm9KTTg2Yk55ZUZXSVMyeWxwUg?oc=5",
           "official": false
         }
@@ -4265,7 +4262,7 @@
       "exposed_data": "要確認",
       "sources": [
         {
-          "name": "株式会社アクト",
+          "name": "Googleニュース",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1taWRxNUFGR043aV9iZlo0LXNlRkFwOWtjam50cm9RR0Q3a2VNWXdtejE4Qk1JcExReGNkU0tJV1FDMlVRZjZUUQ?oc=5",
           "official": false
         }
