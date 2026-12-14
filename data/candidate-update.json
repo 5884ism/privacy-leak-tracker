@@ -1,18 +1,331 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-13T09:17:18+00:00",
+  "generated_at": "2026-12-14T01:13:05+00:00",
   "before_count": 3206,
-  "after_count": 3206,
-  "net_change": 0,
-  "new_count": 0,
+  "after_count": 3241,
+  "net_change": 35,
+  "new_count": 15,
   "removed_count": 0,
   "visible_before_count": 3206,
-  "visible_after_count": 3206,
-  "visible_net_change": 0,
+  "visible_after_count": 3241,
+  "visible_net_change": 35,
   "raw_before_count": 4760,
-  "raw_after_count": 4760,
-  "raw_net_change": 0,
-  "new_candidate_ids": [],
-  "new_candidates": [],
+  "raw_after_count": 4790,
+  "raw_net_change": 30,
+  "new_candidate_ids": [
+    "2026-12-14-auto-94044489b7",
+    "2026-12-14-auto-f7667702ed",
+    "2026-12-14-auto-967ba57aab",
+    "2026-12-14-auto-dd3c27c151",
+    "2026-12-14-auto-ed14facb38",
+    "2026-12-14-auto-25485ceea0",
+    "2026-12-14-auto-aeb6dde18c",
+    "2026-12-14-auto-a0ce96268b",
+    "2026-12-14-auto-43053bec9b",
+    "2026-12-14-auto-c643eea1ee",
+    "2026-12-14-auto-c73295c5e7",
+    "2026-12-14-auto-e1b04a3376",
+    "2026-12-14-auto-5312d99f91",
+    "2026-12-14-auto-348c3309fb",
+    "2026-12-14-auto-ceb1245226"
+  ],
+  "new_candidates": [
+    {
+      "id": "2026-12-14-auto-94044489b7",
+      "member_ids": [
+        "2026-12-14-auto-94044489b7"
+      ],
+      "priority": "A",
+      "published": "2026-12-14",
+      "company": "リクルート、じゃらんnet",
+      "service": "",
+      "affected_count": 4559,
+      "summary": "リクルート、じゃらんnetに不正アクセス 最大4,559人分の個人情報漏えいの可能性",
+      "sources": [
+        {
+          "name": "TRAICY（トライシー）",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sT1dEN1pvWFBvRVkwNkFPZzBiaUhja3JtMXJjTEt4WFM2U04wdGx3M1otYzgyYU91UGdPSEhUTEF5alhwMFh3OWZDTVpDX3RsUmtBTWw3dw?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CTWZadEhKaXVvUWllcl9iODd6TE5waWVMWGdKaGhkMWJpakRFeHRPV09PVEZIMkRQZE43R1cxNUhraTlsQ1VTYVE3dnZjNDBoWmpVWktZWVZQV2kyY0FR?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-f7667702ed",
+      "member_ids": [
+        "2026-12-14-auto-f7667702ed",
+        "2026-12-14-auto-9e969920ea"
+      ],
+      "priority": "B",
+      "published": "2026-12-14",
+      "company": "ウォンテッドリー",
+      "service": "",
+      "affected_count": 0,
+      "summary": "ウォンテッドリー、不正アクセスで全サービスを一時停止 名刺管理の「Wantedly People」も",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHeXNRYm9MMUZpNUdpdlBkOUg2RzJfX191VTB6U2w1eFIwQ0dmOUUySXRLVXNPOXhpTFM5UGMxUzJZT05jZkdPbUpRendmYWdHUUlyVjZpVURkZm93cENnRXRKZXBhRGVpemdJbUFlRXV3eDJZ?oc=5",
+          "official": false
+        },
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xQjJPYVBnaURvT0FLYUFnVWRzVE42R0VOVW5jVFE3Um5nRFI1R2NSZTlmSzFMQjdmMUktOXk3azhybVhmYjRpMVZOUzBuSTlidHpF?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-967ba57aab",
+      "member_ids": [
+        "2026-12-14-auto-967ba57aab"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "佐渡汽船、サーバーへ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "佐渡汽船、サーバーへの不正アクセスで会員の個人情報漏えいのおそれ 氏名やメールアドレスなどが対象 - フネコ",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pZjlzR09KTGxoWU9ES3BnSmcxY3ZoYi1oVUNuRGlOVjhocXBLNi1YUGJUeS1xOVgxeERQUy1ZUEFEOVk2aWVkT3h3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-dd3c27c151",
+      "member_ids": [
+        "2026-12-14-auto-dd3c27c151"
+      ],
+      "priority": "B",
+      "published": "2026-12-14",
+      "company": "韓国の流通大手",
+      "service": "",
+      "affected_count": 7870000,
+      "summary": "韓国の流通大手で個人情報流出が相次ぐ...今月だけで5社・計787万人分",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FT2JHMDQ2QkpxQWVhV1pJNjVkcjZJZVVfckNwNE5NaFFxZ08yeTQ1eDVHMWQ4bTRiTVRPR054QU52WnVxd1VRVEN3N0JrQ0x4dm5YZkU0MVd0RGVu?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-ed14facb38",
+      "member_ids": [
+        "2026-12-14-auto-ed14facb38"
+      ],
+      "priority": "B",
+      "published": "2026-12-14",
+      "company": "ユニリタへのサイバー攻撃、53,165件の顧客関係者",
+      "service": "",
+      "affected_count": 53165,
+      "summary": "ユニリタへのサイバー攻撃、53,165件の顧客関係者の個人情報漏洩が確定 多要素認証の未適用や監視体制の不備、保管期限超過の情報も流出|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlNwZ1BtZXNHbnUteGdBMEpYSjY3blRVWlBLcERyNkpZWTVTcEttYU5JZUVSdC0zR2NGdnJSZ0JReW5JQWNRMGNpcFdFVF9QY3VYU0NSLS02OGFLQWFNMXdTTTNxM2lRQmJDRmxEbTNXUHUyNGVGTlNQcTVWSnJYNFRUcUpHRG5Kb25zLXN5cmJWRGhHM2JMay1tNWwxMmc?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-25485ceea0",
+      "member_ids": [
+        "2026-12-14-auto-25485ceea0"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "佐渡汽船にサイバー攻撃、会員",
+      "service": "",
+      "affected_count": 0,
+      "summary": "佐渡汽船にサイバー攻撃、会員の個人情報漏洩の恐れ 氏名・メールアドレス・電話番号などが対象、予約や欠航通知を装ったフィッシングに注意|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0tsSlg0WTV1YloyTTZYSWI5c1F4bzlUbmlVcHBQb1ZPZUtOMGxnMllfYUFWRjBHY0w4OFNPQ3JKdTBjN2hlbFVfN3kyT2MxUkI5OGQwNkxWaXNsUEdJQ2ZhQi1kX2RxLVRRRHM0V21LU0UyV0lfYUxCSkprVUlBcl9sQUZacG9qWEdER3ZvUzJwc0puaXp2N1NB?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-aeb6dde18c",
+      "member_ids": [
+        "2026-12-14-auto-aeb6dde18c"
+      ],
+      "priority": "A",
+      "published": "2026-12-14",
+      "company": "西松屋アプリ",
+      "service": "",
+      "affected_count": 2140000,
+      "summary": "西松屋にサイバー攻撃、最大約214万件の個人情報漏洩 子どもの性別・生年月や出産予定月も流出、退会者にも影響",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXgxNkVSbzZzRmVoSmRwOFRmUUJNbTlKeTlHa2pmMGY5NF85bF9uMUlvNXFZY3JuSTJnYWkzLXlOb1BQSWNuWDlCaHNybTRaT2NTUEFpMm5oaW1WZlFGcG1TdGVNc2VWWG9GVGdrVFg4VkpheVRhYjdhM1Q2Y2FJdENsaS1pY3FSMmlSZWRSRmZCSXhJUVRsZTR5ZkNVQQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-a0ce96268b",
+      "member_ids": [
+        "2026-12-14-auto-a0ce96268b"
+      ],
+      "priority": "B",
+      "published": "2026-12-14",
+      "company": "じゃらんnet・じゃらんレンタカーにサイバー攻撃、最大4,559人",
+      "service": "",
+      "affected_count": 4559,
+      "summary": "じゃらんnet・じゃらんレンタカーにサイバー攻撃、最大4,559人の個人情報漏洩の恐れ カード番号の一部や予約情報も対象",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWd6bTRlV3FFWW1YM3FramlwN3F2VVRsVGZvLTJUTjByQlZsSEFQajhrMkt6cENFek9obDNaSkN5eW5PVkVqUEZySWgzQW9PRFFCX3BCZGtVY2I4SG01OG5PY3V6YnZTTjJGTHYtSkgyWExCRFdqakRFM2VhMWNEbklkQnB2Y2RVSTJhU0htcVlES3l6bmFYeVo2VXN2VmpqVEE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-43053bec9b",
+      "member_ids": [
+        "2026-12-14-auto-43053bec9b"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "Aoba-BBT、システム",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Aoba-BBT、システムに不正アクセス オンライン学習基盤「AirCampus」などを停止 情報流出の有無は調査中",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ETWUtV2dkNFBIWklFZ2dIODlENlVsWWl1bWxEbzVGMHBGN0ljS2J1aDhPb2FHdHByYkhCWDN6Wm5iaW02LXJ2Zw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-c643eea1ee",
+      "member_ids": [
+        "2026-12-14-auto-c643eea1ee"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "雨風太陽、産直EC「ポケットマルシェ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "雨風太陽、産直EC「ポケットマルシェ」で不正アクセスを検知 サービスを一時停止し緊急メンテナンス",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hV1lvUDl5R3A4RWM3Znl4dUhBYjA2NDJZMzdtT3J5bjN4a18zYWtEbTdpR1oybzgxN0VWZk16VnBnejd3ajhGVg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-c73295c5e7",
+      "member_ids": [
+        "2026-12-14-auto-c73295c5e7"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "NICE Information & Communication",
+      "service": "",
+      "affected_count": 45980,
+      "summary": "NICE Information & Communicationに不正アクセス、個人情報4万5980件漏えい",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEwyYWZPTUpqSnJaeVpnaVNJYnI4cnpMYTNCeDF5X1pRZG5LN0hfaDdVY3JYb21abUl0MFdwVkFabjNMMHRLcUJlNHpiU0ZaMlFhdGp4NWN5NFBPNXZhTUpWZmRxS1gtM2ZwNGhfQVZQUHBsWWNrS1Nza2NoOUk3VEpQem1tOExiVDVSSm9xZ0pZZGppTkFsOGl1OGt6bUU?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-e1b04a3376",
+      "member_ids": [
+        "2026-12-14-auto-e1b04a3376"
+      ],
+      "priority": "B",
+      "published": "2026-12-14",
+      "company": "約10,300名分",
+      "service": "",
+      "affected_count": 10300,
+      "summary": "約10,300名分の流出を確認、検知は12月7日 SU-PAY、クレジットカード番号は未確認(ビジネス+IT)",
+      "sources": [
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaGFIQWFXS096dXc5bENnUmRIVzg3MlFpVWQ5S0RHU0N4czVFZE5VOGlNZlVlSnhPNHBGY0dodVROZVg4XzEyRGdESDFFS3pvNmpQVkZpa29NdU1XYldqOHhqRHRZejFNbURIS2RHdi15YXFPZVhscGhNZXRuYjg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-5312d99f91",
+      "member_ids": [
+        "2026-12-14-auto-5312d99f91"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "GitHub、5月のサイバー攻撃",
+      "service": "",
+      "affected_count": 4300,
+      "summary": "GitHub、5月のサイバー攻撃で顧客情報の漏洩を確認 窃取された内部リポジトリは約4,300件、調査完了まで約7か月",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzc3dkhQdGtsQ19GTGVtUnhqTmYyZWNtVmNVVGdvV1lnQ1BDcjVEN0Fva09yX1ctRkF0Z3VxR1RBUnlPZVF3eHVNUHFJU09rVXBUQ3l6azR5dno0WDlLODJEVGI4OUs4Skkxa2RPc2d0dkk0ZjJaYUl6R2dvcU9yNmw4WlFrdl9wdzJMZUJ0Q0ZUd0toTjhsNGhaaTI4cnhuOFlQNXp2Q0owZ0gwRjlB?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-348c3309fb",
+      "member_ids": [
+        "2026-12-14-auto-348c3309fb"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "Wantedly",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Wantedlyが不正アクセスで全サービス停止 発見から停止まで3時間半、名刺アプリに預けた他人の連絡先はどうなる",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SWm53ZVhIYlFXWkphTXptQlBUV1ZIMU5HVjhxQzlkN252alIzU1ZhWXVFRE9FTVRWc192a1FzX1F5ZkNnWXBsRzdOYkNJUzA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-auto-ceb1245226",
+      "member_ids": [
+        "2026-12-14-auto-ceb1245226"
+      ],
+      "priority": "C",
+      "published": "2026-12-14",
+      "company": "半導体製造装置メーカーのローツェ、中国子会社",
+      "service": "",
+      "affected_count": 0,
+      "summary": "半導体製造装置メーカーのローツェ、中国子会社にランサムウェア攻撃 バックアップから発覚当日に業務システムを復旧、情報流出の有無を調査|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3NBT2h1NVZtR2s5cklNV2VGUGVuU0VZRzlGNGNaREdRV3dnNll4ZHdtSzFzWUo0VVpNWW41RUJOa2xuejc2d2s4VUNpZTFBOGxIaDIzWHJRQjNrWE1qbjl1d0JaTlIwNWxMNk95cVlMZzlZTDJVOWFBYkNsUnJPbkZmcGw1U203VnhGaVliVC1xbktKZEE?oc=5",
+          "official": false
+        }
+      ]
+    }
+  ],
   "removed_candidates": []
 }
