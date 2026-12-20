@@ -1,36 +1,536 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-20T01:18:38+00:00",
+  "generated_at": "2026-12-20T22:42:46+00:00",
   "before_count": 3829,
-  "after_count": 3829,
-  "net_change": 0,
-  "new_count": 1,
+  "after_count": 3918,
+  "net_change": 89,
+  "new_count": 26,
   "removed_count": 0,
   "visible_before_count": 3829,
-  "visible_after_count": 3829,
-  "visible_net_change": 0,
-  "raw_before_count": 5278,
-  "raw_after_count": 5279,
-  "raw_net_change": 1,
+  "visible_after_count": 3918,
+  "visible_net_change": 89,
+  "raw_before_count": 5279,
+  "raw_after_count": 5315,
+  "raw_net_change": 36,
   "new_candidate_ids": [
-    "2026-12-20-auto-97067fa28c"
+    "2026-12-21-auto-9dff16c4cc",
+    "2026-12-21-auto-fa42b0e949",
+    "2026-12-21-auto-f7e98cacfe",
+    "2026-12-21-auto-5098588691",
+    "2026-12-21-auto-5f8a3f3da7",
+    "2026-12-21-auto-6ddd3f4595",
+    "2026-12-21-auto-9433848c0a",
+    "2026-12-21-auto-28577cc190",
+    "2026-12-21-auto-f4af4424fc",
+    "2026-12-21-auto-9c1caed6c9",
+    "2026-12-21-auto-0b3dace8d7",
+    "2026-12-21-auto-8779894af4",
+    "2026-12-21-auto-3269652b64",
+    "2026-12-21-auto-032cfc3888",
+    "2026-12-21-auto-923eef7d38",
+    "2026-12-21-auto-5ab4d24c5a",
+    "2026-12-21-auto-b4e0147530",
+    "2026-12-21-auto-a65345709c",
+    "2026-12-21-auto-f9e1ddfaf9",
+    "2026-12-21-auto-78aade5fb2",
+    "2026-12-21-auto-836dcee005",
+    "2026-12-21-auto-a14e143b13",
+    "2026-12-21-auto-fb5198e5e7",
+    "2026-12-21-auto-9811ff6c5f",
+    "2026-12-21-auto-acd3f4982e",
+    "2026-12-21-auto-cbe7d00222"
   ],
   "new_candidates": [
     {
-      "id": "2026-12-20-auto-97067fa28c",
+      "id": "2026-12-21-auto-9dff16c4cc",
       "member_ids": [
-        "2026-12-20-auto-97067fa28c"
+        "2026-12-21-auto-9dff16c4cc"
       ],
       "priority": "B",
-      "published": "2026-12-20",
-      "company": "マイナポイント第2弾事務局",
+      "published": "2026-12-21",
+      "company": "津エアポートライン、乗船予約システムへ",
       "service": "",
-      "affected_count": 65139,
-      "summary": "マイナポイント第2弾事務局で不正アクセス、問い合わせ記録など6万5,139件が漏えい",
+      "affected_count": 317512,
+      "summary": "津エアポートライン、乗船予約システムへの不正アクセスで最大31万7,512件の個人情報漏えいのおそれ WEB予約を一時停止",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DVHg5ZU81Z21UaVBqbFZzd01HdU5kOU9sR081MUE0cE9IcXNJajVSM3BTZGFFSk5Rb3ZZZ0pCQ19FbnhxbmdrUmhhenJXS1B5Znc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtcU9qUG11RlNZZUVyLW9RSFNrWk1UZmNaUldTRnllNUdoZzFwdjl1ZklrMWppaDdBSFl6VHlHX0J4TE9raHpvZnV3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-fa42b0e949",
+      "member_ids": [
+        "2026-12-21-auto-fa42b0e949"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "情報流出会見ためらうトップ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "情報流出会見ためらうトップ 不正アクセス「全容不明で逆効果」 識者「信頼つなぐため説明を」",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqczV5MU1SRXVSblEzb1c4UmttMXBrSFFXbzdtbm9FXzUyQnFTZEdhWlRRR3dzYUN1QzJSSXAxaWNuUEpiV2xQTTVQdklvRW11QjJaMEpXLTdSaVdEdkE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-f7e98cacfe",
+      "member_ids": [
+        "2026-12-21-auto-f7e98cacfe"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "FCEの生成AIサービス「FCEプロンプトゲート」で最大8,202名",
+      "service": "",
+      "affected_count": 8202,
+      "summary": "FCEの生成AIサービス「FCEプロンプトゲート」で最大8,202名の個人情報漏洩の恐れ OEM提供元に不正アクセス",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVdYRlVFeEQ2TmhTcm1OUWhUQ1JrTTZrell4aFpOMlZYRlNyUVFBR1llS3pKTUp4enZaNzRXWFRSMGlJLWpubjRSSGNvdVJNX083LUVLV25yVG9jWVNyRWRwTTBETzJ2T0tJVnh5VXhkb0QybXdNeHUtVWpxcm1YVlpsRDBQWXB0NG9GQUZWVHktcklkUHktS0ZGWjRWbGdDSmpB?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-5098588691",
+      "member_ids": [
+        "2026-12-21-auto-5098588691"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "くらさぽコネクト",
+      "service": "",
+      "affected_count": 0,
+      "summary": "くらさぽコネクトに不正アクセス 入居者・オーナーアプリと管理ページ停止、再開未定",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PWHpOdl91QzY5dm5MbUJ2S0ZCOTRyaW9lZkpNNTRIQktBYXk1UzV1RmhwVmtLa2V3RTJQMW83ZXQxWXN6bW9LUFNpQmZjZlRQcmNF?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-5f8a3f3da7",
+      "member_ids": [
+        "2026-12-21-auto-5f8a3f3da7"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "バイセルグループ",
+      "service": "",
+      "affected_count": 45511,
+      "summary": "バイセルグループで個人情報漏洩の恐れ、佐川急便へのサイバー攻撃が影響 配送・集荷の利用件数は最大45,511件(単純合計)|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmY0U2V6MG9KYk5PSUdiclBwUzlPeE5EcHcxQU5DUVg4M3NJS1puNmQtRllkQS1QUUt5d1VSY2d3Y3FMNnBWdl81anJTYXhoMmlHQ3h5Qmh2ZnRaSVBiN2VoT1JJRDFENGRKMktDVXhXdUNSNHRFQzVYcVF3aFNUTEd0R3FoSUtvX1dVVE9DZVJuZjZ3NmxDYWx2Zw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-6ddd3f4595",
+      "member_ids": [
+        "2026-12-21-auto-6ddd3f4595"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "TOPPANのホスティングサービス「TOPICA」にサイバー攻撃、データベースへ",
+      "service": "",
+      "affected_count": 0,
+      "summary": "TOPPANのホスティングサービス「TOPICA」にサイバー攻撃、データベースへの不正アクセス痕跡を確認 関連システムの停止続く|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZhUkR2M3Roa295cjBuMW41bTFveWhiOWhaQ09zQUphWG00c05JeGVzOTNfRmpFTFprQ1J2bThRMUpEZE1sZWFCLU8ta2tPYVhNemNLaFZiOWctVFR3ekQxcVVrV3B2SXNIR0hmb3gzTGNfbF9JNlEyeGN0MDEtUE0tYlVrbDAwajRPYlRwbG5WUXFOOU9MeC1FMVhtaW9BY0s0?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-9433848c0a",
+      "member_ids": [
+        "2026-12-21-auto-9433848c0a"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "Next.jsの脆弱性8件を修正",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Next.jsの脆弱性8件を修正、認証不要のDoSや認証情報・暗号鍵流出の恐れ(CVE-2026-154801ほか)",
+      "sources": [
+        {
+          "name": "CVE-2026-154801ほか",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGM5NFRUQzBkeDNXOG9yTXc4enFvaG1aU1B5VTFHWGJzT3ExZFNQbi1tT0lya2F3YVJrVzdVZmNUdkdHQVFsRGdXN1lkYmxzbHhJSFZLb2thM2RFWmlhRkJIRlRienhmWWRSNVB0LWMtNHNKNVMteFozbXlhUUUzaGd0bjI3cXEwbTlqaDFDcWVsbjhSTk1SQ0lPbHViVUI4cUlFa3dwelg?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-28577cc190",
+      "member_ids": [
+        "2026-12-21-auto-28577cc190"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "東京カレンダーのマッチングアプリ「東カレデート",
+      "service": "",
+      "affected_count": 23093,
+      "summary": "東京カレンダーのマッチングアプリ「東カレデート」に不正アクセス、23,093名の会員情報漏洩の恐れ ビデオ通話の利用記録も対象|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTFGVVB2VEJNczF4bmFFeE9rejAwdjNfeUhVMVVPWVJPTXFjekZMeVNLUDQ0YWs1cXVrQjYtOW8wOGFJR3gwNm1ZcW41LVhjM2ZvTUNDYmQxNzFlU21ya3hMcWdwaG9NMzM1UElzSkgtQ2FzYmNRNkMxQ0pDNzJEYi1NOFZ4WmRYWlZKLVBGaDR2Z3NRSlE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-f4af4424fc",
+      "member_ids": [
+        "2026-12-21-auto-f4af4424fc"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "カシモWiMAXのギフト券キャンペーンにサイバー攻撃、2万5,343件",
+      "service": "",
+      "affected_count": 25343,
+      "summary": "カシモWiMAXのギフト券キャンペーンにサイバー攻撃、2万5,343件の個人情報漏洩 広告提携先EXIDEAの管理画面にアクセス制御の不備|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3JRTkhrVGE5a3NQR2VjQThrbUN4RG8yWHR4akRSYkJmbU8xaHo3YURVTjNrdDNSU0Fmb2NtNDR2Z1R5YlM4S0dNVE9RTS1GcGFaX3VaZmdaTEZMbnJRVFQta1pPc3NIYW9BMHpRcjVSNEpNdnRxQVBsUTA5RlEzWVBrTzNnZVVPX3UtWXZNZFoxVUdndzItQlFlamE?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-9c1caed6c9",
+      "member_ids": [
+        "2026-12-21-auto-9c1caed6c9"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "明光ネットワークジャパン子会社の日本語学習サービス「Japany」にサイバー攻撃",
+      "service": "",
+      "affected_count": 30085,
+      "summary": "明光ネットワークジャパン子会社の日本語学習サービス「Japany」にサイバー攻撃、最大3万85名の個人情報漏洩の恐れ ログインIDやハッシュ化パスワードも対象|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUldxN2U1b3daUW92cDN4bEkwSDRhWFljS1JWd3N5dnlIS1lJbnRtaE80YXFpZ0JIYldjcjltUExVWE16UlhKVzlWUjZoUVJVNnp6SWRMZ0tGRjc1d2VaNXMydmZnSUIyWVFYUU0yTXRWMFhZUjN0dk9WcUlCZmhFa2h2NnZlS1RyZ0NWRGg3RkxMVGFKUnF0YnQzY3I?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-0b3dace8d7",
+      "member_ids": [
+        "2026-12-21-auto-0b3dace8d7"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "デサントの公式通販",
+      "service": "",
+      "affected_count": 0,
+      "summary": "デサントの公式通販で個人情報漏洩、注文情報など対象拡大 抽選販売・プレゼント応募のアンケート出力痕跡も確認",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0ctQk02VVp0TVBRWG9zX2RFVUNKQVFoYmJvYzkyVjYwRnYzS2M4MzdNRUFxQ05yaFozTFRzZi0zd3VvT0dGQjRPQUxoMlVwZ3VPX0ZxTXpGMjVmd1A2cFV1dlo2cVlRc3BtbFV2MjdGS1BPdFVvaWtFQnVVTV85SkJXNzkyUTJFN3FQSGV3VzBmZGttM2pSTlJoank0N1JwZElVc1F3?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-8779894af4",
+      "member_ids": [
+        "2026-12-21-auto-8779894af4"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "韓国水力原子力、サイバー攻撃で職員1万7千人",
+      "service": "",
+      "affected_count": 10007,
+      "summary": "韓国水力原子力、サイバー攻撃で職員1万7千人の個人情報流出...原発制御網は別の閉鎖網",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XSm9aRU50ZzcxSXVpOHlzbXc2TXp4MTZwdURVZXdEOS1uZ2dMdC10bnF6Zy1mTGVGWTVuc20wM0t3YUdHU2VLMEdaR1hrZkc4U2x4M2t5dUowRDNpalVUYlNRaWI2VlRFeTlXNnpWUy1qM2dW?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-3269652b64",
+      "member_ids": [
+        "2026-12-21-auto-3269652b64"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "JALグループのZIPAIR(ジップエア)、サイバー攻撃で約9万7,000件",
+      "service": "",
+      "affected_count": 97000,
+      "summary": "JALグループのZIPAIR(ジップエア)、サイバー攻撃で約9万7,000件の顧客情報が流出 氏名・メールアドレス・予約番号が対象、チャット窓口を停止|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGZyd2VqYzdJWEJVYUR3c19yblNDOXRfVlFpanJJeHd3d1NaTkVRZDZmQ3ptVGwzS2otTEI2bF9PZjUxUmFaV05SXzF2ZUJGRzhpVG9GSHdKekRmaXd3OVZMaWpxMWRVNUxTejY2WkNyaEl1TWpPa1FoYjFRams5cndpbUNGWEJ5M2VvNGRrNUI?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-032cfc3888",
+      "member_ids": [
+        "2026-12-21-auto-032cfc3888"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "韓国ヘアサロン大手「JUNO HAIR」公式サイトがハッキング被害",
+      "service": "",
+      "affected_count": 0,
+      "summary": "韓国ヘアサロン大手「JUNO HAIR」公式サイトがハッキング被害、会員の連絡先・生年月日など12項目が流出",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9waXdGUENaS1Q1RTdBX0tMRTMycnIzcWJRRTZkaXI3Q2lSQ3p4TXhKMXphYlNjVXZROWZmcXhjaGxab2tDNVQxRjR0enIzMUZSQ2xGb1c0U19Qc0lxS1BWblp0WG5Yb1JqcWQ4bG1iZ0I0VEFY?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-923eef7d38",
+      "member_ids": [
+        "2026-12-21-auto-923eef7d38"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "Mediageで健康問診情報",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Mediageで健康問診情報が流出、不正アクセスにより1件を確認",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01Wm11U282cG1hQ3NoZS1CTnpneWNwQ2ZlclZMdHpYX0N1WDRpSWZsN3YzZV9fa0RTTU1IejRpZzl1Q0NCeTdCZTB0VDdKZEtDSU81a2U0NU0zTmNrb3lfdEJPVTlXdl9Fd2NtQTJzdw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-5ab4d24c5a",
+      "member_ids": [
+        "2026-12-21-auto-5ab4d24c5a"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "HOBAN SUMMITの「H1 CLUB",
+      "service": "",
+      "affected_count": 0,
+      "summary": "HOBAN SUMMITの「H1 CLUB」で顧客情報流出 — NBNTV グローバル",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0T3FXb3RPMVBOTkIxWUdHTHlMUzZOWU05a25VY2QxaG9fVGdjQml0UFZtSHZwN0FmWUpYVjA2TFFsc1hMbV9qZkw0d003bTlhblJ5MFpqY2MtLUthclV2ekJpaU1UU0NnMnZzSl93aw?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-b4e0147530",
+      "member_ids": [
+        "2026-12-21-auto-b4e0147530"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "Juno Beautyのサイト",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Juno Beautyのサイトで顧客情報が流出 — NBNTV グローバル",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fSlpNWkhTYVp6VXdxRmN1Szd6eUo4OEkzamtrU3pRTm9TTnZ5bllFa0FTYnJtVEpzaHRtb2tNa0JzRlBrQXMxSS1maEZzMmRiblhhUDU5UlJOQjY4bFBhNTA2ODd1WWtEVU41bm8xVQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-a65345709c",
+      "member_ids": [
+        "2026-12-21-auto-a65345709c"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "韓国美容室ジュノヘアー",
+      "service": "",
+      "affected_count": 0,
+      "summary": "韓国美容室ジュノヘアーで個人情報流出、注文履歴など",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sdmxQWl9BTkN2QlRvWVBwY2hDbzBOdk81QnpZRi1meWlwQ3pvSjRWay1wZkhVMDBqV2ZnVXZvQ3YtTF9haTdENktiU21fQmhFWGZITHc0bm5pVzQzNXhNOVN5b3IxeUNKc3Q1TEYwSmxZTDhVZWIyejBCUThDejjSAZMBQVVfeXFMTWJ2c3AwOGVyU3IzUjVmQWktaTBoNGV6eWoxeHJzVEptbVBKekFmNXZzbWY1eUI2OHFHbUY4dDNrX1BUdGtyTGJBb1FqOUF4Y2V0el80TGJDV3NvTFRQY05KdzJqZ1hYLThDZGt2N0thUlhMQU1Fb2JQbnNlMmhELUZQdjBwWHFNMUw1UlU0MXo3cHBF?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-f9e1ddfaf9",
+      "member_ids": [
+        "2026-12-21-auto-f9e1ddfaf9"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "Inswaveの技術支援サイトから名前やIDなど4種",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Inswaveの技術支援サイトから名前やIDなど4種が流出",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vYkNpU3VISFA1S3dZY2cxOVkxamx3R0QyaDByUjh6THlHMklhY1EwZDQtODlDLTNxc2FGaDMzOG82U1VqQmx2MHU5VXJGTF8td1JTN0Y0LTMwLV9aOVZJSW9HcW1FbzlldldaazFSMA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-78aade5fb2",
+      "member_ids": [
+        "2026-12-21-auto-78aade5fb2"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "旅行サービス「Nonunbub",
+      "service": "",
+      "affected_count": 0,
+      "summary": "旅行サービス「Nonunbub」で個人情報流出、住民登録番号も",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKeVNjR2kxZTNraVBVV3d6Z2wwRHc4NUhMWUJkSFU3RkxvQnAtMTBpUlliczNvWHpGWkc4ZW0zd3lWMEZTOFFwV2Z4MVB3NkgtTGE3cnpQREdTekM4cUVqMXJ6SnlaT2NHNUVZNzhnMA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-836dcee005",
+      "member_ids": [
+        "2026-12-21-auto-836dcee005"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "Jeju Shinhwa World",
+      "service": "",
+      "affected_count": 0,
+      "summary": "Jeju Shinhwa Worldで個人情報流出の可能性、予約内容など6項目",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JY0hBd1ZRZjFWLThTY2trNl9ZcTRXaVZPLTgzSy0tZUxjMjdQUS1qZkhfbjNuWXEwNldsVUcxdkZmRkQxM1FvT2dqdlpvdi02NUJRU1NVX2ZJVWxpT0huT3NROGszZjdiQnBLMTYtQQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-a14e143b13",
+      "member_ids": [
+        "2026-12-21-auto-a14e143b13"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "ポスコE&Cの「The Sharp",
+      "service": "",
+      "affected_count": 0,
+      "summary": "ポスコE&Cの「The Sharp」で個人情報流出 — NBNTV グローバル",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtTHBiNmdLaXp1RzJ1S094WWwyRnhIN1BObDVMN2FoTDZsYTRpYUtkWElINGFHLXFFdlBhT0taZUE0NmszckktYnNfQ2xnT2o2Q2JiZk1Od2wyV2R4aGFLVmg1WU5iTUthNHR3bFpORQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-fb5198e5e7",
+      "member_ids": [
+        "2026-12-21-auto-fb5198e5e7"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "MS&AD",
+      "service": "",
+      "affected_count": 1000000,
+      "summary": "MS&AD、漏えい100万件 不正アクセスで、顧客情報",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2hGWjhZMFA4S3A1Y01PRmVGakV3RzFibnVMSlk4TEpMaE9xUk82dkkxa0lPTlZ5TktxV0pGSUVwTE9kNjFVRVFxR0NqS3I1QzdxVVhYTlRrMkRVX0VFYmRzMGhadGxtRkVuVmdmUmtBUTM2QThNelI2ODhiMFZIM0s0bWY3MDBY?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-9811ff6c5f",
+      "member_ids": [
+        "2026-12-21-auto-9811ff6c5f"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "高級ジュエリーブランドのTASAKI 公式サイトにサイバー攻撃",
+      "service": "",
+      "affected_count": 16903,
+      "summary": "高級ジュエリーブランドのTASAKI 公式サイトにサイバー攻撃、会員情報16,903件の個人情報漏洩または漏洩の恐れ 2名のパスワードも第三者に知られる|情報漏洩のニュース-セキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3YtZVlFamlTbEdYVjlzelBOaF94SVA4SmtxRVRHMmxuSW1jWEpvQmczLVNnOTE3QjcyMkYzQkVkOUNKYnBndVRUSzlxMjVZYU42dDFVQkdEd2ZzelRRQk9UeDhPemRLanRtVlVWazY5M3pDOHdaUnlxRkJxR1VnbmF3dTRmN01uMFNnNlVpWU5FalpFekRORldNWQ?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-acd3f4982e",
+      "member_ids": [
+        "2026-12-21-auto-acd3f4982e"
+      ],
+      "priority": "B",
+      "published": "2026-12-21",
+      "company": "エイシス「Ci-en」、24,756名のクリエイター",
+      "service": "",
+      "affected_count": 24756,
+      "summary": "エイシス「Ci-en」、24,756名のクリエイターの情報漏洩の恐れ 16,938名の振込先口座情報も対象、通知メールを再送",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2tjODVmMUE1c3JNbVM2dWV1UzRJeDZkeThfVXAyVG5adkhBN240ZGotekNub2JBOVlRNXpTQXJ0V1BwQ1Y0SGxnOEctamVjYlViNFd6ZkdrS25tby0wY0ZGUGdoYkVSdmhjYVR1VVJnbkNsejRSbGtDNlFBaE9uTTBKclVsNjVzeUV1RjRUUUEyYmRDajdxWW9lNA?oc=5",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-auto-cbe7d00222",
+      "member_ids": [
+        "2026-12-21-auto-cbe7d00222"
+      ],
+      "priority": "C",
+      "published": "2026-12-21",
+      "company": "日本情報クリエイトにサイバー攻撃",
+      "service": "",
+      "affected_count": 0,
+      "summary": "日本情報クリエイトにサイバー攻撃、不動産管理サービス「くらさぽコネクト」を停止 入居者・オーナーアプリに影響、情報漏洩を調査|セキュリティニュースのセキュリティ対策Lab",
+      "sources": [
+        {
+          "name": "Googleニュース",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFJDZ3pjRUZOblFsWFZQUXBiYmtRaDdfX2IzOHFNMkUyUkFrUFRWd1hJdjVNYmNyaUloalF0SnpjdUJUaVRUUmRISER6THBaZzMzVHJ6OVVzVzB1S25zYjV5aXNuclVNVlVlb0lCVVIzYU9TRDlJVy1FLU9iMDlod05uY3E0N2FaYWg1cU1vb2NwZmt3dTVTRDNDMTRSU3dRZjFfQ3hxUQ?oc=5",
           "official": false
         }
       ]
