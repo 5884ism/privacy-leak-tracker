@@ -1,116 +1,36 @@
 {
   "version": "1.1",
-  "generated_at": "2026-12-19T18:42:47+00:00",
-  "before_count": 3866,
-  "after_count": 3826,
-  "net_change": -40,
-  "new_count": 5,
+  "generated_at": "2026-12-20T00:04:48+00:00",
+  "before_count": 3826,
+  "after_count": 3829,
+  "net_change": 3,
+  "new_count": 1,
   "removed_count": 0,
-  "visible_before_count": 3866,
-  "visible_after_count": 3826,
-  "visible_net_change": -40,
-  "raw_before_count": 5264,
-  "raw_after_count": 5274,
-  "raw_net_change": 10,
+  "visible_before_count": 3826,
+  "visible_after_count": 3829,
+  "visible_net_change": 3,
+  "raw_before_count": 5274,
+  "raw_after_count": 5278,
+  "raw_net_change": 4,
   "new_candidate_ids": [
-    "2026-12-20-auto-6d8e8d92f9",
-    "2026-12-20-auto-1335836f9c",
-    "2026-12-20-auto-fd48db04ba",
-    "2026-12-20-auto-ee59c1aac5",
-    "2026-12-20-auto-c3c7e9eba3"
+    "2026-12-20-auto-6b0d54a45c"
   ],
   "new_candidates": [
     {
-      "id": "2026-12-20-auto-6d8e8d92f9",
+      "id": "2026-12-20-auto-6b0d54a45c",
       "member_ids": [
-        "2026-12-20-auto-6d8e8d92f9"
+        "2026-12-20-auto-6b0d54a45c"
       ],
       "priority": "C",
       "published": "2026-12-20",
-      "company": "IDEARO、調査で利用者",
+      "company": "米イリノイ、ネバダ両州の医療保険市場",
       "service": "",
       "affected_count": 0,
-      "summary": "IDEARO、調査で利用者の個人情報流出確認されず — NBNTV グローバル",
+      "summary": "米イリノイ、ネバダ両州の医療保険市場で情報流出 Vimoのシステムに不正アクセス",
       "sources": [
         {
           "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wemlRMHZiSFpzdmhfdjY4MHhjU2NDUVJaMTE1R0p6WVhYeC1Hc0ZEcXF6QU9CVzZwczZ4MUx2V3lSSkdtd1ZVSElnd2JpNzNuWEUwM3BvbGpyRTJubkh0dzFrejVNYTNJZjNZX05XVQ?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-auto-1335836f9c",
-      "member_ids": [
-        "2026-12-20-auto-1335836f9c"
-      ],
-      "priority": "C",
-      "published": "2026-12-20",
-      "company": "WEBZEN、「MU Monarch",
-      "service": "",
-      "affected_count": 0,
-      "summary": "WEBZEN、「MU Monarch」の情報流出の疑いを調査 — NBNTV グローバル",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zQ3RrbzU1a1gwdmROeEU0Nm9ybnZzMFFDUEFnTUwzbmpFc0w0X19nU0JXa2xiSmhZOHdkekhmbHllcVdESVNKQ0pLSGFMcEtPOGJZOFNNRjFkdmZyRFhpWmgtU0Zma2hPQXV6SkpzYw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-auto-fd48db04ba",
-      "member_ids": [
-        "2026-12-20-auto-fd48db04ba"
-      ],
-      "priority": "B",
-      "published": "2026-12-20",
-      "company": "プレミアムバンダイで最大4万人",
-      "service": "",
-      "affected_count": 40000,
-      "summary": "プレミアムバンダイで最大4万人の情報漏洩 イベント会場受取機能の利用者対象、氏名やクレカ等流出なし",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4aUtPZmVWMzVPb1Q2ZHJUUEhPNmlsdmNqWk5QTy11b1FTRGhROG5DRGppQ1FHeDYzeVV3UlByeGE4dmNQQ1RnTVZhNA?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-auto-ee59c1aac5",
-      "member_ids": [
-        "2026-12-20-auto-ee59c1aac5"
-      ],
-      "priority": "B",
-      "published": "2026-12-20",
-      "company": "米クエストで患者情報流出",
-      "service": "",
-      "affected_count": 2450000,
-      "summary": "米クエストで患者情報流出、約245万人に通知 検査結果や社会保障番号も対象に",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUZ4bWVpNm5RRWM3LTZnenFRaGpMWHBVdWN4NmRjaWV1MkxQMjRuNGVhU3JZQlg0SWtySWdndkJPU2dNdzdmVGQ2Z3k4LWpyMS1jVHlDV3hxMmZaLUgxRE1NSEtyQmR5YnZVd1lodjBxbU10X3NFWHk2am5fOVk4UVAxSjQ2Q09hdlNVcEItb3Fmb3BLMmpDdEMyM1hTZw?oc=5",
-          "official": false
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-auto-c3c7e9eba3",
-      "member_ids": [
-        "2026-12-20-auto-c3c7e9eba3"
-      ],
-      "priority": "B",
-      "published": "2026-12-20",
-      "company": "キリンビール",
-      "service": "",
-      "affected_count": 50009,
-      "summary": "キリンビール、5万9千件漏えい",
-      "sources": [
-        {
-          "name": "Googleニュース",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ER0tRZXVxdUhZVElOcXhscEtjemVVOFQ2SWVoREwzemJaU1ZyS3NkWEN5SWhOZFJrc0Q4bDFOSFlFX0s2QnlrMFd3UWpDN0hsdUx5MHZmalh0Vm0yRnU2Tjh4MDlzV2Q2aW5HRw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnNkR09aY2I0R0lrbHpoM3ZIXzJucmo5Y2ZZaExtV08wSXYxX1lZNWc4UGlkZVNHS3FtV1pCX1djeUtENGVXakp3ZHpJVzEyWW1BaG53SG5aeEZtalVKZUo2ZXg3bUo5ME1PVHk3cGpQcHJnQktRcGVSQUJmRVZFSEgzVFlDY05CUGxRc0c1YzFjS0pYSGRYMmhIUHg?oc=5",
           "official": false
         }
       ]
